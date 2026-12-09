@@ -154,7 +154,7 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 ## Live X-APIKEY Model & Pricing Catalog (Auto-Synced Every 6 Hours)
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-09T01:28:12Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-09T01:40:09Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 

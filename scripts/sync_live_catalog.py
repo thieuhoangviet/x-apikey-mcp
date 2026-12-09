@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Live Catalog Scanner & Propagator for X-APIKEY (Phương án A).
+Live Catalog Scanner & Idempotent Propagator for X-APIKEY (Phương án A).
 
 Pure Python 3.11 standard library (zero pip dependencies) so this exact file can run:
 1. Centrally in MKT-free: `python hub/sync_xapikey_live.py --propagate`
@@ -10,12 +10,18 @@ Queries 7 live public JSON endpoints on https://x-apikey.com (no API key require
 never parses SPA HTML /pricing or /llms.txt), masks third-party storefront strings,
 verifies 0/45 banned phrases via Policy Guard before writing UTF-8 outputs, and
 updates `<!-- LIVE_XAPIKEY_CATALOG_START --> ... <!-- LIVE_XAPIKEY_CATALOG_END -->`.
+
+Idempotency guarantee:
+Unless `--force` is passed, if `semantic_payload(new_snapshot) == semantic_payload(prev_snapshot)`
+at a target destination, `synced_at` and `diff` are preserved and files on disk
+(`live_snapshot.json`, `README.md`, `LIVE_CATALOG.md`) are not overwritten when unchanged.
 """
 
 from __future__ import annotations
 
 import argparse
 import base64
+import copy
 import json
 import re
 import ssl
@@ -148,7 +154,7 @@ def fetch_json(url: str, timeout: int = 25, retries: int = 3) -> Any:
     ctx = ssl.create_default_context()
     headers = {
         "Accept": "application/json",
-        "User-Agent": "xapikey-live-catalog-sync/1.0 (+https://x-apikey.com)",
+        "User-Agent": "xapikey-live-catalog-sync/1.1 (+https://x-apikey.com)",
     }
     last_err: Exception | None = None
     for attempt in range(1, retries + 1):
@@ -183,11 +189,22 @@ def classify_model_category(raw_model: dict[str, Any]) -> str:
 
 def select_representative_skus(products: list[dict[str, Any]], limit: int = 15) -> list[dict[str, Any]]:
     """
-    Pick up to `limit` representative in-stock storefront SKUs across distinct categories,
-    running `mask_external_text()` on every external string field.
+    Pick up to `limit` representative in-stock storefront SKUs across distinct categories
+    with strict deterministic ordering, running `mask_external_text()` on every string field.
     """
-    in_stock = [p for p in products if p.get("inStock", True)]
-    pool = in_stock if in_stock else products
+    valid_products = [p for p in products if isinstance(p, dict)]
+    in_stock = [p for p in valid_products if p.get("inStock", True)]
+    raw_pool = in_stock if in_stock else valid_products
+
+    # Deterministic sort by (category, id, name) so upstream ordering jitter never mutates output
+    pool = sorted(
+        raw_pool,
+        key=lambda p: (
+            str(p.get("category") or "other").strip(),
+            str(p.get("publicId") or p.get("id") or "").strip(),
+            str(p.get("name") or "").strip(),
+        ),
+    )
 
     selected: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
@@ -248,8 +265,8 @@ def compute_snapshot_diff(
     }
     new_by_id: dict[str, dict[str, Any]] = {str(m["id"]): m for m in new_models}
 
-    added = sorted( set(new_by_id.keys()) - set(old_by_id.keys()) )
-    removed = sorted( set(old_by_id.keys()) - set(new_by_id.keys()) )
+    added = sorted(set(new_by_id.keys()) - set(old_by_id.keys()))
+    removed = sorted(set(old_by_id.keys()) - set(new_by_id.keys()))
 
     price_fields = (
         "input_vnd_per_million",
@@ -279,6 +296,112 @@ def compute_snapshot_diff(
         "removed_models": removed,
         "price_changes": price_changes,
     }
+
+
+def semantic_payload(snapshot: dict[str, Any] | None) -> dict[str, Any] | None:
+    """
+    Extract substantive catalog data for idempotency comparison, excluding
+    ephemeral fields (`synced_at`, `diff`, and per-second token counter `rankings`).
+    """
+    if not isinstance(snapshot, dict):
+        return None
+
+    raw_models = snapshot.get("models")
+    sorted_models = (
+        sorted(
+            [m for m in raw_models if isinstance(m, dict)],
+            key=lambda item: str(item.get("id") or ""),
+        )
+        if isinstance(raw_models, list)
+        else []
+    )
+
+    store = snapshot.get("storefront") if isinstance(snapshot.get("storefront"), dict) else {}
+    raw_skus = store.get("sample_skus")
+    sorted_skus = (
+        sorted(
+            [s for s in raw_skus if isinstance(s, dict)],
+            key=lambda item: (str(item.get("category") or ""), str(item.get("id") or "")),
+        )
+        if isinstance(raw_skus, list)
+        else []
+    )
+
+    xvoice = snapshot.get("xvoice") if isinstance(snapshot.get("xvoice"), dict) else {}
+    xvoice_norm = dict(xvoice)
+    if isinstance(xvoice_norm.get("enabled_features"), list):
+        xvoice_norm["enabled_features"] = sorted(str(x) for x in xvoice_norm["enabled_features"])
+
+    return {
+        "origin": snapshot.get("origin"),
+        "api_base": snapshot.get("api_base"),
+        "rates": snapshot.get("rates"),
+        "pricing_policy": snapshot.get("pricing_policy"),
+        "models": sorted_models,
+        "summary": snapshot.get("summary"),
+        "xvoice": xvoice_norm,
+        "comfyui": snapshot.get("comfyui"),
+        "storefront": {
+            "total_skus": store.get("total_skus"),
+            "categories": store.get("categories"),
+            "sample_skus": sorted_skus,
+        },
+        "system_notice": snapshot.get("system_notice"),
+    }
+
+
+def reconcile_snapshot_with_previous(
+    fresh_snapshot: dict[str, Any],
+    previous_snapshot: dict[str, Any] | None,
+    force: bool = False,
+) -> tuple[dict[str, Any], bool]:
+    """
+    Reconcile `fresh_snapshot` against `previous_snapshot` at a destination:
+    - If `not force` and `semantic_payload` is unchanged, preserve `synced_at`, `diff`,
+      and `rankings` from `previous_snapshot` so output JSON & Markdown remain byte-identical.
+    - Returns `(effective_snapshot, semantically_changed)`.
+    """
+    candidate = copy.deepcopy(fresh_snapshot)
+    candidate["diff"] = compute_snapshot_diff(previous_snapshot, candidate.get("models") or [])
+
+    if (
+        not force
+        and isinstance(previous_snapshot, dict)
+        and semantic_payload(candidate) == semantic_payload(previous_snapshot)
+    ):
+        prev_synced = previous_snapshot.get("synced_at")
+        if isinstance(prev_synced, str) and prev_synced.endswith("Z"):
+            candidate["synced_at"] = prev_synced
+        if isinstance(previous_snapshot.get("diff"), dict):
+            candidate["diff"] = copy.deepcopy(previous_snapshot["diff"])
+        if isinstance(previous_snapshot.get("rankings"), list):
+            candidate["rankings"] = copy.deepcopy(previous_snapshot["rankings"])
+        return candidate, False
+
+    return candidate, True
+
+
+def load_json_if_exists(path: Path) -> dict[str, Any] | None:
+    if not path.exists():
+        return None
+    try:
+        parsed = json.loads(path.read_text(encoding="utf-8"))
+        return parsed if isinstance(parsed, dict) else None
+    except Exception:
+        return None
+
+
+def write_text_if_changed(path: Path, content: str) -> bool:
+    """Write UTF-8 LF text only if file does not exist or content actually differs."""
+    if path.exists():
+        try:
+            if path.read_text(encoding="utf-8") == content:
+                return False
+        except Exception:
+            pass
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8", newline="\n")
+    return True
 
 
 def build_live_snapshot(previous_snapshot: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -513,7 +636,7 @@ def render_catalog_block_inner(snapshot: dict[str, Any]) -> str:
         f"**Billing Policy:** {policy['summary']}  ",
         f"**Exchange Reference:** `1 credit = {rates['credit_vnd']:,} VND` · `1 USD ≈ {rates['usd_exchange_rate']:,} VND`",
         "",
-        f"### Active Token-Metered Models (Chat / Embedding / Decision)",
+        "### Active Token-Metered Models (Chat / Embedding / Decision)",
         "",
         "| Model ID | Category | Vendor | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |",
         "| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |",
@@ -588,7 +711,7 @@ def render_full_catalog_markdown(snapshot: dict[str, Any]) -> str:
 
 
 def update_readme_catalog_block(readme_path: Path, inner_markdown: str) -> bool:
-    """Replace content between LIVE_XAPIKEY_CATALOG_START and END markers in a README.md file."""
+    """Replace content between LIVE_XAPIKEY_CATALOG_START and END markers only if changed."""
     if not readme_path.exists():
         return False
     original = readme_path.read_text(encoding="utf-8")
@@ -612,29 +735,32 @@ def update_readme_catalog_block(readme_path: Path, inner_markdown: str) -> bool:
     return False
 
 
-def resolve_default_paths() -> tuple[Path, Path | None, Path | None, Path | None]:
+def resolve_default_paths() -> tuple[Path, Path | None, Path | None, Path | None, Path | None]:
     """
     Detect execution layout:
     - Central hub (`MKT-free/hub/sync_xapikey_live.py`) -> writes `data/xapikey_live_snapshot.json`
       and `data/LIVE_CATALOG.md`, with `repos/` available for `--propagate`.
     - Standalone public repo (`<repo>/scripts/sync_live_catalog.py`) -> writes
-      `<repo>/catalog/live_snapshot.json` and updates `<repo>/README.md`.
+      `<repo>/catalog/live_snapshot.json` (plus `<repo>/src/x_apikey_mcp/live_snapshot.json` if present)
+      and updates `<repo>/README.md`.
     """
     script_dir = Path(__file__).resolve().parent
     parent_dir = script_dir.parent
 
     if script_dir.name == "scripts" and not (parent_dir / "hub" / "policy_guard.py").exists():
         json_out = parent_dir / "catalog" / "live_snapshot.json"
+        pkg_mirror = parent_dir / "src" / "x_apikey_mcp" / "live_snapshot.json"
+        mirror_out = pkg_mirror if pkg_mirror.exists() else None
         md_out = None
         readme_target = parent_dir / "README.md"
         repos_root = None
-        return json_out, md_out, readme_target, repos_root
+        return json_out, mirror_out, md_out, readme_target, repos_root
 
     json_out = parent_dir / "data" / "xapikey_live_snapshot.json"
     md_out = parent_dir / "data" / "LIVE_CATALOG.md"
     readme_target = None
     repos_root = parent_dir / "repos"
-    return json_out, md_out, readme_target, repos_root
+    return json_out, None, md_out, readme_target, repos_root
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -662,12 +788,20 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--propagate",
         action="store_true",
-        help="Copy live snapshot to repos/*/catalog/live_snapshot.json and update repos/*/README.md.",
+        help="Propagate live snapshot to repos/*/catalog/live_snapshot.json and repos/*/README.md.",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Force timestamp refresh and file rewrite even when live catalog is semantically unchanged.",
     )
     args = parser.parse_args(argv)
 
-    default_json, default_md, default_readme, repos_root = resolve_default_paths()
+    default_json, default_mirror, default_md, default_readme, repos_root = resolve_default_paths()
     out_path: Path = (args.out or default_json).resolve()
+    mirror_path: Path | None = (
+        default_mirror.resolve() if (args.out is None and default_mirror is not None) else None
+    )
     md_path: Path | None = (
         args.markdown_out.resolve()
         if args.markdown_out is not None
@@ -679,29 +813,29 @@ def main(argv: list[str] | None = None) -> int:
         else (default_readme.resolve() if default_readme is not None else None)
     )
 
-    previous_snapshot: dict[str, Any] | None = None
-    if out_path.exists():
-        try:
-            previous_snapshot = json.loads(out_path.read_text(encoding="utf-8"))
-        except Exception:
-            previous_snapshot = None
+    previous_snapshot = load_json_if_exists(out_path)
+    fresh_snapshot = build_live_snapshot(previous_snapshot=previous_snapshot)
+    effective_snapshot, primary_changed = reconcile_snapshot_with_previous(
+        fresh_snapshot,
+        previous_snapshot,
+        force=args.force,
+    )
 
-    snapshot = build_live_snapshot(previous_snapshot=previous_snapshot)
-
-    json_text = json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n"
-    inner_md = render_catalog_block_inner(snapshot)
-    full_md = render_full_catalog_markdown(snapshot)
+    json_text = json.dumps(effective_snapshot, ensure_ascii=False, indent=2) + "\n"
+    inner_md = render_catalog_block_inner(effective_snapshot)
+    full_md = render_full_catalog_markdown(effective_snapshot)
 
     # Mandatory Policy Guard assertions BEFORE touching disk
     assert_policy_clean(json_text, label=str(out_path))
     assert_policy_clean(full_md, label="LIVE_CATALOG.md")
 
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json_text, encoding="utf-8", newline="\n")
+    wrote_json = write_text_if_changed(out_path, json_text)
+    if mirror_path is not None and mirror_path.exists():
+        write_text_if_changed(mirror_path, json_text)
 
+    wrote_md = False
     if md_path is not None:
-        md_path.parent.mkdir(parents=True, exist_ok=True)
-        md_path.write_text(full_md, encoding="utf-8", newline="\n")
+        wrote_md = write_text_if_changed(md_path, full_md)
 
     if readme_path is not None and readme_path.exists():
         update_readme_catalog_block(readme_path, inner_md)
@@ -712,25 +846,44 @@ def main(argv: list[str] | None = None) -> int:
             if not repo_dir.is_dir() or repo_dir.name.startswith("."):
                 continue
             repo_catalog_path = repo_dir / "catalog" / "live_snapshot.json"
-            repo_catalog_path.parent.mkdir(parents=True, exist_ok=True)
-            repo_catalog_path.write_text(json_text, encoding="utf-8", newline="\n")
+            repo_prev = load_json_if_exists(repo_catalog_path)
+            repo_effective, _ = reconcile_snapshot_with_previous(
+                fresh_snapshot,
+                repo_prev,
+                force=args.force,
+            )
+            repo_json_text = json.dumps(repo_effective, ensure_ascii=False, indent=2) + "\n"
+            repo_inner_md = render_catalog_block_inner(repo_effective)
+
+            assert_policy_clean(repo_json_text, label=str(repo_catalog_path))
+            repo_changed = write_text_if_changed(repo_catalog_path, repo_json_text)
+
+            pkg_snap_path = repo_dir / "src" / "x_apikey_mcp" / "live_snapshot.json"
+            if pkg_snap_path.exists():
+                pkg_changed = write_text_if_changed(pkg_snap_path, repo_json_text)
+                repo_changed = repo_changed or pkg_changed
 
             repo_readme = repo_dir / "README.md"
             if repo_readme.exists():
-                update_readme_catalog_block(repo_readme, inner_md)
-            propagated_repos.append(repo_dir.name)
+                readme_changed = update_readme_catalog_block(repo_readme, repo_inner_md)
+                repo_changed = repo_changed or readme_changed
 
-    summary = snapshot["summary"]
+            status_tag = "updated" if repo_changed else "unchanged"
+            propagated_repos.append(f"{repo_dir.name}({status_tag})")
+
+    summary = effective_snapshot["summary"]
+    state_str = "UPDATED" if (wrote_json or primary_changed) else "UNCHANGED"
     print(
-        f"[OK] Synced {summary['total_models']} active models "
+        f"[OK] [{state_str}] Synced {summary['total_models']} active models "
         f"(chat={len(summary['chat_models'])}, image={len(summary['image_models'])}, "
         f"embedding={len(summary['embedding_models'])}, decision={len(summary['decision_models'])}), "
-        f"storefront_skus={snapshot['storefront']['total_skus']} -> {out_path}"
+        f"storefront_skus={effective_snapshot['storefront']['total_skus']} -> {out_path}"
     )
     if md_path is not None:
-        print(f"[OK] Wrote Markdown catalog -> {md_path}")
+        md_state = "UPDATED" if wrote_md else "UNCHANGED"
+        print(f"[OK] [{md_state}] Markdown catalog -> {md_path}")
     if propagated_repos:
-        print(f"[OK] Propagated live catalog to repos: {', '.join(propagated_repos)}")
+        print(f"[OK] Propagated repos: {', '.join(propagated_repos)}")
     return 0
 
 

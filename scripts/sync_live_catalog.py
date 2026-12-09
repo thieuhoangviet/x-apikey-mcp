@@ -300,8 +300,11 @@ def compute_snapshot_diff(
 
 def semantic_payload(snapshot: dict[str, Any] | None) -> dict[str, Any] | None:
     """
-    Extract substantive catalog data for idempotency comparison, excluding
-    ephemeral fields (`synced_at`, `diff`, and per-second token counter `rankings`).
+    Extract core AI Gateway catalog configuration for idempotency comparison:
+    `origin`, `api_base`, `rates`, `pricing_policy`, `models` (sorted by `id`),
+    `summary`, `xvoice`, and `comfyui`.
+    Excludes ephemeral fields (`synced_at`, `diff`, `rankings`, `system_notice`)
+    and minor B2B retail storefront SKU inventory fluctuations.
     """
     if not isinstance(snapshot, dict):
         return None
@@ -313,17 +316,6 @@ def semantic_payload(snapshot: dict[str, Any] | None) -> dict[str, Any] | None:
             key=lambda item: str(item.get("id") or ""),
         )
         if isinstance(raw_models, list)
-        else []
-    )
-
-    store = snapshot.get("storefront") if isinstance(snapshot.get("storefront"), dict) else {}
-    raw_skus = store.get("sample_skus")
-    sorted_skus = (
-        sorted(
-            [s for s in raw_skus if isinstance(s, dict)],
-            key=lambda item: (str(item.get("category") or ""), str(item.get("id") or "")),
-        )
-        if isinstance(raw_skus, list)
         else []
     )
 
@@ -341,13 +333,10 @@ def semantic_payload(snapshot: dict[str, Any] | None) -> dict[str, Any] | None:
         "summary": snapshot.get("summary"),
         "xvoice": xvoice_norm,
         "comfyui": snapshot.get("comfyui"),
-        "storefront": {
-            "total_skus": store.get("total_skus"),
-            "categories": store.get("categories"),
-            "sample_skus": sorted_skus,
-        },
-        "system_notice": snapshot.get("system_notice"),
     }
+
+
+STOREFRONT_SKU_REWRITE_THRESHOLD = 50
 
 
 def reconcile_snapshot_with_previous(
@@ -357,26 +346,22 @@ def reconcile_snapshot_with_previous(
 ) -> tuple[dict[str, Any], bool]:
     """
     Reconcile `fresh_snapshot` against `previous_snapshot` at a destination:
-    - If `not force` and `semantic_payload` is unchanged, preserve `synced_at`, `diff`,
-      and `rankings` from `previous_snapshot` so output JSON & Markdown remain byte-identical.
-    - Returns `(effective_snapshot, semantically_changed)`.
+    - Rewrites only when `force` is True, core AI Gateway payload changed, or
+      `storefront.total_skus` shifted by >= 50 SKUs.
+    - Otherwise returns a deep copy of `previous_snapshot` so output JSON & README
+      remain 100% byte-for-byte identical across scheduled 6h runs.
     """
     candidate = copy.deepcopy(fresh_snapshot)
     candidate["diff"] = compute_snapshot_diff(previous_snapshot, candidate.get("models") or [])
 
-    if (
-        not force
-        and isinstance(previous_snapshot, dict)
-        and semantic_payload(candidate) == semantic_payload(previous_snapshot)
-    ):
-        prev_synced = previous_snapshot.get("synced_at")
-        if isinstance(prev_synced, str) and prev_synced.endswith("Z"):
-            candidate["synced_at"] = prev_synced
-        if isinstance(previous_snapshot.get("diff"), dict):
-            candidate["diff"] = copy.deepcopy(previous_snapshot["diff"])
-        if isinstance(previous_snapshot.get("rankings"), list):
-            candidate["rankings"] = copy.deepcopy(previous_snapshot["rankings"])
-        return candidate, False
+    if not force and isinstance(previous_snapshot, dict):
+        core_unchanged = semantic_payload(candidate) == semantic_payload(previous_snapshot)
+        new_skus = int(((candidate.get("storefront") or {}).get("total_skus")) or 0)
+        prev_skus = int(((previous_snapshot.get("storefront") or {}).get("total_skus")) or 0)
+        sku_shift_minor = prev_skus > 0 and abs(new_skus - prev_skus) < STOREFRONT_SKU_REWRITE_THRESHOLD
+
+        if core_unchanged and sku_shift_minor:
+            return copy.deepcopy(previous_snapshot), False
 
     return candidate, True
 
@@ -791,13 +776,24 @@ def main(argv: list[str] | None = None) -> int:
         help="Propagate live snapshot to repos/*/catalog/live_snapshot.json and repos/*/README.md.",
     )
     parser.add_argument(
+        "--repos-root",
+        type=Path,
+        default=None,
+        help="Root directory containing target repositories for --propagate (default: ROOT/repos).",
+    )
+    parser.add_argument(
         "--force",
         action="store_true",
         help="Force timestamp refresh and file rewrite even when live catalog is semantically unchanged.",
     )
     args = parser.parse_args(argv)
 
-    default_json, default_mirror, default_md, default_readme, repos_root = resolve_default_paths()
+    default_json, default_mirror, default_md, default_readme, default_repos_root = resolve_default_paths()
+    repos_root: Path | None = (
+        args.repos_root.resolve()
+        if args.repos_root is not None
+        else (default_repos_root.resolve() if default_repos_root is not None else None)
+    )
     out_path: Path = (args.out or default_json).resolve()
     mirror_path: Path | None = (
         default_mirror.resolve() if (args.out is None and default_mirror is not None) else None

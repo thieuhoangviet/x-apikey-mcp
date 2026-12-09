@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-09T01:40:09Z",
+  "synced_at": "2026-12-09T01:48:47Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -496,13 +496,13 @@
     "workflow_sku_count": 0
   },
   "storefront": {
-    "total_skus": 879,
+    "total_skus": 881,
     "categories": {
       "other": 348,
-      "gmail_hotmail": 113,
+      "gmail_hotmail": 114,
       "tiktok": 48,
       "chatgpt_openai": 35,
-      "vpn": 33,
+      "vpn": 35,
       "capcut": 24,
       "social": 23,
       "eleven_suno": 21,
@@ -514,8 +514,8 @@
       "adobe": 14,
       "telegram": 11,
       "vieon": 11,
-      "learning": 10,
       "autodesk": 9,
+      "learning": 9,
       "streaming": 9,
       "discord": 8,
       "duolingo": 8,
@@ -695,21 +695,21 @@
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
       "share": 0.4204,
-      "total_tokens": 875108475
+      "total_tokens": 875112412
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
       "share": 0.4114,
-      "total_tokens": 856341447
+      "total_tokens": 856377713
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
       "share": 0.1098,
-      "total_tokens": 228478990
+      "total_tokens": 228577656
     },
     {
       "rank": 4,
@@ -730,7 +730,7 @@
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.004,
-      "total_tokens": 8315706
+      "total_tokens": 8317361
     },
     {
       "rank": 7,

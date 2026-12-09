@@ -1,0 +1,238 @@
+# X-APIKEY MCP Server (`x-apikey-mcp`)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
+[![MCP Spec](https://img.shields.io/badge/MCP-2024--11--05%20%7C%202025--03--26-00A67E.svg)](https://modelcontextprotocol.io/)
+[![X-APIKEY Gateway](https://img.shields.io/badge/Gateway-x--apikey.com-FF6B00.svg)](https://x-apikey.com)
+[![Sync Live Catalog](https://github.com/thieuhoangviet/x-apikey-mcp/actions/workflows/sync-live-catalog.yml/badge.svg)](https://github.com/thieuhoangviet/x-apikey-mcp/actions/workflows/sync-live-catalog.yml)
+
+<a href="https://glama.ai/mcp/servers/@thieuhoangviet/x-apikey-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@thieuhoangviet/x-apikey-mcp/badge" alt="X-APIKEY MCP Server" />
+</a>
+
+> **Official Model Context Protocol (MCP) Server for [X-APIKEY (`https://x-apikey.com`)](https://x-apikey.com)** — connect Claude Desktop, Claude Code, Cursor, Cline, and Google Antigravity to **unified OpenAI-compatible LLMs, 4K Image Generation, XVoice Studio TTS, ComfyUI Cloud Proxy, and an 850+ SKU B2B Digital Catalog** through a single **zero-dependency** Python package and one Pay-As-You-Go API key.
+
+- **Glama Directory Listing:** [https://glama.ai/mcp/servers/@thieuhoangviet/x-apikey-mcp](https://glama.ai/mcp/servers/@thieuhoangviet/x-apikey-mcp)
+- **Gateway Homepage & Dashboard:** [https://x-apikey.com](https://x-apikey.com)
+- **OpenAI-Compatible Base URL:** `https://api.x-apikey.com/v1`
+
+---
+
+## Why `x-apikey-mcp`?
+
+- **100% Pure Python Standard Library (`dependencies = []`):** Installs in under a second via `uvx` or `pip` with zero third-party dependency conflicts on Windows, macOS, and Linux.
+- **Universal MCP Stdio Framing:** Supports both newline-delimited JSON-RPC 2.0 (`2024-11-05` / `2025-03-26`) and `Content-Length` header framing out of the box.
+- **Always-Live Model Discovery:** Queries real-time active models and VND/USD token pricing directly from `https://x-apikey.com/api/pricing` (backed by a bundled snapshot refreshed every 6 hours via GitHub Actions).
+- **Multimodal Production Stack:** Chat/Reasoning LLMs, 4K Image Generation (`gpt-2.6-flare-4k`, `gpt-2.6-sunburst-4k`), XVoice Studio neural speech synthesis (`.mp3`), and live B2B storefront catalog search.
+- **Transparent Self-Serve Pay-As-You-Go Billing:** Start from **`~$1 USD`** (`1 credit = 1,000 VND`), zero monthly subscription lock-in, and **100% automatic credit refund** on upstream failure.
+
+---
+
+## Included MCP Tools (5 Tools)
+
+| Tool Name | Auth Required | Live Endpoint | Description |
+| :--- | :---: | :--- | :--- |
+| `xapikey_list_live_models` | Optional | `GET https://x-apikey.com/api/pricing` | Fetch active models and real-time VND/USD pricing filtered by `all`, `chat`, `image`, `embedding`, or `decision`. |
+| `xapikey_chat_completion` | `XAPIKEY_API_KEY` | `POST https://api.x-apikey.com/v1/chat/completions` | Execute chat/reasoning completions; defaults to the lowest-cost live recommended chat model when `model` is omitted. |
+| `xapikey_generate_image` | `XAPIKEY_API_KEY` | `POST https://api.x-apikey.com/v1/images/generations` | Generate standard or 4K artwork (`gpt-2.6-flare-4k`, `gpt-2.6-sunburst-4k`) and optionally save directly to `output_path`. |
+| `xapikey_xvoice_tts` | `XAPIKEY_API_KEY` | `POST https://x-apikey.com/api/xvoice/tts` | Synthesize natural voice narration via XVoice Studio, decode `data.audio_base64`, and save a ready-to-play `.mp3` file. |
+| `xapikey_search_digital_catalog` | Optional | `GET https://x-apikey.com/storefront/api/catalog` | Search 850+ B2B digital products, creative software tools, and ComfyUI workflow bundles. |
+
+---
+
+## Quick Installation & Client Setup
+
+Get your Self-serve Pay-As-You-Go API key at **[https://x-apikey.com](https://x-apikey.com)** (top-up starting from `~$1 USD`, `1 credit = 1,000 VND`).
+
+### Option A: Zero-Install via `uvx` (Recommended)
+
+```bash
+uvx --from git+https://github.com/thieuhoangviet/x-apikey-mcp x-apikey-mcp --version
+```
+
+### Option B: Standard `pip` Install
+
+```bash
+pip install git+https://github.com/thieuhoangviet/x-apikey-mcp.git
+x-apikey-mcp --version
+```
+
+---
+
+### 1. Claude Desktop (`claude_desktop_config.json`)
+
+Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) or `%APPDATA%\Claude\claude_desktop_config.json` (Windows):
+
+```json
+{
+  "mcpServers": {
+    "x-apikey": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/thieuhoangviet/x-apikey-mcp",
+        "x-apikey-mcp"
+      ],
+      "env": {
+        "XAPIKEY_API_KEY": "YOUR_XAPIKEY_API_KEY"
+      }
+    }
+  }
+}
+```
+
+### 2. Claude Code (CLI)
+
+```bash
+claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from git+https://github.com/thieuhoangviet/x-apikey-mcp x-apikey-mcp
+```
+
+### 3. Cursor (`.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "x-apikey": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/thieuhoangviet/x-apikey-mcp",
+        "x-apikey-mcp"
+      ],
+      "env": {
+        "XAPIKEY_API_KEY": "YOUR_XAPIKEY_API_KEY"
+      }
+    }
+  }
+}
+```
+
+### 4. Cline (`cline_mcp_settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "x-apikey": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/thieuhoangviet/x-apikey-mcp",
+        "x-apikey-mcp"
+      ],
+      "env": {
+        "XAPIKEY_API_KEY": "YOUR_XAPIKEY_API_KEY"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "xapikey_list_live_models",
+        "xapikey_search_digital_catalog"
+      ]
+    }
+  }
+}
+```
+
+### 5. Google Antigravity (`mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "x-apikey": {
+      "command": "x-apikey-mcp",
+      "args": [],
+      "env": {
+        "XAPIKEY_API_KEY": "YOUR_XAPIKEY_API_KEY"
+      }
+    }
+  }
+}
+```
+*(After installing once via `pip install git+https://github.com/thieuhoangviet/x-apikey-mcp.git`, or use the `uvx` command above.)*
+
+---
+
+## Live X-APIKEY Model & Pricing Catalog (Auto-Synced Every 6 Hours)
+
+<!-- LIVE_XAPIKEY_CATALOG_START -->
+**Live Sync (UTC):** `2026-12-09T01:08:09Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
+**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
+
+### Active Token-Metered Models (Chat / Embedding / Decision)
+
+| Model ID | Category | Vendor | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `deepseek-v4.1-flash-1017` | chat | DeepSeek | 1,048,576 | $0.0144 | $0.0576 | $0.0048 | 374 | 1,498 |
+| `glm-5.3-flash` | chat | Zhipu | 1,048,576 | $0.0194 | $0.0972 | $0.0097 | 505 | 2,527 |
+| `gpt-6-astra` | chat | OpenAI | 1,048,576 | $0.2700 | $1.3500 | $0.0675 | 7,020 | 35,100 |
+| `gpt-6-luna` | chat | OpenAI | 1,048,576 | $0.0150 | $0.0750 | $0.0038 | 390 | 1,950 |
+| `gpt-6.1-sol` | chat | OpenAI | 1,048,576 | $0.0900 | $0.4500 | $0.0225 | 2,340 | 11,700 |
+| `gpt-6.1-terra` | chat | OpenAI | 1,048,576 | $0.0450 | $0.2250 | $0.0113 | 1,170 | 5,850 |
+| `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.2250 | $1.1250 | $0.0563 | 5,850 | 29,250 |
+| `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.0900 | $0.4500 | $0.0225 | 2,340 | 11,700 |
+| `hy4-flash` | chat | Tencent | 1,048,576 | $0.0150 | $0.0900 | $0.0060 | 390 | 2,340 |
+| `jev-1.13` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
+| `jev-1.14` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
+| `minimax-m3.1-flash` | chat | MiniMax | 1,048,576 | $0.0180 | $0.0900 | $0.0090 | 468 | 2,340 |
+| `qwen3.8-flash` | chat | Alibaba | 1,048,576 | $0.0174 | $0.0870 | $0.0087 | 452 | 2,262 |
+| `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.1000 | $0.0000 | $0.0000 | 2,600 | 0 |
+| `text-embedding-3-small` | embedding | OpenAI | 8,192 | $0.0130 | $0.0000 | $0.0000 | 338 | 0 |
+
+### Active Per-Request Image Models
+
+| Model ID | Vendor | 4K | Price ($/req) | Price (VND/req) |
+| :--- | :--- | :---: | ---: | ---: |
+| `gpt-2.6-flare` | OpenAI | Standard | $0.0035 | 90 |
+| `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0073 | 190 |
+| `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 110 |
+| `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0081 | 210 |
+
+### Unified Multimodal Capabilities
+
+- **Total Active Models:** `19` (Recommended low-cost chat: `deepseek-v4.1-flash-1017`, 4K image: `gpt-2.6-flare-4k`)
+- **XVoice Studio (`studio` tier):** `6.32 VND/credit` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
+- **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`0` workflow bundles)
+- **Digital Storefront:** `877` active SKUs across `37` categories
+<!-- LIVE_XAPIKEY_CATALOG_END -->
+
+---
+
+## Hướng dẫn Tiếng Việt (Dành cho Lập trình viên Việt Nam)
+
+**`x-apikey-mcp`** là MCP Server chính thức kết nối trực tiếp hệ sinh thái **[X-APIKEY (`https://x-apikey.com`)](https://x-apikey.com)** vào mọi trình soạn thảo và tác nhân AI hỗ trợ chuẩn Model Context Protocol (Claude Desktop, Claude Code, Cursor, Cline, Antigravity).
+
+### Điểm nổi bật
+
+1. **0 phụ thuộc ngoài (`100% Python stdlib`):** Cài đặt tức thì bằng `uvx` hoặc `pip install`, không bao giờ xung đột thư viện.
+2. **1 API Key duy nhất cho toàn bộ Multimodal:**
+   - Gọi đầy đủ các dòng LLM/Reasoning tương thích chuẩn OpenAI qua `https://api.x-apikey.com/v1/chat/completions`.
+   - Sinh ảnh chuẩn & ảnh độ phân giải **4K** (`gpt-2.6-flare-4k`, `gpt-2.6-sunburst-4k`) lưu thẳng ra ổ cứng.
+   - Lồng tiếng tự nhiên **XVoice Studio** (`https://x-apikey.com/api/xvoice/tts`) xuất trực tiếp file `.mp3`.
+   - Tra cứu tức thì danh mục **850+ sản phẩm số B2B & workflow ComfyUI** từ Storefront.
+3. **Cơ chế thanh toán minh bạch (Self-serve Pay-As-You-Go):**
+   - Nạp chủ động theo nhu cầu thực tế khởi điểm chỉ từ **`~$1 USD`** (`1 credit = 1.000 VNĐ`).
+   - Không khóa gói thuê bao tháng, dùng bao nhiêu trả bấy nhiêu theo đơn giá token/request niêm yết trực tiếp.
+   - **Tự động hoàn 100% credit** khi request gặp lỗi từ phía upstream.
+
+### Cập nhật bảng giá tự động
+
+Repository này được tích hợp GitHub Actions (`.github/workflows/sync-live-catalog.yml`) tự động quét các JSON endpoint công khai của `https://x-apikey.com` mỗi **6 giờ** để cập nhật `catalog/live_snapshot.json` và bảng giá trực tiếp ngay trong `README.md`. Bạn cũng có thể chạy thủ công bất cứ lúc nào:
+
+```bash
+python scripts/sync_live_catalog.py
+```
+
+---
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+| :--- | :---: | :--- | :--- |
+| `XAPIKEY_API_KEY` | For generation tools | *(none)* | Your Self-serve Pay-As-You-Go API key from [https://x-apikey.com](https://x-apikey.com). |
+| `XAPIKEY_BASE_URL` | Optional | `https://api.x-apikey.com/v1` | Override the OpenAI-compatible gateway base URL if using a custom enterprise proxy. |
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).

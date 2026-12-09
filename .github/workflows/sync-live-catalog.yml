@@ -1,0 +1,47 @@
+name: Sync Live X-APIKEY Catalog
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-live-xapikey-catalog
+  cancel-in-progress: true
+
+jobs:
+  sync-catalog:
+    name: Fetch Live Models & Pricing from x-apikey.com
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync live snapshot & update README catalog block
+        run: |
+          python scripts/sync_live_catalog.py
+          cp catalog/live_snapshot.json src/x_apikey_mcp/live_snapshot.json
+
+      - name: Commit & push live catalog updates if changed
+        run: |
+          if [ -n "$(git status --porcelain catalog/live_snapshot.json src/x_apikey_mcp/live_snapshot.json README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add catalog/live_snapshot.json src/x_apikey_mcp/live_snapshot.json README.md
+            git commit -m "chore(catalog): auto-sync live models & pricing from x-apikey.com"
+            git push
+          else
+            echo "Catalog is already up to date."
+          fi

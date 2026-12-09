@@ -1,0 +1,770 @@
+{
+  "synced_at": "2026-12-09T01:08:09Z",
+  "origin": "https://x-apikey.com",
+  "api_base": "https://api.x-apikey.com/v1",
+  "endpoints_queried": [
+    "https://x-apikey.com/api/pricing",
+    "https://x-apikey.com/api/status",
+    "https://x-apikey.com/api/notice",
+    "https://x-apikey.com/api/rankings",
+    "https://x-apikey.com/api/xvoice/capabilities",
+    "https://x-apikey.com/storefront/api/catalog",
+    "https://x-apikey.com/storefront/api/workflows"
+  ],
+  "rates": {
+    "credit_vnd": 1000,
+    "usd_exchange_rate": 26000,
+    "usdt_vnd_rate": 25000
+  },
+  "pricing_policy": {
+    "model": "Self-serve Pay-As-You-Go",
+    "minimum_topup": "~$1 USD",
+    "credit_value": "1 credit = 1,000 VND",
+    "monthly_lock_in": false,
+    "auto_refund_on_upstream_failure": true,
+    "summary": "Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure."
+  },
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "category": "chat",
+      "vendor": "DeepSeek",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 374,
+      "output_vnd_per_million": 1498,
+      "cache_read_vnd_per_million": 125,
+      "input_usd_per_million": 0.0144,
+      "output_usd_per_million": 0.0576,
+      "cache_read_usd_per_million": 0.0048
+    },
+    {
+      "id": "glm-5.3-flash",
+      "category": "chat",
+      "vendor": "Zhipu",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 505,
+      "output_vnd_per_million": 2527,
+      "cache_read_vnd_per_million": 253,
+      "input_usd_per_million": 0.0194,
+      "output_usd_per_million": 0.0972,
+      "cache_read_usd_per_million": 0.0097
+    },
+    {
+      "id": "gpt-2.6-flare",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 90,
+      "per_request_usd": 0.0035
+    },
+    {
+      "id": "gpt-2.6-flare-4k",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 190,
+      "per_request_usd": 0.0073
+    },
+    {
+      "id": "gpt-2.6-sunburst",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": false,
+      "per_request_vnd": 110,
+      "per_request_usd": 0.0042
+    },
+    {
+      "id": "gpt-2.6-sunburst-4k",
+      "category": "image",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "image-generation"
+      ],
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ],
+      "context_length": 8000,
+      "quota_type": 1,
+      "is_4k": true,
+      "per_request_vnd": 210,
+      "per_request_usd": 0.0081
+    },
+    {
+      "id": "gpt-6-astra",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 7020,
+      "output_vnd_per_million": 35100,
+      "cache_read_vnd_per_million": 1755,
+      "input_usd_per_million": 0.27,
+      "output_usd_per_million": 1.35,
+      "cache_read_usd_per_million": 0.0675
+    },
+    {
+      "id": "gpt-6-luna",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 390,
+      "output_vnd_per_million": 1950,
+      "cache_read_vnd_per_million": 98,
+      "input_usd_per_million": 0.015,
+      "output_usd_per_million": 0.075,
+      "cache_read_usd_per_million": 0.0038
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 2340,
+      "output_vnd_per_million": 11700,
+      "cache_read_vnd_per_million": 585,
+      "input_usd_per_million": 0.09,
+      "output_usd_per_million": 0.45,
+      "cache_read_usd_per_million": 0.0225
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 1170,
+      "output_vnd_per_million": 5850,
+      "cache_read_vnd_per_million": 293,
+      "input_usd_per_million": 0.045,
+      "output_usd_per_million": 0.225,
+      "cache_read_usd_per_million": 0.0113
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 5850,
+      "output_vnd_per_million": 29250,
+      "cache_read_vnd_per_million": 1463,
+      "input_usd_per_million": 0.225,
+      "output_usd_per_million": 1.125,
+      "cache_read_usd_per_million": 0.0563
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 2340,
+      "output_vnd_per_million": 11700,
+      "cache_read_vnd_per_million": 585,
+      "input_usd_per_million": 0.09,
+      "output_usd_per_million": 0.45,
+      "cache_read_usd_per_million": 0.0225
+    },
+    {
+      "id": "hy4-flash",
+      "category": "chat",
+      "vendor": "Tencent",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 390,
+      "output_vnd_per_million": 2340,
+      "cache_read_vnd_per_million": 156,
+      "input_usd_per_million": 0.015,
+      "output_usd_per_million": 0.09,
+      "cache_read_usd_per_million": 0.006
+    },
+    {
+      "id": "jev-1.13",
+      "category": "decision",
+      "vendor": "Jev",
+      "supported_endpoint_types": [
+        "systemone"
+      ],
+      "supported_endpoints": [
+        "/v1/systemone"
+      ],
+      "context_length": 64000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 1092,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.042,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "jev-1.14",
+      "category": "decision",
+      "vendor": "Jev",
+      "supported_endpoint_types": [
+        "systemone"
+      ],
+      "supported_endpoints": [
+        "/v1/systemone"
+      ],
+      "context_length": 64000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 1092,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.042,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "category": "chat",
+      "vendor": "MiniMax",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 468,
+      "output_vnd_per_million": 2340,
+      "cache_read_vnd_per_million": 234,
+      "input_usd_per_million": 0.018,
+      "output_usd_per_million": 0.09,
+      "cache_read_usd_per_million": 0.009
+    },
+    {
+      "id": "qwen3.8-flash",
+      "category": "chat",
+      "vendor": "Alibaba",
+      "supported_endpoint_types": [
+        "openai",
+        "anthropic",
+        "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 452,
+      "output_vnd_per_million": 2262,
+      "cache_read_vnd_per_million": 226,
+      "input_usd_per_million": 0.0174,
+      "output_usd_per_million": 0.087,
+      "cache_read_usd_per_million": 0.0087
+    },
+    {
+      "id": "text-embedding-3-large",
+      "category": "embedding",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "embeddings"
+      ],
+      "supported_endpoints": [
+        "/v1/embeddings"
+      ],
+      "context_length": 8192,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 2600,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
+    },
+    {
+      "id": "text-embedding-3-small",
+      "category": "embedding",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "embeddings"
+      ],
+      "supported_endpoints": [
+        "/v1/embeddings"
+      ],
+      "context_length": 8192,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 338,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.013,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
+    }
+  ],
+  "summary": {
+    "total_models": 19,
+    "chat_models": [
+      "deepseek-v4.1-flash-1017",
+      "glm-5.3-flash",
+      "gpt-6-astra",
+      "gpt-6-luna",
+      "gpt-6.1-sol",
+      "gpt-6.1-terra",
+      "gpt-6.2-astra",
+      "gpt-6.2-sol",
+      "hy4-flash",
+      "minimax-m3.1-flash",
+      "qwen3.8-flash"
+    ],
+    "image_models": [
+      "gpt-2.6-flare",
+      "gpt-2.6-flare-4k",
+      "gpt-2.6-sunburst",
+      "gpt-2.6-sunburst-4k"
+    ],
+    "embedding_models": [
+      "text-embedding-3-large",
+      "text-embedding-3-small"
+    ],
+    "decision_models": [
+      "jev-1.13",
+      "jev-1.14"
+    ],
+    "recommended_chat_model": "deepseek-v4.1-flash-1017",
+    "recommended_image_4k_model": "gpt-2.6-flare-4k"
+  },
+  "xvoice": {
+    "tier": "studio",
+    "vnd_per_credit": 6.32,
+    "tts_endpoint": "https://x-apikey.com/api/xvoice/tts",
+    "enabled_features": [
+      "dialogue",
+      "dubbing",
+      "history",
+      "isolator",
+      "ivc",
+      "pronunciation_dictionaries",
+      "sfx",
+      "sts",
+      "stt",
+      "stt_realtime",
+      "tts",
+      "voice_changer",
+      "voice_design",
+      "voices"
+    ]
+  },
+  "comfyui": {
+    "proxy_endpoint": "https://api.x-apikey.com/v1/xcomfy",
+    "workflow_sku_count": 0
+  },
+  "storefront": {
+    "total_skus": 877,
+    "categories": {
+      "other": 348,
+      "gmail_hotmail": 110,
+      "tiktok": 48,
+      "chatgpt_openai": 35,
+      "vpn": 33,
+      "capcut": 26,
+      "social": 23,
+      "eleven_suno": 21,
+      "minimax": 20,
+      "ai_video_image": 19,
+      "office_cloud": 18,
+      "veo_gemini": 16,
+      "zoom": 15,
+      "adobe": 14,
+      "telegram": 11,
+      "vieon": 11,
+      "learning": 10,
+      "autodesk": 9,
+      "streaming": 9,
+      "discord": 8,
+      "duolingo": 8,
+      "kling": 8,
+      "design_tools": 7,
+      "higgsfield": 7,
+      "ai_chat": 5,
+      "gpm": 5,
+      "meitu": 5,
+      "netflix": 5,
+      "openart_dreamina": 5,
+      "grok": 4,
+      "kahoot": 4,
+      "notion": 3,
+      "figma": 2,
+      "picsart": 2,
+      "runway": 1,
+      "wink": 1,
+      "youtube": 1
+    },
+    "sample_skus": [
+      {
+        "id": "94735a8f67b56e3c",
+        "name": "24h-48h- No Gmail - Mặc định",
+        "description": "",
+        "category": "gmail_hotmail",
+        "category_name": "😀 Gmail / Hotmail",
+        "price_vnd": 2000,
+        "price_credit": 2,
+        "in_stock": true
+      },
+      {
+        "id": "6ae449bf2b7cb436",
+        "name": "ACC VEO 3 ULTRA X20 15K CREDITS 24H Bảo hành Full",
+        "description": "🎬 VEO3 – GÓI SỬ DỤNG 24H\n\n✅ Chỉ sử dụng VEO3 FLOW GOOGLE tạo ảnh video\n✅ Thời hạn: 24h kể từ thời điểm kích hoạt, bất kể đã sử dụng hết hay chưa.\n\n🛡 CHÍNH SÁCH HỖ TRỢ & BẢO HÀNH\n\n- Shop hỗ trợ đăng nhập và test tạo video. Sau khi tạo video thành công, đơn hàng được xem là hoàn tất, không bảo hành lỗi phát sinh trong quá trình sử dụng.\n- Hỗ trợ cài đặt từ xa qua UltraViewer hoặc TeamViewer. Nếu khách không đồng ý với hình thức hỗ trợ này, shop sẽ hoàn tiền.\n- Sau khi mua, vui lòng liên hệ ADMIN kèm mã đơn để được hỗ trợ đăng nhập.\n\n⚠ Vui lòng đọc kỹ chính sách trước khi mua để tránh tranh chấp!",
+        "category": "veo_gemini",
+        "category_name": "✨ Veo / Gemini",
+        "price_vnd": 360000,
+        "price_credit": 360,
+        "in_stock": true
+      },
+      {
+        "id": "e749643e0eb02305",
+        "name": "ACC ZOOM PRO 28 NGÀY Bảo hành Full",
+        "description": "Zoom Pro 100 members, 30 giờ mỗi cuộc họp\nĐịnh dạng: Email|Pass|Web mail\n\n📝 ✨ VÀI LƯU Ý QUAN TRỌNG  GỬI ĐẾN BẠN ✨\n\nCảm ơn bạn đã tin tưởng và nâng cấp tài khoản Zoom tại! Để quá trình sử dụng của bạn được suôn sẻ và nhận được hỗ trợ tốt nhất, bạn vui lòng lưu ý giúp shop vài điểm nhỏ sau nhé:\n\n🔑 Về mật khẩu tài khoản:\n- Để shop có thể hỗ trợ bạn tức thì khi có sự cố phát sinh, bạn vui lòng không thay đổi mật khẩu trong thời gian sử dụng gói cước. Nếu có thay đổi, bạn đừng quên báo lại mật khẩu mới cho shop nhé!\n\n📲 Về xác thực hai yếu tố (2FA):\n- Trong quá trình đăng nhập, nếu màn hình hiển thị yêu cầu xác thực 2 yếu tố, bạn chỉ cần chọn \"Bỏ qua\"…\n\n✨ Lưu ý về việc lấy code otp ở web, nếu check mail thấy mã 333333 thì các bác phải nhấn vào mã đó để ra nội dung chứa code chuẩn 6 số nhé, đừng nhập mã 333333 là sai nhé, nếu bị khóa đợi 30 phút nó mở lại",
+        "category": "zoom",
+        "category_name": "",
+        "price_vnd": 90000,
+        "price_credit": 90,
+        "in_stock": true
+      },
+      {
+        "id": "fe8a40d4cf504348",
+        "name": "Adguard VPN 7 Ngày Bảo hành Full",
+        "description": "Tài khoản Adguard VPN 7 Ngày BHF\nĐịnh dạng: Email|Pass|Web otp",
+        "category": "vpn",
+        "category_name": "",
+        "price_vnd": 24000,
+        "price_credit": 24,
+        "in_stock": true
+      },
+      {
+        "id": "9deeb59221bf683e",
+        "name": "🔥Admin Autodesk All Apps 250 Users 1 Năm - Bảo hành 1 Tháng",
+        "description": "Autodesk All Apps (34 ứng dụng) – Thời hạn 1 năm\nBạn có thể thêm bất kỳ người dùng hoặc địa chỉ email nào. Bảng điều khiển cho phép cấp tối đa 3.000 giấy phép cho mỗi sản phẩm Autodesk, có thể gán cho cùng một người dùng hoặc các người dùng khác nhau.\n⚠ KHÔNG BẢO HÀNH — CHỈ BẢO HÀNH ĐĂNG NHẬP (LOGIN)",
+        "category": "autodesk",
+        "category_name": "",
+        "price_vnd": 480000,
+        "price_credit": 480,
+        "in_stock": true
+      },
+      {
+        "id": "a9a7a35be54f0222",
+        "name": "ADMIN CHAT GPT BUSINESS 1M (W24H)",
+        "description": "Chat GPT Business 1 Month - Warranty 24 hours\n\n- Can add 4 slots\n- Format: mail | password | 2FA\n- Website 2FA: https://2fa.live/",
+        "category": "chatgpt_openai",
+        "category_name": "⚡ ChatGPT / OpenAI",
+        "price_vnd": 215000,
+        "price_credit": 215,
+        "in_stock": true
+      },
+      {
+        "id": "6dd639b2ee8aeb0b",
+        "name": "ADMIN Netflix Premium 4K 1TH (Bảo hành Full)",
+        "description": "📌 LƯU Ý QUAN TRỌNG TRƯỚC KHI MUA\n\n⏳ Thời hạn: Ngẫu nhiên từ 25–30 ngày. Khách mua muộn có thể nhận tài khoản còn ít ngày hơn, mong mọi người thông cảm.\n\n🌍 Có 1 số quốc gia bị chặn cần fake IP VIETNAM\n\n📱 Hỗ trợ: Điện thoại, máy tính và TV.\n\n🔐 Định dạng tài khoản:\nEmail Netflix| Hồ sơ | Mã PIN | Link lấy OTP\n\nHướng dẫn đăng nhập :\nB1 . Nhập Email\nB2. Nhấp link OTP lấy mã đăng nhập\nB3. Chọn hồ sơ được cấp + mã PIN\nDone",
+        "category": "netflix",
+        "category_name": "",
+        "price_vnd": 282000,
+        "price_credit": 282,
+        "in_stock": true
+      },
+      {
+        "id": "01ab69e80c1d7a13",
+        "name": "ADMIN Super Duolingo Family DUOLINGO | ADD 5 SLOT 1 NĂM Bảo hành Full",
+        "description": "KHÔNG THAY ĐỔI THÔNG TIN TÀI KHOẢN\n\nBẢO HÀNH 1 NĂM\n\nMỜI ĐƯỢC 5 THÀNH VIÊN\n\nBẢO HÀNH FULL",
+        "category": "duolingo",
+        "category_name": "😃 Duolingo",
+        "price_vnd": 1624000,
+        "price_credit": 1624,
+        "in_stock": true
+      },
+      {
+        "id": "c5b5bb8874305da7",
+        "name": "Adobe - Adobe All Apps 1M (W5D)",
+        "description": "📝 EMAIL|PASSWORD|ADOBE PASSWORD|REFRESH_TOKEN|CLIEND_ID\nRead the code at: https://dongvanfb.net/read_mail_box\nNote: If you get the wrong Adobe password, read the email to log in. If you need to read the email, please delete the Adobe password to read it.\nFor account security, please change your email and Adobe passwords for the best security.",
+        "category": "adobe",
+        "category_name": "😎 Adobe",
+        "price_vnd": 108000,
+        "price_credit": 108,
+        "in_stock": true
+      },
+      {
+        "id": "3eb7faad7e3f9bc9",
+        "name": "Bot bán hàng tự động telegram - 1 năm Bảo hành Full ( Bot USDT )",
+        "description": "🌍 **CƠ HỘI KINH DOANH ONLINE – XÂY DỰNG HỆ THỐNG BÁN HÀNG CỦA RIÊNG BẠN!**\n\n🚀 **TÍCH HỢP TOÀN BỘ SẢN PHẨM CỦA SHOP**\n- Sở hữu nguồn hàng đa dạng, sẵn sàng kinh doanh.\n- Không mất thời gian tìm kiếm và xây dựng nguồn cung.\n- Dễ dàng mở rộng danh mục, tiếp cận nhiều khách hàng.\n- Chủ động bán hàng, phát triển thương hiệu và gia tăng lợi nhuận.\n\n💎 **ĐẦU TƯ MỘT LẦN – KINH DOANH CẢ NĂM**\n- ✅ Bảo hành trọn 12 tháng.\n- ✅ Không phát sinh chi phí duy trì trong 1 năm.\n- ✅ Tận dụng toàn bộ hệ sinh thái sản phẩm của Shop.\n- ✅ Tiết kiệm thời gian, tối ưu chi phí, mở rộng cơ hội kinh doanh.\n\n🌐 **ĐIỀU KIỆN:** Chỉ dành cho khách hàng quốc tế, có địa chỉ ngoài Việt Nam.\n\n⚠ **CHÍNH SÁCH QUAN TRỌNG**\n- Không hoàn tiền sau khi mua vì bất kỳ lý do gì, trừ trường hợp pháp luật có quy định khác.\n- Vui lòng đọc kỹ thông tin, điều kiện sử dụng và chính sách bảo hành trước khi thanh toán.\n- Hoàn tất thanh toán đồng nghĩa với việc khách hàng xác nhận đã đọc và đồng ý với các điều khoản được công bố.\n\n🔥 **Một hệ thống – Hàng loạt sản phẩm – Nhiều cơ hội tạo doanh thu!**\n\n💰 Thay vì bắt đầu từ con số 0, hãy tận dụng nguồn sản phẩm sẵn có để xây dựng công việc kinh doanh của riêng bạn!",
+        "category": "telegram",
+        "category_name": "",
+        "price_vnd": 5600000,
+        "price_credit": 5600,
+        "in_stock": true
+      },
+      {
+        "id": "890252ccf11f823e",
+        "name": "🔥 CapCut - Capcut 6M - 7M Personal (FW)",
+        "description": "Currently, only a maximum of 2 devices can be used: 1 phone, 1 PC.\nNote: The package warranty does not cover other issues, including frequent access (this is Capcut's policy, user error). After purchase, change your email immediately to get the code at https://emailqu.com. The code will still be sent normally even if the website says \"Email not supported\". After 1-2 days, we cannot guarantee changing account information, so please change your email address immediately.\nGet code: https://emailqu.com",
+        "category": "capcut",
+        "category_name": "",
+        "price_vnd": 432000,
+        "price_credit": 432,
+        "in_stock": true
+      },
+      {
+        "id": "474a7b94a3e551c6",
+        "name": "Clone Discord Ngẫu nhiên IP Ngâm 1~6 Tháng Không bảo hành",
+        "description": "✅ Lấy Code Rambler.ru\n✅ User | Pass | Mail | Pass Mail\n⚠ Lưu ý khi mua clone\n• Clone bán ra được hệ thống tự động kiểm tra live 100%.\n• Shop không hỗ trợ bảo hành nếu khách ngâm hoặc sử dụng làm nick bị die.\n• Vui lòng mua thử 1–2 nick trước; dùng ổn rồi hãy mua số lượng lớn.\n• Sau khi mua, khách chủ động đổi mật khẩu. Shop không chịu trách nhiệm về mất mát phát sinh về sau.",
+        "category": "discord",
+        "category_name": "",
+        "price_vnd": 78000,
+        "price_credit": 78,
+        "in_stock": true
+      },
+      {
+        "id": "97043aa1342ba04e",
+        "name": "Code Linkedin Pre Career 3 tháng - Không bảo hành",
+        "description": "📍 FAKE IP Ấn Độ để nhận\n👤 Chỉ dành cho người dùng mới — chưa từng sử dụng Premium hoặc [paid-offer] miễn phí trước đây",
+        "category": "social",
+        "category_name": "",
+        "price_vnd": 48000,
+        "price_credit": 48,
+        "in_stock": true
+      },
+      {
+        "id": "01c5d95525d1de6d",
+        "name": "Dreamina 22k900 credit 1 th Bảo hành 2 Ngày",
+        "description": "",
+        "category": "openart_dreamina",
+        "category_name": "🪄 OpenArt / DREAMINA",
+        "price_vnd": 1680000,
+        "price_credit": 1680,
+        "in_stock": true
+      },
+      {
+        "id": "812e544458316f1a",
+        "name": "🔥 Elevenlabs - Redeem 1M credit (FW)",
+        "description": "🔥 ELEVENLABS & MINIMAX AI VOICE — ORIGINAL MODELS, OPTIMIZED CREDIT\nLifetime usage.\n\n📦 Vibi directly integrates ElevenLabs and MiniMax voice models into a single platform. Customers can still use the natural voice quality, familiar models, and operation without having to purchase expensive international accounts.\n\n💎 WHY CHOOSE VIBI?\n\n✅ Runs directly using ElevenLabs & MiniMax voice models, not simulated voices or just names.\n✅ Transparent credit consumption, no automatic multiplier and no hidden credit burning.\n✅ Standard models are approximately 1:1 equivalent to the original model.\n✅ Some models are optimized to reduce credit consumption by approximately 40-50%.\n✅ Over 10,000 multilingual voices with natural output quality.\n✅ Text-to-speech, voice cloning, voiceovers, and subtitle creation.\n✅ Integrates MiniMax, CapCut TTS, and many AI tools on the same account.\n✅ Credits are not limited monthly — use as much as you have left.\n✅ No need to buy or manage multiple separate accounts; fast operation on a single interface.\n✅ Instant activation with CDK, ready to use immediately after top-up.\n🛡 Full warranty if the code fails to activate, credits are added incorrectly, or any other issues occur. Technical issues from the Vibi system. Support is available for troubleshooting and resolution throughout the usage period.\n\n⚠ This product is credits used on Vibi to run the ElevenLabs and MiniMax models that are directly integrated.\n\n⚠ Each CDK can only be activated once. Please log in with the correct account before redeeming; used codes cannot be transferred to another account.\n\n🌐 Use at: https://vibi.pro",
+        "category": "eleven_suno",
+        "category_name": "",
+        "price_vnd": 447000,
+        "price_credit": 447,
+        "in_stock": true
+      }
+    ]
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "model_name": "deepseek-v4.1-flash-1017",
+      "vendor": "DeepSeek",
+      "share": 0.4206,
+      "total_tokens": 874776990
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "share": 0.4115,
+      "total_tokens": 855959783
+    },
+    {
+      "rank": 3,
+      "model_name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "share": 0.1094,
+      "total_tokens": 227606198
+    },
+    {
+      "rank": 4,
+      "model_name": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "share": 0.0412,
+      "total_tokens": 85776310
+    },
+    {
+      "rank": 5,
+      "model_name": "glm-5.3-flash",
+      "vendor": "Zhipu",
+      "share": 0.0086,
+      "total_tokens": 17923182
+    },
+    {
+      "rank": 6,
+      "model_name": "gpt-6-luna",
+      "vendor": "OpenAI",
+      "share": 0.004,
+      "total_tokens": 8306295
+    },
+    {
+      "rank": 7,
+      "model_name": "gpt-6.1-terra",
+      "vendor": "OpenAI",
+      "share": 0.0015,
+      "total_tokens": 3035836
+    },
+    {
+      "rank": 8,
+      "model_name": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "share": 0.0008,
+      "total_tokens": 1646285
+    },
+    {
+      "rank": 9,
+      "model_name": "gpt-2.6-flare",
+      "vendor": "OpenAI",
+      "share": 0.0008,
+      "total_tokens": 1640510
+    },
+    {
+      "rank": 10,
+      "model_name": "hy4-flash",
+      "vendor": "Tencent",
+      "share": 0.0007,
+      "total_tokens": 1432092
+    }
+  ],
+  "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
+  "diff": {
+    "added_models": [],
+    "removed_models": [],
+    "price_changes": []
+  }
+}

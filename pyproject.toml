@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-apikey-mcp"
+version = "0.1.0"
+description = "Official MCP Server for X-APIKEY (x-apikey.com) — Unified OpenAI-compatible LLMs, 4K Image Generation, XVoice Studio TTS, and B2B Digital Catalog with one pay-as-you-go API key."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "thieuhoangviet", email = "91253307+thieuhoangviet@users.noreply.github.com" }
+]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "x-apikey",
+  "openai-compatible",
+  "ai-gateway",
+  "llm",
+  "image-generation",
+  "tts",
+  "xvoice",
+  "comfyui"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://x-apikey.com"
+Repository = "https://github.com/thieuhoangviet/x-apikey-mcp"
+Issues = "https://github.com/thieuhoangviet/x-apikey-mcp/issues"
+Documentation = "https://github.com/thieuhoangviet/x-apikey-mcp#readme"
+
+[project.scripts]
+x-apikey-mcp = "x_apikey_mcp.server:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+x_apikey_mcp = ["*.json"]

@@ -1,0 +1,65 @@
+{
+  "manifest_version": "0.3",
+  "name": "x-apikey-mcp",
+  "display_name": "X-APIKEY MCP Server",
+  "version": "0.1.0",
+  "description": "Unified OpenAI-compatible LLMs, 4K images, XVoice Studio TTS, and B2B digital catalog via one API key.",
+  "author": {
+    "name": "thieuhoangviet",
+    "url": "https://github.com/thieuhoangviet"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thieuhoangviet/x-apikey-mcp"
+  },
+  "homepage": "https://x-apikey.com",
+  "documentation": "https://x-apikey.com/docs",
+  "icon": "assets/logo-400x400.png",
+  "license": "MIT",
+  "server": {
+    "type": "python",
+    "entry_point": "src/x_apikey_mcp/server.py",
+    "mcp_config": {
+      "command": "python",
+      "args": [
+        "${__dirname}/src/x_apikey_mcp/server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "${__dirname}/src",
+        "PYTHONUTF8": "1",
+        "XAPIKEY_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "xapikey_list_live_models",
+      "description": "Fetch live active LLM, 4K image, embedding, and decision models with VND/USD pricing from x-apikey.com."
+    },
+    {
+      "name": "xapikey_chat_completion",
+      "description": "Call OpenAI-compatible chat and reasoning LLMs via https://api.x-apikey.com/v1/chat/completions."
+    },
+    {
+      "name": "xapikey_generate_image",
+      "description": "Generate standard or native 4K images via https://api.x-apikey.com/v1/images/generations."
+    },
+    {
+      "name": "xapikey_xvoice_tts",
+      "description": "Synthesize Studio MP3 narration via XVoice Studio (https://x-apikey.com/api/xvoice/tts)."
+    },
+    {
+      "name": "xapikey_search_digital_catalog",
+      "description": "Search active B2B digital developer and cloud SKUs from x-apikey.com."
+    }
+  ],
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "X-APIKEY API Key",
+      "description": "Optional for live model listing; required for LLM chat, 4K image, and XVoice TTS tools (https://x-apikey.com).",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

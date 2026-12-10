@@ -1,0 +1,117 @@
+name: Publish to Official MCP Registry
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release tag version (without leading v, e.g. 0.1.0)"
+        required: true
+        default: "0.1.0"
+
+permissions:
+  id-token: write
+  contents: write
+
+env:
+  MCP_PUBLISHER_VERSION: v1.8.23
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Resolve version
+        id: ver
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            VERSION="${{ github.event.inputs.version }}"
+          else
+            VERSION="${GITHUB_REF#refs/tags/v}"
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Build x-apikey-mcp.mcpb bundle and update server.json
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, zipfile
+          from pathlib import Path
+
+          version = os.environ["VERSION"]
+          bundle_path = Path("x-apikey-mcp.mcpb")
+
+          manifest = json.loads(Path("manifest.json").read_text(encoding="utf-8"))
+          manifest["version"] = version
+          Path("manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+
+          files_to_pack = [
+              "manifest.json",
+              "README.md",
+              "LICENSE",
+              "pyproject.toml",
+              "assets/logo-400x400.png",
+              "catalog/live_snapshot.json",
+              "src/x_apikey_mcp/__init__.py",
+              "src/x_apikey_mcp/server.py",
+              "src/x_apikey_mcp/live_snapshot.json",
+          ]
+          with zipfile.ZipFile(bundle_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+              for rel in files_to_pack:
+                  zf.write(rel, arcname=rel)
+
+          sha256 = hashlib.sha256(bundle_path.read_bytes()).hexdigest()
+          srv = json.loads(Path("server.json").read_text(encoding="utf-8"))
+          srv["version"] = version
+          srv["packages"][0]["identifier"] = (
+              f"https://github.com/thieuhoangviet/x-apikey-mcp/releases/download/v{version}/x-apikey-mcp.mcpb"
+          )
+          srv["packages"][0]["fileSha256"] = sha256
+          Path("server.json").write_text(json.dumps(srv, indent=2) + "\n", encoding="utf-8")
+          print(f"Built {bundle_path} ({bundle_path.stat().st_size}B) sha256={sha256}")
+          PY
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
+
+      - name: Upload MCPB Release Asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.version }}
+          name: X-APIKEY MCP Server v${{ steps.ver.outputs.version }}
+          files: x-apikey-mcp.mcpb
+          generate_release_notes: true
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@v3
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Authenticate to Official MCP Registry via GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish to Official MCP Registry
+        run: ./mcp-publisher publish

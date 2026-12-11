@@ -406,12 +406,11 @@ def build_live_snapshot(previous_snapshot: dict[str, Any] | None = None) -> dict
         status_data = {}
 
     credit_vnd = 1000
-    usd_exchange_rate = float(status_data.get("usd_exchange_rate") or status_data.get("price") or 26000)
-    if usd_exchange_rate <= 0:
-        usd_exchange_rate = 26000.0
-    usd_rate_num: int | float = (
-        int(usd_exchange_rate) if usd_exchange_rate.is_integer() else usd_exchange_rate
-    )
+    raw_rate = float(status_data.get("usd_exchange_rate") or status_data.get("price") or 0)
+    # x-apikey.com switched /api/status display_currency to USD (usd_exchange_rate == 1) on 2026-12-11;
+    # keep 26,000 VND/USD as the VND conversion reference when the API reports 1.
+    vnd_per_usd = raw_rate if raw_rate > 100 else 26000.0
+    usd_rate_num: int | float = int(vnd_per_usd) if vnd_per_usd.is_integer() else vnd_per_usd
 
     raw_usdt = status_data.get("usdt_vnd_rate") or status_data.get("usdt_exchange_rate") or 25000
     usdt_val = float(raw_usdt)
@@ -451,25 +450,46 @@ def build_live_snapshot(previous_snapshot: dict[str, Any] | None = None) -> dict
         }
 
         if quota_type == 1:
-            per_req_vnd_raw = rm.get("image_vnd_per_call")
-            if per_req_vnd_raw is None:
-                per_req_vnd_raw = rm.get("model_price") or 0
-            per_req_vnd = float(per_req_vnd_raw)
-            per_req_vnd_clean: int | float = int(per_req_vnd) if per_req_vnd.is_integer() else per_req_vnd
+            if rm.get("image_usd_per_call") is not None:
+                per_req_usd = float(rm["image_usd_per_call"])
+            elif rm.get("image_vnd_per_call") is not None:
+                per_req_usd = float(rm["image_vnd_per_call"]) / vnd_per_usd
+            elif raw_rate <= 100 and rm.get("model_price") is not None:
+                per_req_usd = float(rm["model_price"])
+            else:
+                per_req_usd = float(rm.get("model_price") or 0) / vnd_per_usd
+
+            if rm.get("image_vnd_per_call") is not None:
+                per_req_vnd = float(rm["image_vnd_per_call"])
+            else:
+                per_req_vnd = round(per_req_usd * vnd_per_usd)
+
+            per_req_vnd_clean: int | float = int(per_req_vnd) if float(per_req_vnd).is_integer() else per_req_vnd
             entry["per_request_vnd"] = per_req_vnd_clean
-            entry["per_request_usd"] = round(per_req_vnd / usd_exchange_rate, 4)
+            entry["per_request_usd"] = round(per_req_usd, 4)
         else:
-            in_vnd = float(rm.get("input_vnd_per_million") or 0)
-            out_vnd = float(rm.get("output_vnd_per_million") or 0)
-            cache_vnd = float(rm.get("cache_read_vnd_per_million") or 0)
+            if rm.get("input_usd_per_million") is not None:
+                in_usd = float(rm["input_usd_per_million"])
+                out_usd = float(rm.get("output_usd_per_million") or 0)
+                cache_usd = float(rm.get("cache_read_usd_per_million") or 0)
+                in_vnd = float(rm["input_vnd_per_million"]) if rm.get("input_vnd_per_million") is not None else round(in_usd * vnd_per_usd)
+                out_vnd = float(rm["output_vnd_per_million"]) if rm.get("output_vnd_per_million") is not None else round(out_usd * vnd_per_usd)
+                cache_vnd = float(rm["cache_read_vnd_per_million"]) if rm.get("cache_read_vnd_per_million") is not None else round(cache_usd * vnd_per_usd)
+            else:
+                in_vnd = float(rm.get("input_vnd_per_million") or 0)
+                out_vnd = float(rm.get("output_vnd_per_million") or 0)
+                cache_vnd = float(rm.get("cache_read_vnd_per_million") or 0)
+                in_usd = in_vnd / vnd_per_usd
+                out_usd = out_vnd / vnd_per_usd
+                cache_usd = cache_vnd / vnd_per_usd
 
-            entry["input_vnd_per_million"] = int(in_vnd) if in_vnd.is_integer() else in_vnd
-            entry["output_vnd_per_million"] = int(out_vnd) if out_vnd.is_integer() else out_vnd
-            entry["cache_read_vnd_per_million"] = int(cache_vnd) if cache_vnd.is_integer() else cache_vnd
+            entry["input_vnd_per_million"] = int(in_vnd) if float(in_vnd).is_integer() else in_vnd
+            entry["output_vnd_per_million"] = int(out_vnd) if float(out_vnd).is_integer() else out_vnd
+            entry["cache_read_vnd_per_million"] = int(cache_vnd) if float(cache_vnd).is_integer() else cache_vnd
 
-            entry["input_usd_per_million"] = round(in_vnd / usd_exchange_rate, 4)
-            entry["output_usd_per_million"] = round(out_vnd / usd_exchange_rate, 4)
-            entry["cache_read_usd_per_million"] = round(cache_vnd / usd_exchange_rate, 4)
+            entry["input_usd_per_million"] = round(in_usd, 4)
+            entry["output_usd_per_million"] = round(out_usd, 4)
+            entry["cache_read_usd_per_million"] = round(cache_usd, 4)
 
         models.append(entry)
 
@@ -484,8 +504,8 @@ def build_live_snapshot(previous_snapshot: dict[str, Any] | None = None) -> dict
         cheapest_chat = min(
             chat_objs,
             key=lambda m: (
-                float(m.get("input_vnd_per_million") or 1e12),
-                float(m.get("output_vnd_per_million") or 1e12),
+                float(m.get("input_usd_per_million") or 1e12),
+                float(m.get("output_usd_per_million") or 1e12),
                 str(m["id"]),
             ),
         )
@@ -497,12 +517,12 @@ def build_live_snapshot(previous_snapshot: dict[str, Any] | None = None) -> dict
     if image_4k_objs:
         recommended_image_4k = min(
             image_4k_objs,
-            key=lambda m: (float(m.get("per_request_vnd") or 1e12), str(m["id"])),
+            key=lambda m: (float(m.get("per_request_usd") or 1e12), str(m["id"])),
         )["id"]
     elif image_objs:
         recommended_image_4k = min(
             image_objs,
-            key=lambda m: (float(m.get("per_request_vnd") or 1e12), str(m["id"])),
+            key=lambda m: (float(m.get("per_request_usd") or 1e12), str(m["id"])),
         )["id"]
 
     # Rankings (top 10)
@@ -587,7 +607,16 @@ def build_live_snapshot(previous_snapshot: dict[str, Any] | None = None) -> dict
         },
         "xvoice": {
             "tier": mask_external_text(str(xvoice_payload.get("tier") or "studio")),
-            "vnd_per_credit": xvoice_payload.get("vnd_per_credit"),
+            "usd_per_credit": xvoice_payload.get("usd_per_credit") if isinstance(xvoice_payload, dict) else None,
+            "vnd_per_credit": (
+                xvoice_payload.get("vnd_per_credit")
+                if isinstance(xvoice_payload, dict) and xvoice_payload.get("vnd_per_credit") is not None
+                else (
+                    round(float(xvoice_payload["usd_per_credit"]) * vnd_per_usd, 2)
+                    if isinstance(xvoice_payload, dict) and xvoice_payload.get("usd_per_credit") is not None
+                    else None
+                )
+            ),
             "tts_endpoint": f"{ORIGIN}/api/xvoice/tts",
             "enabled_features": enabled_xvoice_features,
         },
@@ -661,6 +690,11 @@ def render_catalog_block_inner(snapshot: dict[str, Any]) -> str:
                 f"| `{m['id']}` | {m['vendor']} | {flag_4k} | {req_usd} | {req_vnd} |"
             )
 
+    xvoice_rate = (
+        f"${float(xvoice['usd_per_credit']):.6f}/credit (~{xvoice['vnd_per_credit']} VND/credit)"
+        if xvoice.get("usd_per_credit") is not None and xvoice.get("vnd_per_credit") is not None
+        else f"{xvoice.get('vnd_per_credit')} VND/credit"
+    )
     features_preview = ", ".join(f"`{f}`" for f in xvoice.get("enabled_features", []))
     lines.extend(
         [
@@ -670,7 +704,7 @@ def render_catalog_block_inner(snapshot: dict[str, Any]) -> str:
             f"- **Total Active Models:** `{summary['total_models']}` "
             f"(Recommended low-cost chat: `{summary['recommended_chat_model']}`, "
             f"4K image: `{summary['recommended_image_4k_model']}`)",
-            f"- **XVoice Studio (`{xvoice['tier']}` tier):** `{xvoice['vnd_per_credit']} VND/credit` "
+            f"- **XVoice Studio (`{xvoice['tier']}` tier):** `{xvoice_rate}` "
             f"at `{xvoice['tts_endpoint']}` — enabled: {features_preview}",
             f"- **ComfyUI Cloud Proxy:** `{comfy['proxy_endpoint']}` "
             f"(`{comfy['workflow_sku_count']}` workflow bundles)",

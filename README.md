@@ -154,7 +154,7 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 ## Live X-APIKEY Model & Pricing Catalog (Auto-Synced Every 6 Hours)
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-11T11:41:47Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-11T15:25:20Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 
@@ -162,13 +162,13 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 
 | Model ID | Category | Vendor | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `deepseek-v4.1-flash-1017` | chat | DeepSeek | 1,048,576 | $0.0144 | $0.0576 | $0.0048 | 374 | 1,498 |
-| `gpt-6-astra` | chat | OpenAI | 1,048,576 | $0.2700 | $1.3500 | $0.0675 | 7,020 | 35,100 |
-| `gpt-6-luna` | chat | OpenAI | 1,048,576 | $0.0150 | $0.0750 | $0.0038 | 390 | 1,950 |
-| `gpt-6.1-sol` | chat | OpenAI | 1,048,576 | $0.0900 | $0.4500 | $0.0225 | 2,340 | 11,700 |
-| `gpt-6.1-terra` | chat | OpenAI | 1,048,576 | $0.0450 | $0.2250 | $0.0113 | 1,170 | 5,850 |
-| `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.2250 | $1.1250 | $0.0563 | 5,850 | 29,250 |
-| `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.0900 | $0.4500 | $0.0225 | 2,340 | 11,700 |
+| `deepseek-v4.1-flash-1017` | chat | DeepSeek | 1,048,576 | $0.0300 | $0.1200 | $0.0006 | 780 | 3,120 |
+| `gpt-6-astra` | chat | OpenAI | 1,048,576 | $1.0000 | $5.0000 | $0.1000 | 26,000 | 130,000 |
+| `gpt-6-luna` | chat | OpenAI | 1,048,576 | $0.0100 | $0.0500 | $0.0010 | 260 | 1,300 |
+| `gpt-6.1-sol` | chat | OpenAI | 1,048,576 | $0.2000 | $1.0000 | $0.0100 | 5,200 | 26,000 |
+| `gpt-6.1-terra` | chat | OpenAI | 1,048,576 | $0.1000 | $0.5000 | $0.0050 | 2,600 | 13,000 |
+| `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.8000 | $4.0000 | $0.0400 | 20,800 | 104,000 |
+| `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.2000 | $1.0000 | $0.0100 | 5,200 | 26,000 |
 | `jev-1.13` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
 | `jev-1.14` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
 | `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.1000 | $0.0000 | $0.0000 | 2,600 | 0 |
@@ -178,14 +178,14 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 
 | Model ID | Vendor | 4K | Price ($/req) | Price (VND/req) |
 | :--- | :--- | :---: | ---: | ---: |
-| `gpt-2.6-flare` | OpenAI | Standard | $0.0035 | 90 |
-| `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0073 | 190 |
-| `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 110 |
-| `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0081 | 210 |
+| `gpt-2.6-flare` | OpenAI | Standard | $0.0038 | 99 |
+| `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0078 | 203 |
+| `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 109 |
+| `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0082 | 213 |
 
 ### Unified Multimodal Capabilities
 
-- **Total Active Models:** `15` (Recommended low-cost chat: `deepseek-v4.1-flash-1017`, 4K image: `gpt-2.6-flare-4k`)
+- **Total Active Models:** `15` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`0` workflow bundles)
 - **Digital Storefront:** `724` active SKUs across `34` categories

@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-09T01:48:47Z",
+  "synced_at": "2026-12-11T09:16:20Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -13,7 +13,7 @@
   ],
   "rates": {
     "credit_vnd": 1000,
-    "usd_exchange_rate": 26000,
+    "usd_exchange_rate": 1,
     "usdt_vnd_rate": 25000
   },
   "pricing_policy": {
@@ -42,36 +42,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 374,
-      "output_vnd_per_million": 1498,
-      "cache_read_vnd_per_million": 125,
-      "input_usd_per_million": 0.0144,
-      "output_usd_per_million": 0.0576,
-      "cache_read_usd_per_million": 0.0048
-    },
-    {
-      "id": "glm-5.3-flash",
-      "category": "chat",
-      "vendor": "Zhipu",
-      "supported_endpoint_types": [
-        "openai",
-        "anthropic",
-        "openai-response"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 505,
-      "output_vnd_per_million": 2527,
-      "cache_read_vnd_per_million": 253,
-      "input_usd_per_million": 0.0194,
-      "output_usd_per_million": 0.0972,
-      "cache_read_usd_per_million": 0.0097
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "gpt-2.6-flare",
@@ -87,7 +63,7 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 90,
+      "per_request_vnd": 0.003462,
       "per_request_usd": 0.0035
     },
     {
@@ -104,7 +80,7 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 190,
+      "per_request_vnd": 0.007308,
       "per_request_usd": 0.0073
     },
     {
@@ -121,7 +97,7 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 110,
+      "per_request_vnd": 0.004231,
       "per_request_usd": 0.0042
     },
     {
@@ -138,7 +114,7 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 210,
+      "per_request_vnd": 0.008077,
       "per_request_usd": 0.0081
     },
     {
@@ -158,12 +134,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 7020,
-      "output_vnd_per_million": 35100,
-      "cache_read_vnd_per_million": 1755,
-      "input_usd_per_million": 0.27,
-      "output_usd_per_million": 1.35,
-      "cache_read_usd_per_million": 0.0675
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "gpt-6-luna",
@@ -182,12 +158,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 390,
-      "output_vnd_per_million": 1950,
-      "cache_read_vnd_per_million": 98,
-      "input_usd_per_million": 0.015,
-      "output_usd_per_million": 0.075,
-      "cache_read_usd_per_million": 0.0038
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "gpt-6.1-sol",
@@ -206,12 +182,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 2340,
-      "output_vnd_per_million": 11700,
-      "cache_read_vnd_per_million": 585,
-      "input_usd_per_million": 0.09,
-      "output_usd_per_million": 0.45,
-      "cache_read_usd_per_million": 0.0225
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "gpt-6.1-terra",
@@ -230,12 +206,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1170,
-      "output_vnd_per_million": 5850,
-      "cache_read_vnd_per_million": 293,
-      "input_usd_per_million": 0.045,
-      "output_usd_per_million": 0.225,
-      "cache_read_usd_per_million": 0.0113
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "gpt-6.2-astra",
@@ -254,12 +230,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 5850,
-      "output_vnd_per_million": 29250,
-      "cache_read_vnd_per_million": 1463,
-      "input_usd_per_million": 0.225,
-      "output_usd_per_million": 1.125,
-      "cache_read_usd_per_million": 0.0563
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "gpt-6.2-sol",
@@ -278,36 +254,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 2340,
-      "output_vnd_per_million": 11700,
-      "cache_read_vnd_per_million": 585,
-      "input_usd_per_million": 0.09,
-      "output_usd_per_million": 0.45,
-      "cache_read_usd_per_million": 0.0225
-    },
-    {
-      "id": "hy4-flash",
-      "category": "chat",
-      "vendor": "Tencent",
-      "supported_endpoint_types": [
-        "openai",
-        "anthropic",
-        "openai-response"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 390,
-      "output_vnd_per_million": 2340,
-      "cache_read_vnd_per_million": 156,
-      "input_usd_per_million": 0.015,
-      "output_usd_per_million": 0.09,
-      "cache_read_usd_per_million": 0.006
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.0,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
     },
     {
       "id": "jev-1.13",
@@ -322,10 +274,10 @@
       "context_length": 64000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1092,
+      "input_vnd_per_million": 0,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.042,
+      "input_usd_per_million": 0.0,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
     },
@@ -342,60 +294,12 @@
       "context_length": 64000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1092,
+      "input_vnd_per_million": 0,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.042,
+      "input_usd_per_million": 0.0,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
-    },
-    {
-      "id": "minimax-m3.1-flash",
-      "category": "chat",
-      "vendor": "MiniMax",
-      "supported_endpoint_types": [
-        "openai",
-        "anthropic",
-        "openai-response"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 468,
-      "output_vnd_per_million": 2340,
-      "cache_read_vnd_per_million": 234,
-      "input_usd_per_million": 0.018,
-      "output_usd_per_million": 0.09,
-      "cache_read_usd_per_million": 0.009
-    },
-    {
-      "id": "qwen3.8-flash",
-      "category": "chat",
-      "vendor": "Alibaba",
-      "supported_endpoint_types": [
-        "openai",
-        "anthropic",
-        "openai-response"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 452,
-      "output_vnd_per_million": 2262,
-      "cache_read_vnd_per_million": 226,
-      "input_usd_per_million": 0.0174,
-      "output_usd_per_million": 0.087,
-      "cache_read_usd_per_million": 0.0087
     },
     {
       "id": "text-embedding-3-large",
@@ -410,10 +314,10 @@
       "context_length": 8192,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 2600,
+      "input_vnd_per_million": 0,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.1,
+      "input_usd_per_million": 0.0,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
     },
@@ -430,28 +334,24 @@
       "context_length": 8192,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 338,
+      "input_vnd_per_million": 0,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
-      "input_usd_per_million": 0.013,
+      "input_usd_per_million": 0.0,
       "output_usd_per_million": 0.0,
       "cache_read_usd_per_million": 0.0
     }
   ],
   "summary": {
-    "total_models": 19,
+    "total_models": 15,
     "chat_models": [
       "deepseek-v4.1-flash-1017",
-      "glm-5.3-flash",
       "gpt-6-astra",
       "gpt-6-luna",
       "gpt-6.1-sol",
       "gpt-6.1-terra",
       "gpt-6.2-astra",
-      "gpt-6.2-sol",
-      "hy4-flash",
-      "minimax-m3.1-flash",
-      "qwen3.8-flash"
+      "gpt-6.2-sol"
     ],
     "image_models": [
       "gpt-2.6-flare",
@@ -472,7 +372,7 @@
   },
   "xvoice": {
     "tier": "studio",
-    "vnd_per_credit": 6.32,
+    "vnd_per_credit": null,
     "tts_endpoint": "https://x-apikey.com/api/xvoice/tts",
     "enabled_features": [
       "dialogue",
@@ -496,45 +396,42 @@
     "workflow_sku_count": 0
   },
   "storefront": {
-    "total_skus": 881,
+    "total_skus": 725,
     "categories": {
-      "other": 348,
-      "gmail_hotmail": 114,
+      "other": 312,
+      "gmail_hotmail": 110,
       "tiktok": 48,
-      "chatgpt_openai": 35,
-      "vpn": 35,
-      "capcut": 24,
-      "social": 23,
-      "eleven_suno": 21,
-      "minimax": 20,
-      "ai_video_image": 19,
-      "office_cloud": 18,
-      "veo_gemini": 17,
-      "zoom": 15,
+      "chatgpt_openai": 31,
+      "capcut": 26,
+      "social": 21,
+      "vpn": 19,
       "adobe": 14,
+      "ai_video_image": 14,
+      "veo_gemini": 12,
+      "office_cloud": 11,
       "telegram": 11,
-      "vieon": 11,
-      "autodesk": 9,
-      "learning": 9,
-      "streaming": 9,
-      "discord": 8,
-      "duolingo": 8,
-      "kling": 8,
-      "design_tools": 7,
-      "higgsfield": 7,
+      "eleven_suno": 10,
+      "minimax": 10,
+      "zoom": 10,
+      "streaming": 8,
+      "kling": 6,
+      "learning": 6,
       "ai_chat": 5,
+      "design_tools": 5,
       "gpm": 5,
-      "meitu": 5,
       "netflix": 5,
-      "openart_dreamina": 5,
-      "grok": 4,
-      "kahoot": 4,
-      "notion": 3,
-      "figma": 2,
-      "picsart": 2,
+      "autodesk": 4,
+      "higgsfield": 4,
+      "vieon": 4,
+      "duolingo": 3,
+      "grok": 3,
+      "youtube": 2,
+      "figma": 1,
+      "meitu": 1,
+      "notion": 1,
+      "picsart": 1,
       "runway": 1,
-      "wink": 1,
-      "youtube": 1
+      "wink": 1
     },
     "sample_skus": [
       {
@@ -543,8 +440,8 @@
         "description": "📝 Product Description\nAdobe Cloud Pro Full App 100GB 4 Months\nPersonal Account\nEmail | Email Password | Adobe Password\nExpiration Date: 4 months\nMaximum 2 devices\nIf the package is lost during use, please message me to get a new account\nImportant Note: Do not change the email address, only change the Adobe password. If a change of email address is detected, we will not provide warranty service.\nIf the package is lost and we find it was due to using more than 2 devices, the warranty will be void. Please note this, shops.",
         "category": "adobe",
         "category_name": "",
-        "price_vnd": 1104000,
-        "price_credit": 1104,
+        "price_vnd": 42.4695,
+        "price_credit": 42.4695,
         "in_stock": true
       },
       {
@@ -553,8 +450,8 @@
         "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
         "category": "ai_chat",
         "category_name": "💡 AI Chat",
-        "price_vnd": 1903000,
-        "price_credit": 1903,
+        "price_vnd": 73.187692,
+        "price_credit": 73.187692,
         "in_stock": true
       },
       {
@@ -563,18 +460,18 @@
         "description": "Heygen Pro\n🔥 1000 credit\n🛡 Bảo hành: 2 ngày\n📦 Tài khoản cấp sẵn",
         "category": "ai_video_image",
         "category_name": "🖼 AI Ảnh / Video",
-        "price_vnd": 644000,
-        "price_credit": 644,
+        "price_vnd": 24.769231,
+        "price_credit": 24.769231,
         "in_stock": true
       },
       {
-        "id": "121f59b8402b5f54",
-        "name": "Autodesk All App cá nhân chính chủ 1 năm (Bảo hành Full)",
-        "description": "🚀🚀 Autodesk All Apps (68 Ứng Dụng) – Bản Quyền 3 Năm Bảo hành 1 năm Tinkercad - Fusion - Revit - Inventor - AutoCAD - AutoCAD for Mac - AutoCAD Web - Forma for Buildings - Forma Site Design - Forma for Construction - Cloud Worksharing - 3ds Max - Maya - Autodesk Flow Studio - Advance Steel - Alias AutoStudio - Arnold - AutoCAD Architecture - AutoCAD Electrical - AutoCAD LT - AutoCAD Map 3D - AutoCAD Mechanical - AutoCAD MEP - AutoCAD Plant 3D - AutoCAD Raster Design - Autodesk CFD Ultimate - Civil 3D - Fabrication CADmep - Fabrication CAMduct - Fabrication ESTmep - Factory Design Utilities - Flame - FlexSim - OptQuest - Flow Production Tracking - Fusion with FeatureCAM - Grading Optimization for Civil 3D - Golaem - InfoDrainage - InfoWater Pro - InfoWorks ICM Ultimate - InfoWorks WS Pro - InfraWorks - Inventor CAM Ultimate - Inventor Nastran - Inventor Nesting - Inventor Tolerance Analysis - Fusion with Moldflow Adviser - Moldflow Adviser Ultimate - Moldflow Insight - Moldflow Insight Ultimate - Moldflow Synergy - MotionBuilder - Navisworks Manage - Fusion with Netfabb - NavPack Core - NavPack Design - Netfabb Premium - PowerInspect Ultimate - Point Layout - PowerShape Ultimate - Project Explorer for Civil 3D - ReCap Pro - Robot Structural Analysis Professional - Structural Bridge Design - Vault Professional - Vehicle Tracking - VRED Professional\n📦 Định dạng cần cung cấp: Gửi địa chỉ mail cần nâng cấp 📧 Gõ email khách hàng muốn được thêm vào Autodesk: Định dạng: email@example.com. Sau khi nâng cấp thành công vui lòng chờ khoảng 10 phút đăng nhập vào trang: https://manage.autodesk.com/products/all để tải app. Nếu vẫn chưa có App để tải vui lòng check mail bấm \"Get Software",
+        "id": "1f025bfdce0e4ae7",
+        "name": "AUTODESK APP ALL :AUTOCAD, 3DS MAX... 3 NĂM Bảo hành 1 NĂM - Mặc định",
+        "description": "",
         "category": "autodesk",
-        "category_name": "",
-        "price_vnd": 144000,
-        "price_credit": 144,
+        "category_name": "📐 Autodesk",
+        "price_vnd": 3.8077,
+        "price_credit": 3.8077,
         "in_stock": true
       },
       {
@@ -583,58 +480,48 @@
         "description": "",
         "category": "capcut",
         "category_name": "🤖 CapCut",
-        "price_vnd": 260000,
-        "price_credit": 260,
+        "price_vnd": 10,
+        "price_credit": 10,
         "in_stock": true
       },
       {
-        "id": "0d88180ada4bb3de",
-        "name": "ChatGPT Pro 100$ - 1 tháng Bảo hành 3 ngày",
-        "description": "-ChatGPT Pro 100$,tài khoản trả phí chính hãng,không phải [paid-offer],siêu bền.\n-Định dạng: Mail | Pass | 2Fa\n-Hạn gói: 1 tháng\n-Bảo hành: 3 ngày (KBH khách hàng sử dụng vi phạm chính sách của GPT).\n-Tài khoản đã được check kĩ trước khi bán.\n-Khách hàng nhận tài khoản tự bảo quản.\n-Tài khoản không có sẵn,sau khi thanh toán liên hệ admin để nhận.",
+        "id": "09eeb576f16f0d26",
+        "name": "[SLOT] CHATGPT BUSINESS X2 QUOTA 1 THÁNG Bảo hành 24H (AUTO ADD)",
+        "description": "🚀 SLOT CHATGPT BUSINESS CHÍNH CHỦ - 1 THÁNG (BH 24H)\n\n📌 Hình thức: Mời Gmail/Email cá nhân của khách vào workspace ChatGPT Business, dùng trên chính tài khoản của khách (chính chủ).\n\n✨ Quyền lợi:\n✅ Dùng ChatGPT bản Business với giới hạn sử dụng cao hơn bản miễn phí\n✅ Truy cập các model nâng cao, hỗ trợ viết bài, phân tích, lập trình, dịch thuật\n✅ Tải file, phân tích tài liệu, tạo hình ảnh\n✅ Dữ liệu doanh nghiệp không dùng để huấn luyện mô hình (theo chính sách Business)\n\n🛡 Thời hạn: 1 tháng | Bảo hành: 24 giờ đầu kể từ khi nhận slot\n\n⚠ Lưu ý trước khi mua:\n- Cần email đăng nhập được ChatGPT bình thường\n- Gửi chính xác email cần nâng cấp\n- Bảo hành 24h: có lỗi vui lòng báo shop trong 24h đầu\n\nHướng dẫn sử dụng:\n1. Gửi email cần nâng cấp cho shop (kiểm tra kỹ, gửi chính xác).\n2. Shop gửi lời mời vào workspace Business tới email của bạn.\n3. Mở email \"Invitation to join ChatGPT Business\" (xem cả Spam/Quảng cáo) -> bấm Join.\n4. Đăng nhập https://chatgpt.com bằng email đó, chọn workspace Business ở góc trái trên cùng để sử dụng.",
         "category": "chatgpt_openai",
         "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 1232000,
-        "price_credit": 1232,
+        "price_vnd": 4.56923,
+        "price_credit": 4.56923,
         "in_stock": true
       },
       {
-        "id": "126a6b165c655ce0",
-        "name": "Grammarly AI Pro 1 Tháng Bảo hành Full",
-        "description": "Grammarly Pro có AI 1 Tháng BHF\nTài khoản autopay sau 7 ngày, tài khoản nào sau 7 ngày nó ko tự gia hạn thì nhắn shop\n\nĐịnh dạng: Email|Pass\n\n-Tính năng\n・　Viết lại toàn bộ câu chỉ với một cú nhấp chuột\n・　Dễ dàng điều chỉnh văn phong và giọng điệu bài viết\n・　Viết tiếng Anh trôi chảy và tự nhiên hơn\n・　Gợi ý cá nhân hóa không giới hạn\n・　Phát hiện đạo văn và nội dung do AI tạo ra\n・　Tạo nội dung với 2.000 lượt prompt AI\n\n-Chú ý: Không thay đổi thêm thắt bất kỳ cái gì vào tài khoản, nếu vi phạm sẽ không được bảo hành",
+        "id": "60cc7d641d6a2dba",
+        "name": "OTP GITHUB - Mặc định",
+        "description": "",
         "category": "design_tools",
-        "category_name": "",
-        "price_vnd": 108000,
-        "price_credit": 108,
+        "category_name": "🧰 Thiết kế / Dev",
+        "price_vnd": 0.1538,
+        "price_credit": 0.1538,
         "in_stock": true
       },
       {
-        "id": "0d37c037b1776da8",
-        "name": "Discord Nitro 3M Token Không bảo hành",
-        "description": "- Định dạng: TK_MK_MAIL-MK_TOKEN 2FA\n- Token là dạng tài khoản Nitro Discord có sẵn 2 boost, thời hạn 80-90 Ngày\n- KHÔNG đăng nhập bằng TK MK  và  hãy đảm bảo bạn biết cách sử dụng token\n- Bảo hành login ( không có nitro )\n- Không bảo hành ( verify - reverify, không bảo hành các đợt quét của discord )\n- Nên sử dụng ngay sau khi mua để tránh quét\n⚠ Lưu ý: Tài khoản FA sẽ log được mail và ngược lại, đối với tài khoản FA, khi log mail vui lòng FakeIP\n- Video hướng dẫn: https://youtu.be/gpkCnYDO47Y",
-        "category": "discord",
-        "category_name": "",
-        "price_vnd": 126000,
-        "price_credit": 126,
-        "in_stock": true
-      },
-      {
-        "id": "003a224bf2db6997",
-        "name": "Duolingo Max 12 Tháng Bảo hành Full",
-        "description": "🦉 MAX Duolingo 12 Tháng (Nâng Cấp Chính Chủ ) Trải nghiệm học ngoại ngữ mượt mà, hiệu quả và không giới hạn\n\n📌 Tài khoản nâng chính chủ\n- Bảo hành full\n- Sử dụng Duolingo MAX với đầy đủ tính năng nâng cao\n- Học ngoại ngữ không quảng cáo, thoải mái luyện tập mỗi ngày\n- Có thêm nhiều tính năng hỗ trợ học tập, giúp việc học dễ dàng và hiệu quả hơn.\nTẠO TÀI KHOẢN DUOLINGO\n1. Truy cập: https://vi.duolingo.com/log-in?isLoggingIn=true ➔ Chọn \"Chưa có tài khoản? Đăng ký\".\n2. Nhập tuổi ➔ Nhấn \"TIẾP THEO\".\n3. Chọn: \"Đăng ký qua email\".\n4. Điền thông tin: Tên - Email - Mật khẩu.\n5. Hoàn tất: Nhấn \"TẠO TÀI KHOẢN\".\n\n❗Lưu ý:\nPhải tắt liên kết mạng xã hội: Facebook+ Google trong app Duolingo\n\n📥 Gửi lại thông tin bên dưới để shop nâng cấp:\nEmail + Mật khẩu\n\nẢnh HDSD: bit.ly/4dW3XSh",
+        "id": "40dd95c84952ef9c",
+        "name": "Duolingo - Fam super 5 slot 12M (FW)",
+        "description": "Duolingo Plus (now called Super Duolingo) is the paid version of the Duolingo language learning app. This package is designed to enhance the learning experience, helping users learn more effectively without interruptions like the free version.\n\nWith Duolingo Plus, you'll learn without ads, helping you maintain focus throughout your studies. Furthermore, one of the biggest benefits is unlimited hearts (hearts), meaning you can make as many mistakes as you want without the lesson stopping like in the free version.\n\nUsers can also learn offline by downloading lessons, which is very convenient when there's no internet connection. In addition, the intelligent practice system (Practice Hub) helps you review areas where you're weak, thus improving faster. You can also take unlimited quizzes to quickly upgrade your level.\n\nRegarding pricing, Duolingo Plus has different packages depending on the region. Typically, prices range from tens of thousands to over one hundred thousand Vietnamese dong per month if you subscribe annually. There's also a Family package that allows you to share your account with multiple people to save costs. New users usually get a free 14-day [paid-offer] before deciding to subscribe.",
         "category": "duolingo",
         "category_name": "",
-        "price_vnd": 977000,
-        "price_credit": 977,
+        "price_vnd": 39.813,
+        "price_credit": 39.813,
         "in_stock": true
       },
       {
-        "id": "0816a18ca6b67cf4",
-        "name": "ElevenLabs Redeem 3M Credit",
-        "description": "Tín dụng không giới hạn theo tháng\nKhông giới hạn thiết bị sử dụng\nCó thể chia sẻ nhiều người sử dụng\nChất lượng chuyển giọng nói cao hơn\nSử dụng Credit được thêm model Minimax\nMiễn Phí Model CapCut\nRedeem Code Tại : https://genvoice.pro/",
+        "id": "06d520a0c8116310",
+        "name": "Suno Premier 20 ngày Bảo hành 1 ngày",
+        "description": "Mail | Pass | Mail khôi phục",
         "category": "eleven_suno",
         "category_name": "🎵 Eleven / SUNO",
-        "price_vnd": 1149000,
-        "price_credit": 1149,
+        "price_vnd": 18.461538,
+        "price_credit": 18.461538,
         "in_stock": true
       },
       {
@@ -643,8 +530,8 @@
         "description": "",
         "category": "figma",
         "category_name": "",
-        "price_vnd": 360000,
-        "price_credit": 360,
+        "price_vnd": 13.86,
+        "price_credit": 13.86,
         "in_stock": true
       },
       {
@@ -653,8 +540,8 @@
         "description": "",
         "category": "gmail_hotmail",
         "category_name": "😀 Gmail / Hotmail",
-        "price_vnd": 7000,
-        "price_credit": 7,
+        "price_vnd": 0.2692,
+        "price_credit": 0.2692,
         "in_stock": true
       },
       {
@@ -663,8 +550,8 @@
         "description": "🔑 GPM LOGIN – KEY CHÍNH HÃNG ( Tài khoản không sẵn - Sau khi mua nhắn mã đơn để ADMIN gửi hàng )\n\n✅ 1 Key chỉ sử dụng cho 1 máy.\n🔐 Định dạng Key: SUB_XXXXXXXX\n💯 Key chính hãng, mua trực tiếp từ GPM, không phải hàng Crack, an tâm sử dụng.\n\n📥 HƯỚNG DẪN CÀI ĐẶT\n\nB1: Tải GPM Login chính hãng tại:\nhttps://gpmloginapp.com/\n\n🔓 Mật khẩu giải nén (nếu có): giaiphapmmo.vn\n\nB2: Cài đặt phần mềm và nhập Key để kích hoạt.\n\n📖 Hướng dẫn chi tiết:\nhttps://docs.google.com/document/d/1r3LRU-5yX7wRuisaaFSFvSYm9abkgWQXo27bBUARvj0/edit\n\n🛡 CAM KẾT & BẢO HÀNH\n\n✅ 100% Key chính hãng, không Crack.\n\n✅ Bảo hành Full-Time trong suốt thời hạn Key.\n\n❌ Không hỗ trợ hoàn tiền sau khi mua.\n\n⚠ Vui lòng đọc kỹ thông tin trước khi đặt hàng.",
         "category": "gpm",
         "category_name": "",
-        "price_vnd": 420000,
-        "price_credit": 420,
+        "price_vnd": 16.153846,
+        "price_credit": 16.153846,
         "in_stock": true
       },
       {
@@ -673,18 +560,28 @@
         "description": "Hàng trâu ổn định, anh em cần bảo hành dài ngày cứ nhắn em\nMail | Pass\nĐược change mail và pass\nKhông hủy kết nối với X\nLogin check gói hết bảo hành\n\nNếu giao diện không hiển thị chỗ tạo video thì các bác vào link này tạo video vì grok nó đang update nên giao diện không hiển thị:\nhttps://grok.com/imagine/saved\ntạo luôn tại mục chat",
         "category": "grok",
         "category_name": "😐 Grok",
-        "price_vnd": 156000,
-        "price_credit": 156,
+        "price_vnd": 6,
+        "price_credit": 6,
         "in_stock": true
       },
       {
-        "id": "13a3c433168a7d18",
-        "name": "Higgsfield 3 video Genjutsu (Có 1080p) hạn 1 tháng Bảo hành 48h",
-        "description": "💎 Mô tả: 🎬 HIGGSFIELD – GENJUTSU ✅  Gói Free tạo được 3 video\n+  Tạo 1 video Genjutsu 🎥 Chất lượng: 720p | 30 giây/video\n+  Tạo 2 video Genjutsu Lite 🎥 Chất lượng: 1080p | 30 giây/video\n⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg.\nMua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot\n\n🔐 Tài khoản dạng định dạng:\nTK Hotmail | MK hotmail | Auth\n\n✅ Video tạo web: https://higgsfield.ai/ai/video?model=genjutsu\n✅ HD login : Truy cập Higg điền tài khoản Hotmail\nVào trang:https://smail1s.com/\nDán toàn bộ vào đơn vào để lấy OTP\n\n⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video.\nNếu lâu chưa Gen có thể load lại trang",
+        "id": "1d236961c4afce5a",
+        "name": "HIGGSFIELD GENJUTSU 1 THÁNG BẢO HÀNH 24H",
+        "description": "💎 Mô tả:\n🎬 HIGGSFIELD – GENJUTSU\n\n✅ Gói Free Tạo 1 video bằng Motion,Swap Genjutsu\n🎥 Chất lượng:  480p or 720p| 30 giây/video\n⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg.\nMua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot\n\n🔐 Tài khoản dạng định dạng:\nTK Higgsfield | MK Higgsfield | Liên kết OTP\n\n✅ Video tạo web: https://higgsfield.ai/ai/video?model=genjutsu\n✅ HD login : Truy cập Higg điền tài khoản Hotmail\nVào trang:https://smail1s.com/\nDán toàn bộ vào đơn vào để lấy OTP\n\n⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video.\nNếu lâu chưa Gen có thể load lại trang",
         "category": "higgsfield",
-        "category_name": "🚀 Higgsfield",
-        "price_vnd": 60000,
-        "price_credit": 60,
+        "category_name": "",
+        "price_vnd": 0.923077,
+        "price_credit": 0.923077,
+        "in_stock": true
+      },
+      {
+        "id": "4d94a9b42623d11a",
+        "name": "KLING 792-992 CREDITS 1 THÁNG BẢO HÀNH 24H - Mặc định",
+        "description": "",
+        "category": "kling",
+        "category_name": "🎥 Kling",
+        "price_vnd": 9.6923,
+        "price_credit": 9.6923,
         "in_stock": true
       }
     ]
@@ -694,77 +591,257 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4204,
-      "total_tokens": 875112412
+      "share": 0.4292,
+      "total_tokens": 1072924632
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.4114,
-      "total_tokens": 856377713
+      "share": 0.3885,
+      "total_tokens": 971134045
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.1098,
-      "total_tokens": 228577656
+      "share": 0.1033,
+      "total_tokens": 258298710
     },
     {
       "rank": 4,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0412,
-      "total_tokens": 85776310
+      "share": 0.0368,
+      "total_tokens": 92073149
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
-      "vendor": "Zhipu",
-      "share": 0.0086,
-      "total_tokens": 17923182
+      "vendor": "Unknown",
+      "share": 0.0291,
+      "total_tokens": 72749416
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.004,
-      "total_tokens": 8317361
+      "share": 0.0052,
+      "total_tokens": 13052765
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0015,
-      "total_tokens": 3035836
+      "share": 0.0029,
+      "total_tokens": 7143895
     },
     {
       "rank": 8,
-      "model_name": "gpt-2.6-flare",
+      "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0008,
-      "total_tokens": 1647063
+      "share": 0.0025,
+      "total_tokens": 6216940
     },
     {
       "rank": 9,
-      "model_name": "gpt-6.2-astra",
+      "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
       "share": 0.0008,
-      "total_tokens": 1646285
+      "total_tokens": 2081095
     },
     {
       "rank": 10,
       "model_name": "hy4-flash",
-      "vendor": "Tencent",
-      "share": 0.0007,
+      "vendor": "Unknown",
+      "share": 0.0006,
       "total_tokens": 1432092
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
     "added_models": [],
-    "removed_models": [],
-    "price_changes": []
+    "removed_models": [
+      "glm-5.3-flash",
+      "hy4-flash",
+      "minimax-m3.1-flash",
+      "qwen3.8-flash"
+    ],
+    "price_changes": [
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "field": "input_vnd_per_million",
+        "old": 374,
+        "new": 0
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "field": "output_vnd_per_million",
+        "old": 1498,
+        "new": 0
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "field": "cache_read_vnd_per_million",
+        "old": 125,
+        "new": 0
+      },
+      {
+        "id": "gpt-2.6-flare",
+        "field": "per_request_vnd",
+        "old": 90,
+        "new": 0.003462
+      },
+      {
+        "id": "gpt-2.6-flare-4k",
+        "field": "per_request_vnd",
+        "old": 190,
+        "new": 0.007308
+      },
+      {
+        "id": "gpt-2.6-sunburst",
+        "field": "per_request_vnd",
+        "old": 110,
+        "new": 0.004231
+      },
+      {
+        "id": "gpt-2.6-sunburst-4k",
+        "field": "per_request_vnd",
+        "old": 210,
+        "new": 0.008077
+      },
+      {
+        "id": "gpt-6-astra",
+        "field": "input_vnd_per_million",
+        "old": 7020,
+        "new": 0
+      },
+      {
+        "id": "gpt-6-astra",
+        "field": "output_vnd_per_million",
+        "old": 35100,
+        "new": 0
+      },
+      {
+        "id": "gpt-6-astra",
+        "field": "cache_read_vnd_per_million",
+        "old": 1755,
+        "new": 0
+      },
+      {
+        "id": "gpt-6-luna",
+        "field": "input_vnd_per_million",
+        "old": 390,
+        "new": 0
+      },
+      {
+        "id": "gpt-6-luna",
+        "field": "output_vnd_per_million",
+        "old": 1950,
+        "new": 0
+      },
+      {
+        "id": "gpt-6-luna",
+        "field": "cache_read_vnd_per_million",
+        "old": 98,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.1-sol",
+        "field": "input_vnd_per_million",
+        "old": 2340,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.1-sol",
+        "field": "output_vnd_per_million",
+        "old": 11700,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.1-sol",
+        "field": "cache_read_vnd_per_million",
+        "old": 585,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.1-terra",
+        "field": "input_vnd_per_million",
+        "old": 1170,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.1-terra",
+        "field": "output_vnd_per_million",
+        "old": 5850,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.1-terra",
+        "field": "cache_read_vnd_per_million",
+        "old": 293,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.2-astra",
+        "field": "input_vnd_per_million",
+        "old": 5850,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.2-astra",
+        "field": "output_vnd_per_million",
+        "old": 29250,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.2-astra",
+        "field": "cache_read_vnd_per_million",
+        "old": 1463,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.2-sol",
+        "field": "input_vnd_per_million",
+        "old": 2340,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.2-sol",
+        "field": "output_vnd_per_million",
+        "old": 11700,
+        "new": 0
+      },
+      {
+        "id": "gpt-6.2-sol",
+        "field": "cache_read_vnd_per_million",
+        "old": 585,
+        "new": 0
+      },
+      {
+        "id": "jev-1.13",
+        "field": "input_vnd_per_million",
+        "old": 1092,
+        "new": 0
+      },
+      {
+        "id": "jev-1.14",
+        "field": "input_vnd_per_million",
+        "old": 1092,
+        "new": 0
+      },
+      {
+        "id": "text-embedding-3-large",
+        "field": "input_vnd_per_million",
+        "old": 2600,
+        "new": 0
+      },
+      {
+        "id": "text-embedding-3-small",
+        "field": "input_vnd_per_million",
+        "old": 338,
+        "new": 0
+      }
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T03:09:08Z",
+  "synced_at": "2026-12-12T03:25:19Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -398,10 +398,10 @@
     "workflow_sku_count": 0
   },
   "storefront": {
-    "total_skus": 716,
+    "total_skus": 718,
     "categories": {
       "other": 314,
-      "gmail_hotmail": 107,
+      "gmail_hotmail": 106,
       "tiktok": 47,
       "chatgpt_openai": 32,
       "capcut": 23,
@@ -409,11 +409,11 @@
       "vpn": 19,
       "ai_video_image": 15,
       "adobe": 14,
+      "eleven_suno": 12,
       "office_cloud": 12,
       "telegram": 11,
       "zoom": 11,
       "minimax": 10,
-      "eleven_suno": 9,
       "streaming": 8,
       "kling": 6,
       "learning": 6,
@@ -593,42 +593,42 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.461,
-      "total_tokens": 1217399789
+      "share": 0.4643,
+      "total_tokens": 1235074600
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.3687,
-      "total_tokens": 973583412
+      "share": 0.3664,
+      "total_tokens": 974731916
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0978,
-      "total_tokens": 258152933
+      "share": 0.0972,
+      "total_tokens": 258683442
     },
     {
       "rank": 4,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0322,
+      "share": 0.0319,
       "total_tokens": 84915214
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Unknown",
-      "share": 0.0275,
+      "share": 0.0273,
       "total_tokens": 72747737
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.005,
+      "share": 0.0049,
       "total_tokens": 13117701
     },
     {
@@ -642,7 +642,7 @@
       "rank": 8,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0025,
+      "share": 0.0024,
       "total_tokens": 6507808
     },
     {

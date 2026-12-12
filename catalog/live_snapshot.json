@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-11T21:25:21Z",
+  "synced_at": "2026-12-12T03:09:08Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -398,30 +398,30 @@
     "workflow_sku_count": 0
   },
   "storefront": {
-    "total_skus": 706,
+    "total_skus": 716,
     "categories": {
-      "other": 311,
-      "gmail_hotmail": 106,
-      "tiktok": 48,
-      "chatgpt_openai": 31,
+      "other": 314,
+      "gmail_hotmail": 107,
+      "tiktok": 47,
+      "chatgpt_openai": 32,
+      "capcut": 23,
       "social": 21,
       "vpn": 19,
-      "capcut": 18,
       "ai_video_image": 15,
       "adobe": 14,
       "office_cloud": 12,
       "telegram": 11,
       "zoom": 11,
+      "minimax": 10,
       "eleven_suno": 9,
-      "minimax": 9,
       "streaming": 8,
       "kling": 6,
       "learning": 6,
-      "netflix": 6,
       "veo_gemini": 6,
+      "ai_chat": 5,
       "design_tools": 5,
       "gpm": 5,
-      "ai_chat": 4,
+      "netflix": 5,
       "autodesk": 4,
       "vieon": 4,
       "duolingo": 3,
@@ -447,13 +447,13 @@
         "in_stock": true
       },
       {
-        "id": "0bc47cc640aecd45",
-        "name": "Replit Core 12m FW",
-        "description": "⚡ Duration: 12 Month\n⚡ Official Coupon Code\nFull warranty After Coupon Activation\n⚡ On Your Account\n\n⚠ Please note that the code must be redeemed within 7 days of purchase. Codes that are not used within this period may expire and may no longer be eligible for support or replacement.\n\n💡 Quick Guide\n🚀 How to Redeem Your Replit Offer\n\n1. Create your account on Replit.\n\n2. Upgrade your account using either:\n• The onboarding flow\n• Or the “Upgrade to Replit Core” button at the bottom left of the Home page\n\n3. Select the “Replit Core” plan with Annual Billing.\n\n4. On the checkout page, click “Add promotion code” and enter your coupon code.",
+        "id": "0551db2e3ca03ac1",
+        "name": "LOVABLE PRO REDEEM 1 NĂM",
+        "description": "⚡ 100 Credits Per Month\n✔ Redeem it on your own account\n🚫 No warranty after activation\n⚠⚠Vì đây là mã redeem chính hãng nên có thể 1 số thời điểm chúng tôi hết hàng , vì vậy hãy gửi email vào bot để chúng tôi có thể gửi redeem trực tiếp về mail của quý khách cho chủ động ạ ! Xin cảm ơn⚠⚠",
         "category": "ai_chat",
-        "category_name": "",
-        "price_vnd": 34.3735,
-        "price_credit": 34.3735,
+        "category_name": "💡 AI Chat",
+        "price_vnd": 73.187692,
+        "price_credit": 73.187692,
         "in_stock": true
       },
       {
@@ -593,70 +593,70 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4506,
-      "total_tokens": 1161316436
+      "share": 0.461,
+      "total_tokens": 1217399789
     },
     {
       "rank": 2,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.3766,
-      "total_tokens": 970707204
+      "share": 0.3687,
+      "total_tokens": 973583412
     },
     {
       "rank": 3,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0982,
-      "total_tokens": 253074999
+      "share": 0.0978,
+      "total_tokens": 258152933
     },
     {
       "rank": 4,
       "model_name": "gpt-6-astra",
       "vendor": "OpenAI",
-      "share": 0.0333,
-      "total_tokens": 85901032
+      "share": 0.0322,
+      "total_tokens": 84915214
     },
     {
       "rank": 5,
       "model_name": "glm-5.3-flash",
       "vendor": "Unknown",
-      "share": 0.0282,
+      "share": 0.0275,
       "total_tokens": 72747737
     },
     {
       "rank": 6,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0051,
-      "total_tokens": 13086568
+      "share": 0.005,
+      "total_tokens": 13117701
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0028,
-      "total_tokens": 7122875
+      "share": 0.0027,
+      "total_tokens": 7138292
     },
     {
       "rank": 8,
       "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
-      "share": 0.0024,
-      "total_tokens": 6245797
+      "share": 0.0025,
+      "total_tokens": 6507808
     },
     {
       "rank": 9,
       "model_name": "gpt-2.6-flare",
       "vendor": "OpenAI",
       "share": 0.0008,
-      "total_tokens": 2129343
+      "total_tokens": 2066601
     },
     {
       "rank": 10,
       "model_name": "hy4-flash",
       "vendor": "Unknown",
-      "share": 0.0006,
+      "share": 0.0005,
       "total_tokens": 1432092
     }
   ],

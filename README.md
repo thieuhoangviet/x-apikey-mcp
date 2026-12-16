@@ -154,7 +154,7 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 ## Live X-APIKEY Model & Pricing Catalog (Auto-Synced Every 6 Hours)
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-16T17:17:40Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-16T21:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
 
@@ -182,10 +182,10 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 | `minimax-m3.1-flash` | chat | MiniMax | 1,048,576 | $0.0600 | $0.2400 | $0.0060 | 1,560 | 6,240 |
 | `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.1000 | $0.0000 | $0.0000 | 2,600 | 0 |
 | `text-embedding-3-small` | embedding | OpenAI | 8,192 | $0.0130 | $0.0000 | $0.0000 | 338 | 0 |
-| `xvoice-plus` | chat | OpenAI | - | $46.1538 | $0.0000 | $0.0000 | 1,200,000 | 0 |
-| `xvoice-pro` | chat | OpenAI | - | $1938.4615 | $0.0000 | $0.0000 | 50,400,000 | 0 |
-| `xvoice-pro-flash` | chat | OpenAI | - | $984.6154 | $0.0000 | $0.0000 | 25,600,000 | 0 |
-| `xvoice-standard` | chat | OpenAI | - | $9.2308 | $0.0000 | $0.0000 | 240,000 | 0 |
+| `xvoice-plus` | chat | OpenAI | - | $23.0769 | $0.0000 | $0.0000 | 600,000 | 0 |
+| `xvoice-pro` | chat | OpenAI | - | $969.2308 | $0.0000 | $0.0000 | 25,200,000 | 0 |
+| `xvoice-pro-flash` | chat | OpenAI | - | $492.3077 | $0.0000 | $0.0000 | 12,800,000 | 0 |
+| `xvoice-standard` | chat | OpenAI | - | $4.6154 | $0.0000 | $0.0000 | 120,000 | 0 |
 
 ### Active Per-Request Image Models
 
@@ -214,7 +214,7 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 - **Total Active Models:** `41` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `753` active SKUs across `35` categories
+- **Digital Storefront:** `755` active SKUs across `35` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

@@ -1,4 +1,6 @@
 # X-APIKEY MCP Server (`x-apikey-mcp`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thieuhoangviet-x-apikey-mcp-c0db003d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thieuhoangviet-x-apikey-mcp-c0db003d)
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)

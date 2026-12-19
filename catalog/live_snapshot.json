@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-19T21:22:35Z",
+  "synced_at": "2026-12-19T21:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,12 +1111,12 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 962,
+    "total_skus": 961,
     "categories": {
       "other": 362,
       "gmail_hotmail": 119,
       "tiktok": 73,
-      "vpn": 48,
+      "vpn": 47,
       "chatgpt_openai": 35,
       "social": 29,
       "eleven_suno": 22,

@@ -27,6 +27,7 @@
 - **Always-Live Model Discovery:** Queries real-time active models and VND/USD token pricing directly from `https://x-apikey.com/api/pricing` (backed by a bundled snapshot refreshed every 6 hours via GitHub Actions).
 - **Multimodal Production Stack:** Chat/Reasoning LLMs, 4K Image Generation (`gpt-2.6-flare-4k`, `gpt-2.6-sunburst-4k`), XVoice Studio neural speech synthesis (`.mp3`), and live B2B storefront catalog search.
 - **Transparent Self-Serve Pay-As-You-Go Billing:** Start from **`~$1 USD`** (`1 credit = 1,000 VND`), zero monthly subscription lock-in, and **100% automatic credit refund** on upstream failure.
+- **Daily Free Token:** Daily check-in at **[https://x-apikey.com/free-token](https://x-apikey.com/free-token)** (solve Captcha) unlocks the daily free token quota for `deepseek-v4.1-flash-1017` and `hy4-flash` — **100 requests/day**, **3,000,000 tokens/model/day** (resets `00:00 UTC+7`); invite friends for `+50 requests` and `+2,000,000 tokens` per successful invite. Use the auto-issued credential displayed on that page (`https://api.x-apikey.com/v1`).
 
 ---
 
@@ -156,9 +157,10 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 ## Live X-APIKEY Model & Pricing Catalog (Auto-Synced Every 6 Hours)
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-18T21:25:22Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-19T03:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
-**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
+**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
+**Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
 
 ### Active Token-Metered Models (Chat / Embedding / Decision)
 
@@ -226,7 +228,7 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 - **Total Active Models:** `51` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `749` active SKUs across `36` categories
+- **Digital Storefront:** `750` active SKUs across `36` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

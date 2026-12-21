@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-21T15:25:21Z",
+  "synced_at": "2026-12-21T21:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,30 +1111,30 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 977,
+    "total_skus": 971,
     "categories": {
-      "other": 367,
-      "gmail_hotmail": 122,
+      "other": 366,
+      "gmail_hotmail": 114,
       "tiktok": 69,
       "vpn": 47,
-      "chatgpt_openai": 36,
+      "chatgpt_openai": 34,
+      "capcut": 29,
       "social": 27,
-      "capcut": 26,
-      "office_cloud": 21,
+      "office_cloud": 22,
+      "eleven_suno": 19,
       "ai_video_image": 18,
-      "eleven_suno": 17,
-      "zoom": 17,
+      "zoom": 16,
       "adobe": 15,
       "minimax": 15,
-      "streaming": 15,
+      "streaming": 14,
       "telegram": 14,
       "discord": 11,
       "grok": 11,
       "kling": 10,
       "learning": 10,
       "meitu": 10,
+      "veo_gemini": 10,
       "design_tools": 9,
-      "veo_gemini": 9,
       "ai_chat": 8,
       "autodesk": 8,
       "netflix": 8,
@@ -1209,8 +1209,8 @@
         "description": "- Định dạng: Email| Pass | 2fa\n- Lấy OTP tại 2fa.live\n- Tài khoản đã được đổi 2fa và bảo quản đầy đủ trước khi gửi\n- Không bảo hành với trường hợp đã đổi 2fa hay đnhap cần mã OTP gửi về Email\n- VUI LÒNG ĐỌC KĨ MÔ TẢ",
         "category": "chatgpt_openai",
         "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 4.615385,
-        "price_credit": 4.615385,
+        "price_vnd": 35.384616,
+        "price_credit": 35.384616,
         "in_stock": true
       },
       {
@@ -1310,50 +1310,50 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4868,
-      "total_tokens": 2064946174
+      "share": 0.4969,
+      "total_tokens": 2100672669
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1755,
+      "share": 0.1761,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1581,
-      "total_tokens": 670501142
+      "share": 0.1461,
+      "total_tokens": 617803801
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0879,
-      "total_tokens": 372877246
+      "share": 0.0823,
+      "total_tokens": 347825560
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.057,
-      "total_tokens": 241746129
+      "share": 0.0642,
+      "total_tokens": 271355409
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0186,
+      "share": 0.0187,
       "total_tokens": 78844283
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0086,
-      "total_tokens": 36647916
+      "share": 0.0079,
+      "total_tokens": 33380419
     },
     {
       "rank": 8,
@@ -1366,15 +1366,15 @@
       "rank": 9,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0021,
-      "total_tokens": 9083694
+      "share": 0.0022,
+      "total_tokens": 9090328
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0019,
-      "total_tokens": 8037084
+      "total_tokens": 7905171
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

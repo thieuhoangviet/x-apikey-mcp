@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-22T09:25:31Z",
+  "synced_at": "2026-12-22T15:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1114,43 +1114,43 @@
     "total_skus": 960,
     "categories": {
       "other": 362,
-      "gmail_hotmail": 118,
-      "tiktok": 68,
-      "vpn": 43,
-      "chatgpt_openai": 36,
-      "capcut": 29,
-      "social": 25,
-      "office_cloud": 20,
+      "gmail_hotmail": 121,
+      "tiktok": 69,
+      "vpn": 46,
+      "chatgpt_openai": 37,
+      "capcut": 27,
+      "social": 27,
+      "office_cloud": 21,
       "eleven_suno": 19,
       "ai_video_image": 18,
       "zoom": 16,
-      "adobe": 15,
       "minimax": 15,
       "streaming": 15,
+      "adobe": 14,
       "telegram": 14,
       "discord": 11,
-      "meitu": 11,
-      "kling": 10,
       "learning": 10,
       "design_tools": 9,
       "grok": 9,
-      "netflix": 9,
-      "veo_gemini": 9,
+      "kling": 9,
       "autodesk": 8,
+      "netflix": 8,
       "duolingo": 7,
+      "meitu": 7,
+      "openart_dreamina": 7,
       "ai_chat": 6,
       "higgsfield": 6,
+      "veo_gemini": 6,
       "workflow_comfyui": 6,
-      "figma": 5,
       "gpm": 5,
-      "openart_dreamina": 5,
+      "figma": 4,
       "kahoot": 4,
       "notion": 4,
       "vieon": 4,
-      "youtube": 3,
+      "wink": 3,
       "picsart": 2,
       "runway": 2,
-      "wink": 2
+      "youtube": 2
     },
     "sample_skus": [
       {
@@ -1194,13 +1194,13 @@
         "in_stock": true
       },
       {
-        "id": "06f46903a101cf18",
-        "name": "CAPCUT PRO 12 THÁNG Bảo hành Full",
-        "description": "📸 CAPCUT PRO Cá Nhân 12 THÁNG  – TÀI KHOẢN CẤP SẴN\n━━━━━━━━━━━━━━━━━━\n📌 THÔNG TIN SẢN PHẨM\n\n• Tài khoản đã kích hoạt CapCut Pro. Sau khi đặt hàng, bạn nhận email và mật khẩu, đăng nhập là dùng ngay.\n- AE đăng nhập bằng EMAIL + PASS vào điện thoại có thể sử dụng trên cả thoại và Pc - Chỉ bảo hành mất gói Pro - Để sử dụng ổn định ae nên đăng nhập chỉ 2 thiết bị (1 ĐT - 1 PC) . Nếu ae cố tình đăng nhập từ 3 bị dẫn đến tài khoản không đăng nhập được hay bị lỗi truy cập thường xuyên thì sẽ hỏng tài khoản. ( KO BẢO HÀNH )  Nền tảng đã thay đổi , quý khách hàng chú ý ĐỌC KỸ\n• Thỏa sức dựng TikTok, Reels và video bán hàng với kho mẫu, hiệu ứng và công cụ chỉnh sửa Pro.\n• Shop hỗ trợ kiểm tra nếu bạn gặp lỗi đăng nhập hoặc chưa thấy quyền Pro.\nTRONG TRƯỜNG HỢP KHÁCH K LÀM THEO MÔ TẢ VÀ VẪN LOG 3 THIẾT BỊ THÌ SẼ KHÔNG BẢO HÀNH (vì log 3 tbi sẽ bị vô hiệu hoá tài khoản)",
+        "id": "081d4beac1493eb1",
+        "name": "CAPCUT PRO 3 THÁNG CÁ NHÂN Bảo hành Full - Mặc định",
+        "description": "",
         "category": "capcut",
         "category_name": "🤖 CapCut",
-        "price_vnd": 24.326923,
-        "price_credit": 24.326923,
+        "price_vnd": 10,
+        "price_credit": 10,
         "in_stock": true
       },
       {
@@ -1254,13 +1254,13 @@
         "in_stock": true
       },
       {
-        "id": "5bf547b5e7953422",
-        "name": "Figma Pro Edu 1 Năm - Bảo hành 1 Tháng",
-        "description": "🎨 FIGMA PRO EDUCATOR – 1 NĂM | BH 1 THÁNG\n━━━━━━━━━━━━━━━━━━\n\n✨ Gói Figma dành cho học tập, thiết kế UI/UX và làm việc nhóm.\n🛡 Bảo hành 1 tháng kể từ khi nhận hàng theo đúng chính sách của Shop.\n💎 Xác minh Edu thật, thời hạn 1 năm – hàng tốt, sử dụng ổn định.\n\n✨ QUYỀN LỢI NỔI BẬT\n• Không giới hạn file và dự án thiết kế.\n• Prototype nâng cao, tương tác mượt mà.\n• Team Library & Design System đồng bộ cho nhóm.\n• Dev Mode / Handoff hỗ trợ bàn giao code nhanh chóng.\n• Phù hợp làm bài tập, đồ án và thiết kế UI/UX chuyên nghiệp.\n\n📦 ĐỊNH DẠNG BÀN GIAO & LƯU Ý\n• Định dạng: MAIL | PASS | 2FA.\n• Không được thay đổi email sau khi đã nâng cấp.\n• Mua số lượng nhiều inbox Admin để có giá tốt hơn.\n• Vui lòng kiểm tra thông tin và quyền lợi ngay sau khi nhận tài khoản.",
+        "id": "6c45ebbd9945ae7e",
+        "name": "Figma Pro Edu 1 năm (Bảo hành 7 Ngày)",
+        "description": "🎨 **FIGMA PRO EDUCATOR**\n✨ Gói Figma dành cho học tập, thiết kế UI/UX và làm việc nhóm.\n🛡Bảo hành: 7 ngày\n✨ Xác minh edu thật, hàng tốt sống bền bỉ\n✅ Không giới hạn file\n✅ Prototype nâng cao\n✅ Team Library & Design System\n✅ Dev Mode / Handoff\n✅ Phù hợp học tập, làm đồ án và thiết kế chuyên nghiệp\n📦 **Định dạng:**\nMAIL | PASS | PASSMAIL\nKhông được thay đổi email sau khi đã nâng cấp*\n✅ Mua số lượng nhiều inbox admin giá tốt hơn",
         "category": "figma",
         "category_name": "🎨 Figma",
-        "price_vnd": 8.307692,
-        "price_credit": 8.307692,
+        "price_vnd": 6.461538,
+        "price_credit": 6.461538,
         "in_stock": true
       },
       {
@@ -1284,13 +1284,13 @@
         "in_stock": true
       },
       {
-        "id": "332ce7958b800472",
-        "name": "Grok Premium 14 Ngày - 24 Ngày Bảo hành 3 Ngày",
-        "description": "Grok Premium\nLưu Ý :\nMua về vui lòng đổi pass\nChỉ Bảo hành gói 3 ngày sử dụng\nSử dụng Cusor trên Grok",
+        "id": "4517cc2273bcbc6e",
+        "name": "🔥 Grok - Grok super 1M (W2D)",
+        "description": "Pre-provided account\nPackage warranty only, no warranty for other issues\nIn-app iOS instructions, orders need to be placed in advance (within 1 hour - 24 hours, cannot be canceled during the process)",
         "category": "grok",
-        "category_name": "",
-        "price_vnd": 8.76923,
-        "price_credit": 8.76923,
+        "category_name": "😐 Grok",
+        "price_vnd": 43.9488,
+        "price_credit": 43.9488,
         "in_stock": true
       },
       {
@@ -1310,50 +1310,50 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5124,
-      "total_tokens": 2064657794
+      "share": 0.5168,
+      "total_tokens": 2071606012
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1848,
+      "share": 0.1857,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1482,
-      "total_tokens": 597002396
+      "share": 0.1452,
+      "total_tokens": 581919043
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0697,
-      "total_tokens": 280978955
+      "share": 0.0712,
+      "total_tokens": 285446693
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0358,
-      "total_tokens": 144147920
+      "share": 0.0311,
+      "total_tokens": 124785942
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0261,
-      "total_tokens": 105089187
+      "share": 0.0259,
+      "total_tokens": 103744263
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0156,
-      "total_tokens": 62790697
+      "share": 0.0166,
+      "total_tokens": 66520082
     },
     {
       "rank": 8,
@@ -1367,14 +1367,14 @@
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
       "share": 0.0023,
-      "total_tokens": 9090328
+      "total_tokens": 9127878
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0012,
-      "total_tokens": 4716343
+      "total_tokens": 4701304
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

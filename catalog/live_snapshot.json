@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-23T09:25:22Z",
+  "synced_at": "2026-12-23T15:25:24Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1113,17 +1113,17 @@
   "storefront": {
     "total_skus": 954,
     "categories": {
-      "other": 355,
-      "gmail_hotmail": 125,
-      "tiktok": 68,
-      "vpn": 47,
-      "chatgpt_openai": 35,
+      "other": 357,
+      "gmail_hotmail": 122,
+      "tiktok": 69,
+      "vpn": 46,
+      "chatgpt_openai": 36,
+      "capcut": 28,
       "social": 27,
-      "capcut": 25,
       "eleven_suno": 20,
-      "office_cloud": 19,
-      "ai_video_image": 16,
+      "office_cloud": 18,
       "zoom": 16,
+      "ai_video_image": 15,
       "minimax": 15,
       "adobe": 14,
       "streaming": 14,
@@ -1143,14 +1143,14 @@
       "workflow_comfyui": 6,
       "gpm": 5,
       "notion": 5,
-      "veo_gemini": 5,
       "figma": 4,
       "kahoot": 4,
       "vieon": 4,
-      "picsart": 3,
+      "veo_gemini": 3,
+      "wink": 3,
       "youtube": 3,
-      "runway": 2,
-      "wink": 1
+      "picsart": 2,
+      "runway": 2
     },
     "sample_skus": [
       {
@@ -1310,71 +1310,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4318,
-      "total_tokens": 1795477865
+      "share": 0.4187,
+      "total_tokens": 1832863286
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1791,
-      "total_tokens": 744503596
+      "share": 0.1699,
+      "total_tokens": 743561861
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1352,
-      "total_tokens": 562024130
+      "share": 0.1296,
+      "total_tokens": 567253264
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0944,
-      "total_tokens": 392642415
+      "share": 0.1221,
+      "total_tokens": 534409602
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.093,
-      "total_tokens": 386500278
+      "vendor": "Unknown",
+      "share": 0.095,
+      "total_tokens": 416076857
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0302,
-      "total_tokens": 125530289
+      "share": 0.0288,
+      "total_tokens": 125900182
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0255,
-      "total_tokens": 106143078
+      "share": 0.025,
+      "total_tokens": 109588862
     },
     {
       "rank": 8,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0041,
-      "total_tokens": 17239187
+      "share": 0.0039,
+      "total_tokens": 17243194
     },
     {
       "rank": 9,
-      "model_name": "gpt-6.2-astra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0029,
-      "total_tokens": 11903119
+      "share": 0.0026,
+      "total_tokens": 11276157
     },
     {
       "rank": 10,
-      "model_name": "gpt-6-luna",
+      "model_name": "gpt-6.2-astra",
       "vendor": "OpenAI",
       "share": 0.002,
-      "total_tokens": 8266294
+      "total_tokens": 8573158
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

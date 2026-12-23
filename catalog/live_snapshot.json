@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-22T21:25:23Z",
+  "synced_at": "2026-12-23T03:25:26Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,17 +1111,17 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 957,
+    "total_skus": 945,
     "categories": {
-      "other": 361,
-      "gmail_hotmail": 120,
+      "other": 353,
+      "gmail_hotmail": 124,
       "tiktok": 69,
       "vpn": 45,
-      "chatgpt_openai": 35,
+      "chatgpt_openai": 32,
       "social": 27,
       "capcut": 25,
-      "eleven_suno": 20,
-      "office_cloud": 20,
+      "eleven_suno": 19,
+      "office_cloud": 18,
       "ai_video_image": 16,
       "zoom": 16,
       "minimax": 15,
@@ -1135,12 +1135,12 @@
       "grok": 9,
       "meitu": 9,
       "autodesk": 8,
-      "netflix": 8,
-      "veo_gemini": 8,
       "duolingo": 7,
+      "netflix": 7,
       "openart_dreamina": 7,
       "ai_chat": 6,
       "higgsfield": 6,
+      "veo_gemini": 6,
       "workflow_comfyui": 6,
       "gpm": 5,
       "notion": 5,
@@ -1148,9 +1148,9 @@
       "kahoot": 4,
       "vieon": 4,
       "picsart": 3,
+      "youtube": 3,
       "runway": 2,
-      "wink": 2,
-      "youtube": 2
+      "wink": 2
     },
     "sample_skus": [
       {
@@ -1310,57 +1310,57 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.5003,
-      "total_tokens": 2073693490
+      "share": 0.4604,
+      "total_tokens": 1880472027
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1796,
+      "share": 0.1823,
       "total_tokens": 744503596
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1376,
-      "total_tokens": 570481292
+      "share": 0.1385,
+      "total_tokens": 565495744
     },
     {
       "rank": 4,
-      "model_name": "deepseek-v4.1-flash-1214",
+      "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0706,
-      "total_tokens": 292742314
+      "share": 0.0875,
+      "total_tokens": 357533047
     },
     {
       "rank": 5,
-      "model_name": "deepseek-v4.1-flash-uncensored",
+      "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.0611,
-      "total_tokens": 253424658
+      "share": 0.0745,
+      "total_tokens": 304408870
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0265,
-      "total_tokens": 110014748
+      "share": 0.0286,
+      "total_tokens": 116610661
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.016,
-      "total_tokens": 66520082
+      "share": 0.0191,
+      "total_tokens": 78158106
     },
     {
       "rank": 8,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0031,
-      "total_tokens": 12697923
+      "share": 0.004,
+      "total_tokens": 16166520
     },
     {
       "rank": 9,
@@ -1373,8 +1373,8 @@
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0011,
-      "total_tokens": 4541326
+      "share": 0.0012,
+      "total_tokens": 4830321
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

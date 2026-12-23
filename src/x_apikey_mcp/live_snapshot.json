@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-23T15:25:24Z",
+  "synced_at": "2026-12-23T21:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1111,21 +1111,21 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 954,
+    "total_skus": 953,
     "categories": {
-      "other": 357,
-      "gmail_hotmail": 122,
+      "other": 358,
+      "gmail_hotmail": 126,
       "tiktok": 69,
-      "vpn": 46,
-      "chatgpt_openai": 36,
-      "capcut": 28,
+      "vpn": 44,
+      "chatgpt_openai": 35,
+      "capcut": 29,
       "social": 27,
-      "eleven_suno": 20,
-      "office_cloud": 18,
+      "office_cloud": 19,
+      "eleven_suno": 17,
       "zoom": 16,
+      "adobe": 15,
       "ai_video_image": 15,
       "minimax": 15,
-      "adobe": 14,
       "streaming": 14,
       "telegram": 14,
       "discord": 11,
@@ -1134,23 +1134,23 @@
       "design_tools": 9,
       "grok": 9,
       "meitu": 9,
+      "netflix": 9,
       "autodesk": 8,
       "kling": 8,
-      "netflix": 8,
       "duolingo": 7,
       "openart_dreamina": 7,
       "higgsfield": 6,
       "workflow_comfyui": 6,
-      "gpm": 5,
-      "notion": 5,
-      "figma": 4,
+      "gpm": 4,
       "kahoot": 4,
+      "notion": 4,
       "vieon": 4,
+      "figma": 3,
       "veo_gemini": 3,
       "wink": 3,
-      "youtube": 3,
       "picsart": 2,
-      "runway": 2
+      "runway": 2,
+      "youtube": 2
     },
     "sample_skus": [
       {
@@ -1310,71 +1310,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4187,
-      "total_tokens": 1832863286
+      "share": 0.4005,
+      "total_tokens": 1725076715
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1217",
       "vendor": "Unknown",
-      "share": 0.1699,
-      "total_tokens": 743561861
+      "share": 0.1643,
+      "total_tokens": 707737793
     },
     {
       "rank": 3,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.1296,
-      "total_tokens": 567253264
+      "share": 0.1328,
+      "total_tokens": 572070508
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.1221,
-      "total_tokens": 534409602
+      "share": 0.1317,
+      "total_tokens": 567210789
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "Unknown",
-      "share": 0.095,
-      "total_tokens": 416076857
+      "share": 0.0966,
+      "total_tokens": 415995248
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0288,
-      "total_tokens": 125900182
+      "share": 0.0327,
+      "total_tokens": 140875625
     },
     {
       "rank": 7,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.025,
-      "total_tokens": 109588862
+      "share": 0.0257,
+      "total_tokens": 110707800
     },
     {
       "rank": 8,
-      "model_name": "deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "share": 0.0039,
-      "total_tokens": 17243194
+      "model_name": "gpt-6.1-terra",
+      "vendor": "OpenAI",
+      "share": 0.006,
+      "total_tokens": 26032777
     },
     {
       "rank": 9,
-      "model_name": "gpt-6-luna",
-      "vendor": "OpenAI",
-      "share": 0.0026,
-      "total_tokens": 11276157
+      "model_name": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "share": 0.004,
+      "total_tokens": 17251651
     },
     {
       "rank": 10,
-      "model_name": "gpt-6.2-astra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.002,
-      "total_tokens": 8573158
+      "share": 0.0031,
+      "total_tokens": 13272141
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

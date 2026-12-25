@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-25T15:25:22Z",
+  "synced_at": "2026-12-25T21:25:20Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1251,45 +1251,45 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 963,
+    "total_skus": 967,
     "categories": {
-      "other": 361,
-      "gmail_hotmail": 124,
-      "tiktok": 70,
+      "other": 362,
+      "gmail_hotmail": 125,
+      "tiktok": 69,
       "vpn": 48,
-      "capcut": 30,
-      "chatgpt_openai": 29,
+      "chatgpt_openai": 30,
+      "capcut": 28,
       "social": 27,
-      "eleven_suno": 20,
-      "ai_video_image": 18,
-      "office_cloud": 17,
+      "office_cloud": 19,
+      "eleven_suno": 18,
+      "ai_video_image": 17,
+      "zoom": 17,
       "adobe": 15,
       "minimax": 15,
-      "zoom": 15,
       "telegram": 14,
       "streaming": 13,
       "learning": 12,
       "discord": 11,
       "design_tools": 9,
       "kling": 9,
+      "meitu": 9,
       "netflix": 9,
       "veo_gemini": 9,
       "ai_chat": 8,
       "autodesk": 8,
       "duolingo": 7,
       "grok": 7,
-      "meitu": 7,
-      "openart_dreamina": 6,
+      "openart_dreamina": 7,
       "workflow_comfyui": 6,
       "gpm": 5,
+      "higgsfield": 5,
       "notion": 5,
       "vieon": 5,
       "figma": 4,
-      "higgsfield": 4,
       "kahoot": 4,
-      "runway": 4,
       "wink": 4,
       "picsart": 3,
+      "runway": 3,
       "youtube": 1
     },
     "sample_skus": [
@@ -1450,70 +1450,70 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4821,
-      "total_tokens": 1478641044
+      "share": 0.4875,
+      "total_tokens": 1428286870
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.1721,
-      "total_tokens": 527770601
+      "share": 0.1786,
+      "total_tokens": 523368258
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.1316,
-      "total_tokens": 403498450
+      "share": 0.1372,
+      "total_tokens": 402040045
     },
     {
       "rank": 4,
-      "model_name": "gpt-6.1-sol",
+      "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.083,
-      "total_tokens": 254620735
+      "share": 0.0594,
+      "total_tokens": 174144194
     },
     {
       "rank": 5,
-      "model_name": "gpt-6.2-sol",
+      "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0555,
-      "total_tokens": 170266065
+      "share": 0.0567,
+      "total_tokens": 166217339
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0477,
-      "total_tokens": 146277348
+      "share": 0.051,
+      "total_tokens": 149377638
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0088,
+      "share": 0.0092,
       "total_tokens": 27039255
     },
     {
       "rank": 8,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0066,
-      "total_tokens": 20269465
+      "share": 0.0072,
+      "total_tokens": 21052048
     },
     {
       "rank": 9,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0056,
-      "total_tokens": 17289304
+      "share": 0.0059,
+      "total_tokens": 17291205
     },
     {
       "rank": 10,
       "model_name": "hy4-flash",
       "vendor": "Tencent",
-      "share": 0.0027,
+      "share": 0.0029,
       "total_tokens": 8412342
     }
   ],

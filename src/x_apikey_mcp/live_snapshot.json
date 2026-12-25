@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-24T09:25:27Z",
+  "synced_at": "2026-12-25T03:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1251,46 +1251,46 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 949,
+    "total_skus": 948,
     "categories": {
-      "other": 358,
+      "other": 365,
       "gmail_hotmail": 126,
-      "tiktok": 68,
-      "vpn": 46,
-      "chatgpt_openai": 32,
+      "tiktok": 69,
+      "vpn": 45,
+      "chatgpt_openai": 30,
       "capcut": 27,
       "social": 27,
-      "office_cloud": 19,
-      "eleven_suno": 16,
-      "zoom": 16,
-      "adobe": 15,
+      "eleven_suno": 19,
+      "office_cloud": 18,
+      "zoom": 17,
+      "ai_video_image": 16,
       "minimax": 15,
-      "ai_video_image": 14,
+      "adobe": 14,
       "streaming": 14,
       "telegram": 14,
       "discord": 11,
       "learning": 11,
-      "grok": 10,
-      "ai_chat": 9,
-      "meitu": 9,
+      "design_tools": 9,
+      "kling": 9,
       "netflix": 9,
+      "ai_chat": 8,
       "autodesk": 8,
-      "design_tools": 8,
-      "kling": 8,
       "duolingo": 7,
-      "higgsfield": 6,
-      "openart_dreamina": 6,
+      "grok": 7,
       "workflow_comfyui": 6,
+      "meitu": 5,
+      "notion": 5,
+      "openart_dreamina": 5,
       "veo_gemini": 5,
+      "vieon": 5,
       "gpm": 4,
+      "higgsfield": 4,
       "kahoot": 4,
-      "notion": 4,
-      "vieon": 4,
-      "figma": 3,
-      "wink": 3,
-      "youtube": 3,
-      "picsart": 2,
-      "runway": 2
+      "picsart": 3,
+      "figma": 2,
+      "runway": 2,
+      "wink": 2,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -1394,13 +1394,13 @@
         "in_stock": true
       },
       {
-        "id": "93ef5ac5f82b3413",
-        "name": "Figma Pro Edu 2yrs",
-        "description": "Figma Pro Education Plan 2 year\nVery stable accounts\nNo warranty\nTEMP MAIL FORMAT: email|pw figma|2fa code\nOUTLOOK FORMAT: email|pw outlook|pw figma\n🔥 The Make feature is now available in Opus 4.7",
+        "id": "acfe0c41b8bb073f",
+        "name": "Figma Education Plan 2 Năm Bảo hành Full",
+        "description": "✅ Tài khoản Figma Education cấp sẵn, thời hạn 2 năm.\n✅ Các tính năng của gói Education đã được kích hoạt, có thể sử dụng ngay khi nhận.\n🔑 Định dạng: Email | Mật khẩu | Khóa 2FA\n\n🔐 Khi Figma yêu cầu mã xác thực, dùng khóa 2FA được cấp để tạo mã tại https://2fa.live/",
         "category": "figma",
         "category_name": "🎨 Figma",
-        "price_vnd": 4.836,
-        "price_credit": 4.836,
+        "price_vnd": 18,
+        "price_credit": 18,
         "in_stock": true
       },
       {
@@ -1450,71 +1450,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4044,
-      "total_tokens": 1758761517
+      "share": 0.4426,
+      "total_tokens": 1633508040
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.1432,
-      "total_tokens": 622950472
+      "share": 0.194,
+      "total_tokens": 715853743
     },
     {
       "rank": 3,
-      "model_name": "deepseek-v4.1-flash-1217",
-      "vendor": "Unknown",
-      "share": 0.1414,
-      "total_tokens": 615184525
+      "model_name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "share": 0.144,
+      "total_tokens": 531517427
     },
     {
       "rank": 4,
-      "model_name": "gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "share": 0.1313,
-      "total_tokens": 571266077
+      "model_name": "deepseek-v4.1-flash-uncensored",
+      "vendor": "DeepSeek",
+      "share": 0.1094,
+      "total_tokens": 403622072
     },
     {
       "rank": 5,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.0964,
-      "total_tokens": 419125229
+      "model_name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "share": 0.0452,
+      "total_tokens": 166876955
     },
     {
       "rank": 6,
-      "model_name": "gpt-6.3-astra",
+      "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0362,
-      "total_tokens": 157619604
+      "share": 0.0429,
+      "total_tokens": 158205584
     },
     {
       "rank": 7,
-      "model_name": "gpt-6.2-sol",
+      "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0306,
-      "total_tokens": 133129159
+      "share": 0.0073,
+      "total_tokens": 26990786
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.1-terra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0061,
-      "total_tokens": 26428831
+      "share": 0.0054,
+      "total_tokens": 19910910
     },
     {
       "rank": 9,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.004,
-      "total_tokens": 17357343
+      "share": 0.0047,
+      "total_tokens": 17343274
     },
     {
       "rank": 10,
-      "model_name": "gpt-6-luna",
-      "vendor": "OpenAI",
-      "share": 0.0038,
-      "total_tokens": 16529698
+      "model_name": "hy4-flash",
+      "vendor": "Tencent",
+      "share": 0.0023,
+      "total_tokens": 8412342
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

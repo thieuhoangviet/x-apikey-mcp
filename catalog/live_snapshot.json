@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-26T03:25:22Z",
+  "synced_at": "2026-12-26T09:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1251,37 +1251,37 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 969,
+    "total_skus": 984,
     "categories": {
-      "other": 364,
-      "gmail_hotmail": 125,
+      "other": 369,
+      "gmail_hotmail": 124,
       "tiktok": 69,
       "vpn": 47,
-      "capcut": 29,
-      "chatgpt_openai": 29,
-      "social": 27,
-      "office_cloud": 19,
-      "eleven_suno": 18,
-      "ai_video_image": 17,
+      "capcut": 31,
+      "chatgpt_openai": 30,
+      "social": 26,
+      "eleven_suno": 20,
+      "office_cloud": 20,
+      "ai_video_image": 19,
       "zoom": 17,
       "adobe": 15,
       "minimax": 15,
       "telegram": 14,
       "streaming": 13,
+      "kling": 12,
       "learning": 12,
       "discord": 11,
-      "veo_gemini": 10,
+      "veo_gemini": 11,
+      "netflix": 10,
       "design_tools": 9,
-      "kling": 9,
-      "meitu": 9,
-      "netflix": 9,
       "ai_chat": 8,
-      "autodesk": 8,
+      "openart_dreamina": 8,
+      "autodesk": 7,
       "duolingo": 7,
       "grok": 7,
-      "openart_dreamina": 7,
+      "meitu": 7,
+      "gpm": 6,
       "workflow_comfyui": 6,
-      "gpm": 5,
       "higgsfield": 5,
       "notion": 5,
       "vieon": 5,
@@ -1344,13 +1344,13 @@
         "in_stock": true
       },
       {
-        "id": "0859ff50cb8f8690",
-        "name": "ChatGPT Plus STUDENT 4 tháng Bảo hành 1 Tháng",
-        "description": "🎓 CHATGPT ĐÃ NÂNG GÓI PLUS 4 THÁNG - SIÊU TRÂU\n\n📦 Không sẵn hàng, mua xong gửi mã đơn để Shop giao tài khoản. trả đơn trong 24h\n🛡 Chỉ bảo hành khi tài khoản die hoặc tụt gói.\n🔐 Check tài khoản OK → Khách hàng BẮT BUỘC PHẢI ĐỔI EMAIL ĐĂNG NHẬP VỀ EMAIL CÁ NHÂN - CẤM TUYỆT ĐỐI ĐỔI PASS VÀ 2FA  > Nếu không làm theo yêu cầu này, khi gặp sự cố shop không bảo hành",
+        "id": "077f0acae2dfd553",
+        "name": "Chatgpt Pro 100(x5 cũ) inapp 1 tháng Bảo hành 7 ngày",
+        "description": "⚠ ĐỌC KỸ TRƯỚC KHI MUA!\n\n📦 Hàng ORDER – Giao trong vòng 24h.\n💰 Hoàn 100% nếu Shop không có hàng.\n🚫 Không hủy/hoàn tiền khi đơn đã được xử lý.\n\n🛡 CHÍNH SÁCH BẢO HÀNH\n✅ Chỉ bảo hành tụt gói.\n❌ Không bảo hành tài khoản DIE/khóa.\n❌ NGHIÊM CẤM TUYỆT ĐỔI VIỆC THAY ĐỔI THÔNG TIN - TRƯỜNG HỢP THAY ĐỔI EMAIL HOẶC 2FA - SHOP KHÔNG BẢO HÀNH\n\n🚨 Nếu gặp lỗi “Đã đạt giới hạn thiết bị”, vui lòng đổi trình duyệt.\n\n⛔ TUYỆT ĐỐI KHÔNG bấm “Hủy gói đăng ký và yêu cầu hoàn tiền”. Mất gói do thao tác này sẽ KHÔNG BẢO HÀNH.\n\n📌 Đặt hàng đồng nghĩa với việc đồng ý chính sách trên.",
         "category": "chatgpt_openai",
         "category_name": "⚡ ChatGPT / OpenAI",
-        "price_vnd": 35.384616,
-        "price_credit": 35.384616,
+        "price_vnd": 77.538461,
+        "price_credit": 77.538461,
         "in_stock": true
       },
       {
@@ -1450,63 +1450,63 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4749,
-      "total_tokens": 1344031826
+      "share": 0.4781,
+      "total_tokens": 1336437677
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.1848,
-      "total_tokens": 522940640
+      "share": 0.1882,
+      "total_tokens": 526202674
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.142,
-      "total_tokens": 402030526
+      "share": 0.1348,
+      "total_tokens": 376673524
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0615,
-      "total_tokens": 174190326
+      "share": 0.0623,
+      "total_tokens": 174185936
     },
     {
       "rank": 5,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0546,
-      "total_tokens": 154516282
+      "share": 0.0526,
+      "total_tokens": 147128941
     },
     {
       "rank": 6,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0501,
-      "total_tokens": 141879241
+      "share": 0.05,
+      "total_tokens": 139773703
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0096,
-      "total_tokens": 27245960
+      "share": 0.0101,
+      "total_tokens": 28352546
     },
     {
       "rank": 8,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0086,
-      "total_tokens": 24407839
+      "share": 0.0097,
+      "total_tokens": 27233998
     },
     {
       "rank": 9,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0061,
+      "share": 0.0062,
       "total_tokens": 17289994
     },
     {

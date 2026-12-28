@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-28T15:25:26Z",
+  "synced_at": "2026-12-28T21:25:22Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1728,35 +1728,35 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4649,
-      "total_tokens": 1704499980
+      "share": 0.4729,
+      "total_tokens": 1746083187
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.2747,
-      "total_tokens": 1007111917
+      "share": 0.2704,
+      "total_tokens": 998541168
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.1005,
-      "total_tokens": 368521718
+      "share": 0.0979,
+      "total_tokens": 361611170
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0476,
-      "total_tokens": 174575742
+      "share": 0.0473,
+      "total_tokens": 174584816
     },
     {
       "rank": 5,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0345,
+      "share": 0.0342,
       "total_tokens": 126456278
     },
     {
@@ -1764,440 +1764,41 @@
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
       "share": 0.028,
-      "total_tokens": 102737493
+      "total_tokens": 103515981
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0222,
-      "total_tokens": 81330745
+      "share": 0.0187,
+      "total_tokens": 69077404
     },
     {
       "rank": 8,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
       "share": 0.0099,
-      "total_tokens": 36276752
+      "total_tokens": 36626084
     },
     {
       "rank": 9,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
       "share": 0.0081,
-      "total_tokens": 29817791
+      "total_tokens": 29824434
     },
     {
       "rank": 10,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.003,
-      "total_tokens": 10988712
+      "share": 0.0061,
+      "total_tokens": 22501284
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [
-      "lipsync-studio-960p",
-      "minimax-h3-1080p",
-      "minimax-h3-2k",
-      "minimax-h3-768p",
-      "pixverse-v6-720p",
-      "seedance-2.0-fast-480p",
-      "seedance-2.0-fast-720p"
-    ],
+    "added_models": [],
     "removed_models": [],
-    "price_changes": [
-      {
-        "id": "f-2-dev-1080p",
-        "field": "per_request_vnd",
-        "old": 520,
-        "new": 1040
-      },
-      {
-        "id": "flux.1-kontext-1080p",
-        "field": "per_request_vnd",
-        "old": 520,
-        "new": 1040
-      },
-      {
-        "id": "grok-video-3-720p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 2600
-      },
-      {
-        "id": "grok-video-3-720p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 2600
-      },
-      {
-        "id": "grok-video-3-720p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 2600
-      },
-      {
-        "id": "grok-video-3-720p",
-        "field": "per_request_vnd",
-        "old": 1300,
-        "new": null
-      },
-      {
-        "id": "jimeng-4.6-4k",
-        "field": "per_request_vnd",
-        "old": 650,
-        "new": 1300
-      },
-      {
-        "id": "kling-o1-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 3640
-      },
-      {
-        "id": "kling-o1-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 3640
-      },
-      {
-        "id": "kling-o1-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 3640
-      },
-      {
-        "id": "kling-o1-1080p",
-        "field": "per_request_vnd",
-        "old": 1820,
-        "new": null
-      },
-      {
-        "id": "kling-v3.0-pro-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 9600
-      },
-      {
-        "id": "kling-v3.0-pro-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 9600
-      },
-      {
-        "id": "kling-v3.0-pro-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 9600
-      },
-      {
-        "id": "kling-v3.0-pro-1080p",
-        "field": "per_request_vnd",
-        "old": 4800,
-        "new": null
-      },
-      {
-        "id": "lipsync-studio-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 4160
-      },
-      {
-        "id": "lipsync-studio-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 4160
-      },
-      {
-        "id": "lipsync-studio-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 4160
-      },
-      {
-        "id": "lipsync-studio-1080p",
-        "field": "per_request_vnd",
-        "old": 2080,
-        "new": null
-      },
-      {
-        "id": "ltx-2.3-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 5408
-      },
-      {
-        "id": "ltx-2.3-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 5408
-      },
-      {
-        "id": "ltx-2.3-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 5408
-      },
-      {
-        "id": "ltx-2.3-1080p",
-        "field": "per_request_vnd",
-        "old": 2704,
-        "new": null
-      },
-      {
-        "id": "magi-2-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 6760
-      },
-      {
-        "id": "magi-2-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 6760
-      },
-      {
-        "id": "magi-2-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 6760
-      },
-      {
-        "id": "magi-2-1080p",
-        "field": "per_request_vnd",
-        "old": 3380,
-        "new": null
-      },
-      {
-        "id": "nano-banana-2-4k",
-        "field": "per_request_vnd",
-        "old": 390,
-        "new": 7800
-      },
-      {
-        "id": "nano-banana-pro-4k",
-        "field": "per_request_vnd",
-        "old": 520,
-        "new": 12480
-      },
-      {
-        "id": "pixverse-v6-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 2600
-      },
-      {
-        "id": "pixverse-v6-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 2600
-      },
-      {
-        "id": "pixverse-v6-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 2600
-      },
-      {
-        "id": "pixverse-v6-1080p",
-        "field": "per_request_vnd",
-        "old": 1300,
-        "new": null
-      },
-      {
-        "id": "qwen-image-3.0-pro-2k",
-        "field": "per_request_vnd",
-        "old": 390,
-        "new": 780
-      },
-      {
-        "id": "rh-image-g2-4k",
-        "field": "per_request_vnd",
-        "old": 520,
-        "new": 1040
-      },
-      {
-        "id": "seedance-2.0-fast-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 3120
-      },
-      {
-        "id": "seedance-2.0-fast-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 3120
-      },
-      {
-        "id": "seedance-2.0-fast-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 3120
-      },
-      {
-        "id": "seedance-2.0-fast-1080p",
-        "field": "per_request_vnd",
-        "old": 1560,
-        "new": null
-      },
-      {
-        "id": "seedream-v5-pro-2k",
-        "field": "per_request_vnd",
-        "old": 520,
-        "new": 1040
-      },
-      {
-        "id": "video-magi-2-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 4800
-      },
-      {
-        "id": "video-magi-2-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 4800
-      },
-      {
-        "id": "video-magi-2-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 4800
-      },
-      {
-        "id": "video-magi-2-1080p",
-        "field": "per_request_vnd",
-        "old": 2400,
-        "new": null
-      },
-      {
-        "id": "video-magi-2-ultra-i2v-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 6000
-      },
-      {
-        "id": "video-magi-2-ultra-i2v-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 6000
-      },
-      {
-        "id": "video-magi-2-ultra-i2v-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 6000
-      },
-      {
-        "id": "video-magi-2-ultra-i2v-1080p",
-        "field": "per_request_vnd",
-        "old": 3000,
-        "new": null
-      },
-      {
-        "id": "wan-2.2-1080p",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 4680
-      },
-      {
-        "id": "wan-2.2-1080p",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 4680
-      },
-      {
-        "id": "wan-2.2-1080p",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 4680
-      },
-      {
-        "id": "wan-2.2-1080p",
-        "field": "per_request_vnd",
-        "old": 2340,
-        "new": null
-      },
-      {
-        "id": "xmusic-plus",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 33
-      },
-      {
-        "id": "xmusic-plus",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 33
-      },
-      {
-        "id": "xmusic-plus",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 33
-      },
-      {
-        "id": "xmusic-plus",
-        "field": "per_request_vnd",
-        "old": 8,
-        "new": null
-      },
-      {
-        "id": "xmusic-pro",
-        "field": "input_vnd_per_million",
-        "old": null,
-        "new": 133
-      },
-      {
-        "id": "xmusic-pro",
-        "field": "output_vnd_per_million",
-        "old": null,
-        "new": 133
-      },
-      {
-        "id": "xmusic-pro",
-        "field": "cache_read_vnd_per_million",
-        "old": null,
-        "new": 133
-      },
-      {
-        "id": "xmusic-pro",
-        "field": "per_request_vnd",
-        "old": 33,
-        "new": null
-      },
-      {
-        "id": "xvoice-plus",
-        "field": "input_vnd_per_million",
-        "old": 600000,
-        "new": 1560
-      },
-      {
-        "id": "xvoice-pro",
-        "field": "input_vnd_per_million",
-        "old": 25200000,
-        "new": 4160
-      },
-      {
-        "id": "xvoice-pro-flash",
-        "field": "input_vnd_per_million",
-        "old": 12800000,
-        "new": 2080
-      },
-      {
-        "id": "xvoice-standard",
-        "field": "input_vnd_per_million",
-        "old": 120000,
-        "new": 780
-      },
-      {
-        "id": "z-image-turbo-1080p",
-        "field": "per_request_vnd",
-        "old": 260,
-        "new": 520
-      }
-    ]
+    "price_changes": []
   }
 }

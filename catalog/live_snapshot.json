@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-28T09:25:27Z",
+  "synced_at": "2026-12-28T15:25:26Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -118,7 +118,7 @@
     {
       "id": "deepseek-v4.1-flash-1214-uncensored",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "DeepSeek",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -164,7 +164,7 @@
     {
       "id": "f-2-dev-1080p",
       "category": "image",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -175,13 +175,13 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 520,
-      "per_request_usd": 0.02
+      "per_request_vnd": 1040,
+      "per_request_usd": 0.04
     },
     {
       "id": "flux.1-kontext-1080p",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -192,8 +192,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 520,
-      "per_request_usd": 0.02
+      "per_request_vnd": 1040,
+      "per_request_usd": 0.04
     },
     {
       "id": "gemini-3.1-flash-image",
@@ -206,7 +206,7 @@
         "/v1/images/generations",
         "/v1/images/edits"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 3484,
@@ -239,7 +239,7 @@
     {
       "id": "glm-5.4",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Zhipu",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -497,7 +497,7 @@
     {
       "id": "grok-video-3-720p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -506,10 +506,14 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 1300,
-      "per_request_usd": 0.05
+      "input_vnd_per_million": 2600,
+      "output_vnd_per_million": 2600,
+      "cache_read_vnd_per_million": 2600,
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.1,
+      "cache_read_usd_per_million": 0.1
     },
     {
       "id": "hy4",
@@ -600,7 +604,7 @@
     {
       "id": "jimeng-4.6-4k",
       "category": "image",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -611,13 +615,13 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 650,
-      "per_request_usd": 0.025
+      "per_request_vnd": 1300,
+      "per_request_usd": 0.05
     },
     {
       "id": "kling-o1-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -626,15 +630,19 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 1820,
-      "per_request_usd": 0.07
+      "input_vnd_per_million": 3640,
+      "output_vnd_per_million": 3640,
+      "cache_read_vnd_per_million": 3640,
+      "input_usd_per_million": 0.14,
+      "output_usd_per_million": 0.14,
+      "cache_read_usd_per_million": 0.14
     },
     {
       "id": "kling-v3.0-pro-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -643,15 +651,19 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 4800,
-      "per_request_usd": 0.1846
+      "input_vnd_per_million": 9600,
+      "output_vnd_per_million": 9600,
+      "cache_read_vnd_per_million": 9600,
+      "input_usd_per_million": 0.3692,
+      "output_usd_per_million": 0.3692,
+      "cache_read_usd_per_million": 0.3692
     },
     {
       "id": "lipsync-studio-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -659,16 +671,41 @@
         "/v1/videos",
         "/v1/videos/generations"
       ],
-      "context_length": null,
-      "quota_type": 1,
+      "context_length": 8000,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 2080,
-      "per_request_usd": 0.08
+      "input_vnd_per_million": 4160,
+      "output_vnd_per_million": 4160,
+      "cache_read_vnd_per_million": 4160,
+      "input_usd_per_million": 0.16,
+      "output_usd_per_million": 0.16,
+      "cache_read_usd_per_million": 0.16
+    },
+    {
+      "id": "lipsync-studio-960p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 4160,
+      "output_vnd_per_million": 4160,
+      "cache_read_vnd_per_million": 4160,
+      "input_usd_per_million": 0.16,
+      "output_usd_per_million": 0.16,
+      "cache_read_usd_per_million": 0.16
     },
     {
       "id": "ltx-2.3-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -677,15 +714,19 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 2704,
-      "per_request_usd": 0.104
+      "input_vnd_per_million": 5408,
+      "output_vnd_per_million": 5408,
+      "cache_read_vnd_per_million": 5408,
+      "input_usd_per_million": 0.208,
+      "output_usd_per_million": 0.208,
+      "cache_read_usd_per_million": 0.208
     },
     {
       "id": "magi-2-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -694,10 +735,14 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 3380,
-      "per_request_usd": 0.13
+      "input_vnd_per_million": 6760,
+      "output_vnd_per_million": 6760,
+      "cache_read_vnd_per_million": 6760,
+      "input_usd_per_million": 0.26,
+      "output_usd_per_million": 0.26,
+      "cache_read_usd_per_million": 0.26
     },
     {
       "id": "mimo-v2.6-pro",
@@ -720,6 +765,69 @@
       "input_usd_per_million": 0.1305,
       "output_usd_per_million": 0.261,
       "cache_read_usd_per_million": 0.0011
+    },
+    {
+      "id": "minimax-h3-1080p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 5310638,
+      "output_vnd_per_million": 5310638,
+      "cache_read_vnd_per_million": 5310638,
+      "input_usd_per_million": 204.2553,
+      "output_usd_per_million": 204.2553,
+      "cache_read_usd_per_million": 204.2553
+    },
+    {
+      "id": "minimax-h3-2k",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 5310638,
+      "output_vnd_per_million": 5310638,
+      "cache_read_vnd_per_million": 5310638,
+      "input_usd_per_million": 204.2553,
+      "output_usd_per_million": 204.2553,
+      "cache_read_usd_per_million": 204.2553
+    },
+    {
+      "id": "minimax-h3-768p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 5310638,
+      "output_vnd_per_million": 5310638,
+      "cache_read_vnd_per_million": 5310638,
+      "input_usd_per_million": 204.2553,
+      "output_usd_per_million": 204.2553,
+      "cache_read_usd_per_million": 204.2553
     },
     {
       "id": "minimax-m3.1-flash",
@@ -748,7 +856,7 @@
     {
       "id": "minimax-m4",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "MiniMax",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -770,7 +878,7 @@
     {
       "id": "nano-banana-2",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Google",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -778,7 +886,7 @@
         "/v1/images/generations",
         "/v1/images/edits"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 3484,
@@ -787,7 +895,7 @@
     {
       "id": "nano-banana-2-4k",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Google",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -798,13 +906,13 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 390,
-      "per_request_usd": 0.015
+      "per_request_vnd": 7800,
+      "per_request_usd": 0.3
     },
     {
       "id": "nano-banana-2.1",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Google",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -812,7 +920,7 @@
         "/v1/images/generations",
         "/v1/images/edits"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 1768,
@@ -821,7 +929,7 @@
     {
       "id": "nano-banana-2.1-4k",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Google",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -829,7 +937,7 @@
         "/v1/images/generations",
         "/v1/images/edits"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
       "per_request_vnd": 5876,
@@ -838,7 +946,7 @@
     {
       "id": "nano-banana-pro",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Google",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -846,7 +954,7 @@
         "/v1/images/generations",
         "/v1/images/edits"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
       "per_request_vnd": 6968,
@@ -855,7 +963,7 @@
     {
       "id": "nano-banana-pro-4k",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Google",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -866,13 +974,13 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 520,
-      "per_request_usd": 0.02
+      "per_request_vnd": 12480,
+      "per_request_usd": 0.48
     },
     {
       "id": "pixverse-v6-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -881,15 +989,40 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 1300,
-      "per_request_usd": 0.05
+      "input_vnd_per_million": 2600,
+      "output_vnd_per_million": 2600,
+      "cache_read_vnd_per_million": 2600,
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.1,
+      "cache_read_usd_per_million": 0.1
+    },
+    {
+      "id": "pixverse-v6-720p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 2600,
+      "output_vnd_per_million": 2600,
+      "cache_read_vnd_per_million": 2600,
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.1,
+      "cache_read_usd_per_million": 0.1
     },
     {
       "id": "qwen-image-3.0-pro-2k",
       "category": "image",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -900,13 +1033,13 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 390,
-      "per_request_usd": 0.015
+      "per_request_vnd": 780,
+      "per_request_usd": 0.03
     },
     {
       "id": "qwen3.8-flash",
       "category": "chat",
-      "vendor": "iFlytek",
+      "vendor": "Alibaba",
       "supported_endpoint_types": [
         "openai",
         "anthropic",
@@ -930,7 +1063,7 @@
     {
       "id": "qwen4-max",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Alibaba",
       "supported_endpoint_types": [
         "openai"
       ],
@@ -952,7 +1085,7 @@
     {
       "id": "rh-image-g2-4k",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -963,13 +1096,13 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 520,
-      "per_request_usd": 0.02
+      "per_request_vnd": 1040,
+      "per_request_usd": 0.04
     },
     {
       "id": "seedance-2.0-fast-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -978,15 +1111,61 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 1560,
-      "per_request_usd": 0.06
+      "input_vnd_per_million": 3120,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 3120,
+      "input_usd_per_million": 0.12,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.12
+    },
+    {
+      "id": "seedance-2.0-fast-480p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 3120,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 3120,
+      "input_usd_per_million": 0.12,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.12
+    },
+    {
+      "id": "seedance-2.0-fast-720p",
+      "category": "chat",
+      "vendor": "Anthropic",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ],
+      "context_length": 8000,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 3120,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 3120,
+      "input_usd_per_million": 0.12,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.12
     },
     {
       "id": "seedream-v5-pro-2k",
       "category": "image",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -997,8 +1176,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 520,
-      "per_request_usd": 0.02
+      "per_request_vnd": 1040,
+      "per_request_usd": 0.04
     },
     {
       "id": "text-embedding-3-large",
@@ -1043,7 +1222,7 @@
     {
       "id": "video-magi-2-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -1052,15 +1231,19 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 2400,
-      "per_request_usd": 0.0923
+      "input_vnd_per_million": 4800,
+      "output_vnd_per_million": 4800,
+      "cache_read_vnd_per_million": 4800,
+      "input_usd_per_million": 0.1846,
+      "output_usd_per_million": 0.1846,
+      "cache_read_usd_per_million": 0.1846
     },
     {
       "id": "video-magi-2-ultra-i2v-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -1069,15 +1252,19 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 3000,
-      "per_request_usd": 0.1154
+      "input_vnd_per_million": 6000,
+      "output_vnd_per_million": 6000,
+      "cache_read_vnd_per_million": 6000,
+      "input_usd_per_million": 0.2308,
+      "output_usd_per_million": 0.2308,
+      "cache_read_usd_per_million": 0.2308
     },
     {
       "id": "wan-2.2-1080p",
       "category": "chat",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "video-generation"
       ],
@@ -1086,127 +1273,139 @@
         "/v1/videos/generations"
       ],
       "context_length": 8000,
-      "quota_type": 1,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 2340,
-      "per_request_usd": 0.09
+      "input_vnd_per_million": 4680,
+      "output_vnd_per_million": 4680,
+      "cache_read_vnd_per_million": 4680,
+      "input_usd_per_million": 0.18,
+      "output_usd_per_million": 0.18,
+      "cache_read_usd_per_million": 0.18
     },
     {
       "id": "xmusic-plus",
       "category": "chat",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "openai"
       ],
       "supported_endpoints": [
         "/v1/audio/generations"
       ],
-      "context_length": null,
-      "quota_type": 1,
+      "context_length": 8000,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 8,
-      "per_request_usd": 0.0003
+      "input_vnd_per_million": 33,
+      "output_vnd_per_million": 33,
+      "cache_read_vnd_per_million": 33,
+      "input_usd_per_million": 0.0013,
+      "output_usd_per_million": 0.0013,
+      "cache_read_usd_per_million": 0.0013
     },
     {
       "id": "xmusic-pro",
       "category": "chat",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "openai"
       ],
       "supported_endpoints": [
         "/v1/audio/generations"
       ],
-      "context_length": null,
-      "quota_type": 1,
+      "context_length": 8000,
+      "quota_type": 0,
       "is_4k": false,
-      "per_request_vnd": 33,
-      "per_request_usd": 0.0013
+      "input_vnd_per_million": 133,
+      "output_vnd_per_million": 133,
+      "cache_read_vnd_per_million": 133,
+      "input_usd_per_million": 0.0051,
+      "output_usd_per_million": 0.0051,
+      "cache_read_usd_per_million": 0.0051
     },
     {
       "id": "xvoice-plus",
       "category": "chat",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "openai"
       ],
       "supported_endpoints": [
         "/v1/audio/speech"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 600000,
+      "input_vnd_per_million": 1560,
       "output_vnd_per_million": 1560,
       "cache_read_vnd_per_million": 1560,
-      "input_usd_per_million": 23.0769,
+      "input_usd_per_million": 0.06,
       "output_usd_per_million": 0.06,
       "cache_read_usd_per_million": 0.06
     },
     {
       "id": "xvoice-pro",
       "category": "chat",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "openai"
       ],
       "supported_endpoints": [
         "/v1/audio/speech"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 25200000,
+      "input_vnd_per_million": 4160,
       "output_vnd_per_million": 4160,
       "cache_read_vnd_per_million": 4160,
-      "input_usd_per_million": 969.2308,
+      "input_usd_per_million": 0.16,
       "output_usd_per_million": 0.16,
       "cache_read_usd_per_million": 0.16
     },
     {
       "id": "xvoice-pro-flash",
       "category": "chat",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "openai"
       ],
       "supported_endpoints": [
         "/v1/audio/speech"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 12800000,
+      "input_vnd_per_million": 2080,
       "output_vnd_per_million": 2080,
       "cache_read_vnd_per_million": 2080,
-      "input_usd_per_million": 492.3077,
+      "input_usd_per_million": 0.08,
       "output_usd_per_million": 0.08,
       "cache_read_usd_per_million": 0.08
     },
     {
       "id": "xvoice-standard",
       "category": "chat",
-      "vendor": "OpenAI",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "openai"
       ],
       "supported_endpoints": [
         "/v1/audio/speech"
       ],
-      "context_length": null,
+      "context_length": 8000,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 120000,
+      "input_vnd_per_million": 780,
       "output_vnd_per_million": 780,
       "cache_read_vnd_per_million": 780,
-      "input_usd_per_million": 4.6154,
+      "input_usd_per_million": 0.03,
       "output_usd_per_million": 0.03,
       "cache_read_usd_per_million": 0.03
     },
     {
       "id": "z-image-turbo-1080p",
       "category": "image",
-      "vendor": "Unknown",
+      "vendor": "Anthropic",
       "supported_endpoint_types": [
         "image-generation"
       ],
@@ -1217,12 +1416,12 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 260,
-      "per_request_usd": 0.01
+      "per_request_vnd": 520,
+      "per_request_usd": 0.02
     }
   ],
   "summary": {
-    "total_models": 61,
+    "total_models": 68,
     "chat_models": [
       "deepseek-v4-pro",
       "deepseek-v4-pro-0813",
@@ -1245,15 +1444,22 @@
       "kling-o1-1080p",
       "kling-v3.0-pro-1080p",
       "lipsync-studio-1080p",
+      "lipsync-studio-960p",
       "ltx-2.3-1080p",
       "magi-2-1080p",
       "mimo-v2.6-pro",
+      "minimax-h3-1080p",
+      "minimax-h3-2k",
+      "minimax-h3-768p",
       "minimax-m3.1-flash",
       "minimax-m4",
       "pixverse-v6-1080p",
+      "pixverse-v6-720p",
       "qwen3.8-flash",
       "qwen4-max",
       "seedance-2.0-fast-1080p",
+      "seedance-2.0-fast-480p",
+      "seedance-2.0-fast-720p",
       "video-magi-2-1080p",
       "video-magi-2-ultra-i2v-1080p",
       "wan-2.2-1080p",
@@ -1292,7 +1498,7 @@
       "jev-1.13",
       "jev-1.14"
     ],
-    "recommended_chat_model": "hy4-flash",
+    "recommended_chat_model": "xmusic-plus",
     "recommended_image_4k_model": "gpt-2.6-flare-4k"
   },
   "xvoice": {
@@ -1522,77 +1728,476 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4701,
-      "total_tokens": 1665750420
+      "share": 0.4649,
+      "total_tokens": 1704499980
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.257,
-      "total_tokens": 910501852
+      "share": 0.2747,
+      "total_tokens": 1007111917
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.1043,
-      "total_tokens": 369537085
+      "share": 0.1005,
+      "total_tokens": 368521718
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0488,
-      "total_tokens": 173072535
+      "share": 0.0476,
+      "total_tokens": 174575742
     },
     {
       "rank": 5,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0357,
-      "total_tokens": 126450220
+      "share": 0.0345,
+      "total_tokens": 126456278
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0306,
-      "total_tokens": 108352813
+      "share": 0.028,
+      "total_tokens": 102737493
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0252,
-      "total_tokens": 89135427
+      "share": 0.0222,
+      "total_tokens": 81330745
     },
     {
       "rank": 8,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.01,
-      "total_tokens": 35478282
+      "share": 0.0099,
+      "total_tokens": 36276752
     },
     {
       "rank": 9,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0084,
-      "total_tokens": 29727799
+      "share": 0.0081,
+      "total_tokens": 29817791
     },
     {
       "rank": 10,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0031,
-      "total_tokens": 10974146
+      "share": 0.003,
+      "total_tokens": 10988712
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [],
+    "added_models": [
+      "lipsync-studio-960p",
+      "minimax-h3-1080p",
+      "minimax-h3-2k",
+      "minimax-h3-768p",
+      "pixverse-v6-720p",
+      "seedance-2.0-fast-480p",
+      "seedance-2.0-fast-720p"
+    ],
     "removed_models": [],
-    "price_changes": []
+    "price_changes": [
+      {
+        "id": "f-2-dev-1080p",
+        "field": "per_request_vnd",
+        "old": 520,
+        "new": 1040
+      },
+      {
+        "id": "flux.1-kontext-1080p",
+        "field": "per_request_vnd",
+        "old": 520,
+        "new": 1040
+      },
+      {
+        "id": "grok-video-3-720p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 2600
+      },
+      {
+        "id": "grok-video-3-720p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 2600
+      },
+      {
+        "id": "grok-video-3-720p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 2600
+      },
+      {
+        "id": "grok-video-3-720p",
+        "field": "per_request_vnd",
+        "old": 1300,
+        "new": null
+      },
+      {
+        "id": "jimeng-4.6-4k",
+        "field": "per_request_vnd",
+        "old": 650,
+        "new": 1300
+      },
+      {
+        "id": "kling-o1-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 3640
+      },
+      {
+        "id": "kling-o1-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 3640
+      },
+      {
+        "id": "kling-o1-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 3640
+      },
+      {
+        "id": "kling-o1-1080p",
+        "field": "per_request_vnd",
+        "old": 1820,
+        "new": null
+      },
+      {
+        "id": "kling-v3.0-pro-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 9600
+      },
+      {
+        "id": "kling-v3.0-pro-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 9600
+      },
+      {
+        "id": "kling-v3.0-pro-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 9600
+      },
+      {
+        "id": "kling-v3.0-pro-1080p",
+        "field": "per_request_vnd",
+        "old": 4800,
+        "new": null
+      },
+      {
+        "id": "lipsync-studio-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 4160
+      },
+      {
+        "id": "lipsync-studio-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 4160
+      },
+      {
+        "id": "lipsync-studio-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 4160
+      },
+      {
+        "id": "lipsync-studio-1080p",
+        "field": "per_request_vnd",
+        "old": 2080,
+        "new": null
+      },
+      {
+        "id": "ltx-2.3-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 5408
+      },
+      {
+        "id": "ltx-2.3-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 5408
+      },
+      {
+        "id": "ltx-2.3-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 5408
+      },
+      {
+        "id": "ltx-2.3-1080p",
+        "field": "per_request_vnd",
+        "old": 2704,
+        "new": null
+      },
+      {
+        "id": "magi-2-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 6760
+      },
+      {
+        "id": "magi-2-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 6760
+      },
+      {
+        "id": "magi-2-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 6760
+      },
+      {
+        "id": "magi-2-1080p",
+        "field": "per_request_vnd",
+        "old": 3380,
+        "new": null
+      },
+      {
+        "id": "nano-banana-2-4k",
+        "field": "per_request_vnd",
+        "old": 390,
+        "new": 7800
+      },
+      {
+        "id": "nano-banana-pro-4k",
+        "field": "per_request_vnd",
+        "old": 520,
+        "new": 12480
+      },
+      {
+        "id": "pixverse-v6-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 2600
+      },
+      {
+        "id": "pixverse-v6-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 2600
+      },
+      {
+        "id": "pixverse-v6-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 2600
+      },
+      {
+        "id": "pixverse-v6-1080p",
+        "field": "per_request_vnd",
+        "old": 1300,
+        "new": null
+      },
+      {
+        "id": "qwen-image-3.0-pro-2k",
+        "field": "per_request_vnd",
+        "old": 390,
+        "new": 780
+      },
+      {
+        "id": "rh-image-g2-4k",
+        "field": "per_request_vnd",
+        "old": 520,
+        "new": 1040
+      },
+      {
+        "id": "seedance-2.0-fast-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 3120
+      },
+      {
+        "id": "seedance-2.0-fast-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 3120
+      },
+      {
+        "id": "seedance-2.0-fast-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 3120
+      },
+      {
+        "id": "seedance-2.0-fast-1080p",
+        "field": "per_request_vnd",
+        "old": 1560,
+        "new": null
+      },
+      {
+        "id": "seedream-v5-pro-2k",
+        "field": "per_request_vnd",
+        "old": 520,
+        "new": 1040
+      },
+      {
+        "id": "video-magi-2-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 4800
+      },
+      {
+        "id": "video-magi-2-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 4800
+      },
+      {
+        "id": "video-magi-2-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 4800
+      },
+      {
+        "id": "video-magi-2-1080p",
+        "field": "per_request_vnd",
+        "old": 2400,
+        "new": null
+      },
+      {
+        "id": "video-magi-2-ultra-i2v-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 6000
+      },
+      {
+        "id": "video-magi-2-ultra-i2v-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 6000
+      },
+      {
+        "id": "video-magi-2-ultra-i2v-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 6000
+      },
+      {
+        "id": "video-magi-2-ultra-i2v-1080p",
+        "field": "per_request_vnd",
+        "old": 3000,
+        "new": null
+      },
+      {
+        "id": "wan-2.2-1080p",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 4680
+      },
+      {
+        "id": "wan-2.2-1080p",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 4680
+      },
+      {
+        "id": "wan-2.2-1080p",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 4680
+      },
+      {
+        "id": "wan-2.2-1080p",
+        "field": "per_request_vnd",
+        "old": 2340,
+        "new": null
+      },
+      {
+        "id": "xmusic-plus",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 33
+      },
+      {
+        "id": "xmusic-plus",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 33
+      },
+      {
+        "id": "xmusic-plus",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 33
+      },
+      {
+        "id": "xmusic-plus",
+        "field": "per_request_vnd",
+        "old": 8,
+        "new": null
+      },
+      {
+        "id": "xmusic-pro",
+        "field": "input_vnd_per_million",
+        "old": null,
+        "new": 133
+      },
+      {
+        "id": "xmusic-pro",
+        "field": "output_vnd_per_million",
+        "old": null,
+        "new": 133
+      },
+      {
+        "id": "xmusic-pro",
+        "field": "cache_read_vnd_per_million",
+        "old": null,
+        "new": 133
+      },
+      {
+        "id": "xmusic-pro",
+        "field": "per_request_vnd",
+        "old": 33,
+        "new": null
+      },
+      {
+        "id": "xvoice-plus",
+        "field": "input_vnd_per_million",
+        "old": 600000,
+        "new": 1560
+      },
+      {
+        "id": "xvoice-pro",
+        "field": "input_vnd_per_million",
+        "old": 25200000,
+        "new": 4160
+      },
+      {
+        "id": "xvoice-pro-flash",
+        "field": "input_vnd_per_million",
+        "old": 12800000,
+        "new": 2080
+      },
+      {
+        "id": "xvoice-standard",
+        "field": "input_vnd_per_million",
+        "old": 120000,
+        "new": 780
+      },
+      {
+        "id": "z-image-turbo-1080p",
+        "field": "per_request_vnd",
+        "old": 260,
+        "new": 520
+      }
+    ]
   }
 }

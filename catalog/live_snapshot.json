@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-28T03:25:21Z",
+  "synced_at": "2026-12-28T09:25:27Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1522,212 +1522,77 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4313,
-      "total_tokens": 1414390228
+      "share": 0.4701,
+      "total_tokens": 1665750420
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.2727,
-      "total_tokens": 894311673
+      "share": 0.257,
+      "total_tokens": 910501852
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.1127,
-      "total_tokens": 369564107
+      "share": 0.1043,
+      "total_tokens": 369537085
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0528,
-      "total_tokens": 173062997
+      "share": 0.0488,
+      "total_tokens": 173072535
     },
     {
       "rank": 5,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0386,
+      "share": 0.0357,
       "total_tokens": 126450220
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.033,
-      "total_tokens": 108080830
+      "share": 0.0306,
+      "total_tokens": 108352813
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0287,
-      "total_tokens": 94228797
+      "share": 0.0252,
+      "total_tokens": 89135427
     },
     {
       "rank": 8,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0105,
-      "total_tokens": 34433492
+      "share": 0.01,
+      "total_tokens": 35478282
     },
     {
       "rank": 9,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0091,
-      "total_tokens": 29797739
+      "share": 0.0084,
+      "total_tokens": 29727799
     },
     {
       "rank": 10,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0033,
+      "share": 0.0031,
       "total_tokens": 10974146
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [
-      "gemini-3.1-flash-image",
-      "nano-banana-2",
-      "nano-banana-2.1",
-      "nano-banana-2.1-4k",
-      "nano-banana-pro"
-    ],
-    "removed_models": [
-      "hailuo-2.3-1080p"
-    ],
-    "price_changes": [
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "field": "input_vnd_per_million",
-        "old": 780,
-        "new": 1560
-      },
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "field": "output_vnd_per_million",
-        "old": 3120,
-        "new": 6240
-      },
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "field": "cache_read_vnd_per_million",
-        "old": 16,
-        "new": 31
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "field": "input_vnd_per_million",
-        "old": 780,
-        "new": 1560
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "field": "output_vnd_per_million",
-        "old": 3120,
-        "new": 6240
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "field": "cache_read_vnd_per_million",
-        "old": 16,
-        "new": 31
-      },
-      {
-        "id": "gpt-2.6-flare",
-        "field": "per_request_vnd",
-        "old": 99,
-        "new": 83
-      },
-      {
-        "id": "gpt-2.6-flare-4k",
-        "field": "per_request_vnd",
-        "old": 203,
-        "new": 83
-      },
-      {
-        "id": "gpt-2.6-sunburst",
-        "field": "per_request_vnd",
-        "old": 117,
-        "new": 83
-      },
-      {
-        "id": "gpt-2.6-sunburst-4k",
-        "field": "per_request_vnd",
-        "old": 221,
-        "new": 83
-      },
-      {
-        "id": "gpt-6-luna",
-        "field": "input_vnd_per_million",
-        "old": 312,
-        "new": 520
-      },
-      {
-        "id": "gpt-6-luna",
-        "field": "output_vnd_per_million",
-        "old": 1560,
-        "new": 2600
-      },
-      {
-        "id": "gpt-6-luna",
-        "field": "cache_read_vnd_per_million",
-        "old": 31,
-        "new": 52
-      },
-      {
-        "id": "xvoice-plus",
-        "field": "output_vnd_per_million",
-        "old": 0,
-        "new": 1560
-      },
-      {
-        "id": "xvoice-plus",
-        "field": "cache_read_vnd_per_million",
-        "old": 0,
-        "new": 1560
-      },
-      {
-        "id": "xvoice-pro",
-        "field": "output_vnd_per_million",
-        "old": 0,
-        "new": 4160
-      },
-      {
-        "id": "xvoice-pro",
-        "field": "cache_read_vnd_per_million",
-        "old": 0,
-        "new": 4160
-      },
-      {
-        "id": "xvoice-pro-flash",
-        "field": "output_vnd_per_million",
-        "old": 0,
-        "new": 2080
-      },
-      {
-        "id": "xvoice-pro-flash",
-        "field": "cache_read_vnd_per_million",
-        "old": 0,
-        "new": 2080
-      },
-      {
-        "id": "xvoice-standard",
-        "field": "output_vnd_per_million",
-        "old": 0,
-        "new": 780
-      },
-      {
-        "id": "xvoice-standard",
-        "field": "cache_read_vnd_per_million",
-        "old": 0,
-        "new": 780
-      }
-    ]
+    "added_models": [],
+    "removed_models": [],
+    "price_changes": []
   }
 }

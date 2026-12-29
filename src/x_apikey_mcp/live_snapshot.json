@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-29T20:00:08Z",
+  "synced_at": "2026-12-29T21:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1529,10 +1529,10 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 848,
+    "total_skus": 840,
     "categories": {
       "gmail_hotmail": 313,
-      "other": 123,
+      "other": 118,
       "vpn": 41,
       "tiktok": 31,
       "veo_gemini": 29,
@@ -1542,7 +1542,7 @@
       "office_cloud": 18,
       "kling": 17,
       "social": 16,
-      "zoom": 15,
+      "zoom": 13,
       "adobe": 12,
       "ai_video_image": 11,
       "discord": 11,
@@ -1565,8 +1565,8 @@
       "kahoot": 4,
       "duolingo": 3,
       "higgsfield": 3,
-      "picsart": 3,
       "wink": 3,
+      "picsart": 2,
       "vieon": 2,
       "youtube": 2,
       "kiro": 1
@@ -1730,7 +1730,7 @@
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
       "share": 0.4397,
-      "total_tokens": 1645237587
+      "total_tokens": 1645274515
     },
     {
       "rank": 2,
@@ -1765,13 +1765,13 @@
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
       "share": 0.0268,
-      "total_tokens": 100378276
+      "total_tokens": 100133180
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.024,
+      "share": 0.0241,
       "total_tokens": 89982854
     },
     {

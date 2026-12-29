@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-29T15:25:26Z",
+  "synced_at": "2026-12-29T20:00:08Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1529,56 +1529,57 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 968,
+    "total_skus": 848,
     "categories": {
-      "other": 367,
-      "gmail_hotmail": 125,
-      "tiktok": 66,
-      "vpn": 43,
-      "capcut": 33,
-      "chatgpt_openai": 31,
-      "social": 26,
-      "eleven_suno": 19,
-      "office_cloud": 19,
-      "zoom": 17,
-      "veo_gemini": 16,
-      "ai_video_image": 15,
-      "minimax": 15,
-      "adobe": 14,
-      "telegram": 14,
-      "learning": 12,
+      "gmail_hotmail": 313,
+      "other": 123,
+      "vpn": 41,
+      "tiktok": 31,
+      "veo_gemini": 29,
+      "chatgpt_openai": 28,
+      "capcut": 26,
+      "eleven_suno": 18,
+      "office_cloud": 18,
+      "kling": 17,
+      "social": 16,
+      "zoom": 15,
+      "adobe": 12,
+      "ai_video_image": 11,
       "discord": 11,
-      "kling": 11,
-      "netflix": 11,
+      "learning": 11,
       "grok": 10,
+      "minimax": 10,
       "design_tools": 9,
-      "ai_chat": 8,
-      "autodesk": 7,
-      "duolingo": 7,
+      "streaming": 9,
+      "telegram": 9,
+      "netflix": 8,
+      "ai_chat": 7,
+      "autodesk": 6,
+      "figma": 6,
       "gpm": 6,
-      "meitu": 6,
       "openart_dreamina": 6,
-      "streaming": 6,
       "workflow_comfyui": 6,
-      "higgsfield": 5,
+      "meitu": 5,
       "notion": 5,
-      "figma": 4,
+      "runway": 5,
       "kahoot": 4,
-      "vieon": 4,
+      "duolingo": 3,
+      "higgsfield": 3,
       "picsart": 3,
-      "runway": 3,
-      "wink": 2,
-      "youtube": 2
+      "wink": 3,
+      "vieon": 2,
+      "youtube": 2,
+      "kiro": 1
     },
     "sample_skus": [
       {
-        "id": "085a1566cb692f50",
-        "name": "Adobe Express 12M",
-        "description": "⚠ If you encounter a region restriction or region mismatch error, connect to an Indian VPN and try again",
+        "id": "08b1a726a1c6b315",
+        "name": "Adobe - Full app 100gb 4M (W4M)",
+        "description": "📝 Product Description\nAdobe Cloud Pro Full App 100GB 4 Months\nPersonal Account\nEmail | Email Password | Adobe Password\nExpiration Date: 4 months\nMaximum 2 devices\nIf the package is lost during use, please message me to get a new account\nImportant Note: Do not change the email address, only change the Adobe password. If a change of email address is detected, we will not provide warranty service.\nIf the package is lost and we find it was due to using more than 2 devices, the warranty will be void. Please note this, shops.",
         "category": "adobe",
         "category_name": "",
-        "price_vnd": 0.72,
-        "price_credit": 0.72,
+        "price_vnd": 42.4695,
+        "price_credit": 42.4695,
         "in_stock": true
       },
       {
@@ -1592,33 +1593,33 @@
         "in_stock": true
       },
       {
-        "id": "024f19f62b37e1dd",
-        "name": "Xingtu Svip 30 Ngày Bảo hành Full",
-        "description": "Mở khóa full tính năng SVIP, kho bộ lọc (filter) độc quyền, công cụ chỉnh dáng AI, xóa vật thể nâng cao, kho template chỉnh ảnh hot trend và xuất ảnh chất lượng cao không logo.",
+        "id": "163cf7881fe6acbb",
+        "name": "Xingtu SVIP 7 Ngày Bảo hành Full",
+        "description": "Mở khóa full tính năng SVIP Xingtu (醒图): kho bộ lọc (filter) độc quyền, chỉnh dáng AI, xóa vật thể nâng cao, kho template hot trend, xuất ảnh chất lượng cao không logo.\n\n⚠ CHỈ DÙNG 1 THIẾT BỊ. Đăng nhập máy thứ 2 sẽ bị văng hoặc mất VIP và KHÔNG được bảo hành.\n\n📲 HƯỚNG DẪN ĐĂNG NHẬP:\n1. Tải app Xingtu (醒图) trên App Store / CH Play.\n2. Mở app → màn hình đăng nhập → bấm mã vùng +86 → đổi thành +1 (Mỹ).\n3. Mở link được giao → bấm \"bản sao\" để copy số điện thoại → dán vào app.\n4. Tích ô đồng ý điều khoản → bấm gửi mã xác minh.\n5. Quay lại link, làm mới (F5) vài lần đến khi mã hiện ra → nhập mã vào app.\n6. Chưa nhận được mã: bấm gửi lại mã trong app rồi làm mới link tiếp.\n\n✅ LƯU Ý SỬ DỤNG:\n- Chỉ đăng nhập trên 1 điện thoại, không chia sẻ tài khoản.\n- Không đăng xuất, không đổi số điện thoại hoặc thông tin tài khoản.\n- Không xóa app khi đang dùng (tránh phải lấy lại mã).\n- Lưu lại link để đăng nhập lại khi cần.\n\n🛡 BẢO HÀNH: Full thời hạn gói nếu mất VIP do lỗi hệ thống. Không bảo hành khi dùng nhiều thiết bị, tự đổi thông tin hoặc chia sẻ tài khoản.\ncách tải xingtu cho IOS:https://www.youtube.com/watch?si=O0OpCYG6RWENQXrU&v=jMT6q2KL09U&feature=youtu.be",
         "category": "ai_video_image",
         "category_name": "",
-        "price_vnd": 4.846154,
-        "price_credit": 4.846154,
+        "price_vnd": 1.938462,
+        "price_credit": 1.938462,
         "in_stock": true
       },
       {
-        "id": "1f025bfdce0e4ae7",
-        "name": "AUTODESK APP ALL :AUTOCAD, 3DS MAX... 3 NĂM Bảo hành 1 NĂM - Mặc định",
-        "description": "",
+        "id": "4b50f6bda722a51c",
+        "name": "Autodesk All App chính chủ 3 năm (Bảo hành 1 năm)",
+        "description": "🚀🚀 Autodesk All Apps (68 Ứng Dụng) – Bản Quyền 3 Năm Bảo hành 1 năm Tinkercad - Fusion - Revit - Inventor - AutoCAD - AutoCAD for Mac - AutoCAD Web - Forma for Buildings - Forma Site Design - Forma for Construction - Cloud Worksharing - 3ds Max - Maya - Autodesk Flow Studio - Advance Steel - Alias AutoStudio - Arnold - AutoCAD Architecture - AutoCAD Electrical - AutoCAD LT - AutoCAD Map 3D - AutoCAD Mechanical - AutoCAD MEP - AutoCAD Plant 3D - AutoCAD Raster Design - Autodesk CFD Ultimate - Civil 3D - Fabrication CADmep - Fabrication CAMduct - Fabrication ESTmep - Factory Design Utilities - Flame - FlexSim - OptQuest - Flow Production Tracking - Fusion with FeatureCAM - Grading Optimization for Civil 3D - Golaem - InfoDrainage - InfoWater Pro - InfoWorks ICM Ultimate - InfoWorks WS Pro - InfraWorks - Inventor CAM Ultimate - Inventor Nastran - Inventor Nesting - Inventor Tolerance Analysis - Fusion with Moldflow Adviser - Moldflow Adviser Ultimate - Moldflow Insight - Moldflow Insight Ultimate - Moldflow Synergy - MotionBuilder - Navisworks Manage - Fusion with Netfabb - NavPack Core - NavPack Design - Netfabb Premium - PowerInspect Ultimate - Point Layout - PowerShape Ultimate - Project Explorer for Civil 3D - ReCap Pro - Robot Structural Analysis Professional - Structural Bridge Design - Vault Professional - Vehicle Tracking - VRED Professional\n📦 Định dạng cần cung cấp: Gửi địa chỉ mail cần nâng cấp 📧 Gõ email khách hàng muốn được thêm vào Autodesk: Định dạng: email@example.com. Sau khi nâng cấp thành công vui lòng chờ khoảng 10 phút đăng nhập vào trang: https://manage.autodesk.com/products/all để tải app. Nếu vẫn chưa có App để tải vui lòng check mail bấm \"Get Software",
         "category": "autodesk",
         "category_name": "📐 Autodesk",
-        "price_vnd": 3.8077,
-        "price_credit": 3.8077,
+        "price_vnd": 5.538462,
+        "price_credit": 5.538462,
         "in_stock": true
       },
       {
-        "id": "07201088bda3cb81",
-        "name": "CapCut - Capcut Pro 7 Ngày - 10 Ngày (W4D)",
-        "description": "💎 Description:\nCapcut Pro 6-7d. Account format: Email | Password. 2. Log in via phone: Open the app, select Sign in with Email. 3. Log in via PC: After logging in on your phone, scan the QR code to log in on your PC. - iOS: In Capcut, go to ME > Scan QR. - Android: You must update Capcut to the latest version to have the QR scanning feature in the app. Frequent logins are not covered under warranty.",
+        "id": "05dea3b73d6439a3",
+        "name": "CapCut Pro hạn 14 ngày Bảo hành 10 Ngày",
+        "description": "Trước khi login vui lòng cập nhật capcut bản mới nhất. Login 1-2 thiết bị hạn chế login nhiều thiết bị. • Bảo hành gói pro, không bảo hành các lỗi liên quan đến đăng nhập hoặc chức năng.",
         "category": "capcut",
-        "category_name": "🤖 CapCut",
-        "price_vnd": 0.96,
-        "price_credit": 0.96,
+        "category_name": "✂ CapCut",
+        "price_vnd": 1.107692,
+        "price_credit": 1.107692,
         "in_stock": true
       },
       {
@@ -1626,19 +1627,19 @@
         "name": "Chatgpt Pro 100(x5 cũ) inapp 1 tháng Bảo hành 7 ngày",
         "description": "⚠ ĐỌC KỸ TRƯỚC KHI MUA!\n\n📦 Hàng ORDER – Giao trong vòng 24h.\n💰 Hoàn 100% nếu Shop không có hàng.\n🚫 Không hủy/hoàn tiền khi đơn đã được xử lý.\n\n🛡 CHÍNH SÁCH BẢO HÀNH\n✅ Chỉ bảo hành tụt gói.\n❌ Không bảo hành tài khoản DIE/khóa.\n❌ NGHIÊM CẤM TUYỆT ĐỔI VIỆC THAY ĐỔI THÔNG TIN - TRƯỜNG HỢP THAY ĐỔI EMAIL HOẶC 2FA - SHOP KHÔNG BẢO HÀNH\n\n🚨 Nếu gặp lỗi “Đã đạt giới hạn thiết bị”, vui lòng đổi trình duyệt.\n\n⛔ TUYỆT ĐỐI KHÔNG bấm “Hủy gói đăng ký và yêu cầu hoàn tiền”. Mất gói do thao tác này sẽ KHÔNG BẢO HÀNH.\n\n📌 Đặt hàng đồng nghĩa với việc đồng ý chính sách trên.",
         "category": "chatgpt_openai",
-        "category_name": "⚡ ChatGPT / OpenAI",
+        "category_name": "🤖 ChatGPT / OpenAI",
         "price_vnd": 77.538461,
         "price_credit": 77.538461,
         "in_stock": true
       },
       {
-        "id": "60cc7d641d6a2dba",
-        "name": "OTP GITHUB - Mặc định",
-        "description": "",
+        "id": "04deb06821e7aafc",
+        "name": "🔥GitHub Student Developer Pack 2 Năm - Bảo hành 3 Ngày",
+        "description": "🔥 GITHUB STUDENT DEVELOPER PACK – 2 NĂM | BH 3D\n\n• Tài khoản GitHub Education đã được xác minh sinh viên, hỗ trợ nhận các ưu đãi dành cho lập trình viên như tên miền, 1Password, JetBrains, Termius, Notion và nhiều dịch vụ khác.\n\n• Thời hạn: 2 năm.\n• Bảo hành: 3 ngày đầu tiên, đảm bảo tài khoản có đầy đủ quyền lợi tại thời điểm bàn giao.\n\n🔗 Danh sách ưu đãi: https://education.github.com/pack\n\n📋 Định dạng nhận hàng:\nUsername | Password | 2FA\n\n⚠ LƯU Ý QUAN TRỌNG:\n• Sản phẩm chủ yếu phục vụ nhu cầu nhận ưu đãi từ các đối tác bên thứ ba.\n• GitHub Copilot Pro hiện không còn được bao gồm trong gói tài khoản này.\n• DigitalOcean đã ngừng cung cấp ưu đãi thông qua GitHub Education kể từ ngày 01/08.\n• Các ưu đãi có thể thay đổi tùy theo chính sách của GitHub và từng đối tác.\n• Không được xóa email EDU khỏi tài khoản.\n• Không hỗ trợ hoàn tiền nếu khách hàng không đọc kỹ mô tả và lưu ý trước khi mua.",
         "category": "design_tools",
-        "category_name": "🧰 Thiết kế / Dev",
-        "price_vnd": 0.1538,
-        "price_credit": 0.1538,
+        "category_name": "",
+        "price_vnd": 5.76923,
+        "price_credit": 5.76923,
         "in_stock": true
       },
       {
@@ -1652,43 +1653,43 @@
         "in_stock": true
       },
       {
-        "id": "1f2ad8743d40e25e",
-        "name": "Duolingo Max 12 Tháng Bảo hành Full",
-        "description": "🦉 MAX Duolingo 12 Tháng (Nâng Cấp Chính Chủ ) Trải nghiệm học ngoại ngữ mượt mà, hiệu quả và không giới hạn\n\n📌 Tài khoản nâng chính chủ\n- Bảo hành full\n- Sử dụng Duolingo MAX với đầy đủ tính năng nâng cao\n- Học ngoại ngữ không quảng cáo, thoải mái luyện tập mỗi ngày\n- Có thêm nhiều tính năng hỗ trợ học tập, giúp việc học dễ dàng và hiệu quả hơn.\nTẠO TÀI KHOẢN DUOLINGO\n1. Truy cập: https://vi.duolingo.com/log-in?isLoggingIn=true ➔ Chọn \"Chưa có tài khoản? Đăng ký\".\n2. Nhập tuổi ➔ Nhấn \"TIẾP THEO\".\n3. Chọn: \"Đăng ký qua email\".\n4. Điền thông tin: Tên - Email - Mật khẩu.\n5. Hoàn tất: Nhấn \"TẠO TÀI KHOẢN\".\n\n❗Lưu ý:\nPhải tắt liên kết mạng xã hội: Facebook+ Google trong app Duolingo\n\n📥 Gửi lại thông tin bên dưới để shop nâng cấp:\nEmail + Mật khẩu\n\nẢnh HDSD: bit.ly/4dW3XSh",
+        "id": "301e423dbb6e56e0",
+        "name": "Link Get Offer Duolingo Super 1 Tháng - Bảo hành Full",
+        "description": "✨ DUOLINGO SUPER – 1 THÁNG | BHF\n\n🚀 Nâng trực tiếp Duolingo Super trên tài khoản chính chủ.\n\n📌 THÔNG TIN\n• Thời hạn: 1 tháng\n• Nâng chính chủ – giữ nguyên tài khoản cá nhân\n• Kích hoạt qua Link Get Offer\n• Không cần giao tài khoản/mật khẩu\n\n🛡 BẢO HÀNH\n• Bảo hành 1 tháng\n• Nếu gói gặp lỗi trong thời gian BH → liên hệ shop để được kiểm tra và hỗ trợ\n\n⚠ LƯU Ý\n• Kiểm tra gói sau khi kích hoạt thành công\n• Đọc kỹ mô tả trước khi mua",
         "category": "duolingo",
-        "category_name": "",
-        "price_vnd": 33.173077,
-        "price_credit": 33.173077,
+        "category_name": "🦉 Duolingo",
+        "price_vnd": 1.615385,
+        "price_credit": 1.615385,
         "in_stock": true
       },
       {
-        "id": "27c972f26d559b08",
-        "name": "SUNO PREMIER 1 THÁNG (Bảo hành 7 NGÀY)",
-        "description": "",
+        "id": "1fbc12f12e857c7e",
+        "name": "🔥ElevenLabs Redeem 300K Credit",
+        "description": "🔥 VIBI.PRO – Tạo giọng nói AI online\n🤝 Đối tác chính thức của ElevenLabs & MiniMax\n\n✅ Model chính hãng, không hàng nhái\n✅ 10.000+ giọng đa ngôn ngữ, tự nhiên\n✅ Credit không hết hạn, dùng lúc nào cũng được\n\n🛡 BẢO HÀNH KHI\n• Code không kích hoạt được\n• Cộng sai số credit\n• Lỗi do hệ thống Vibi\n\n⚠ LƯU Ý\n• Mỗi code chỉ dùng 1 lần\n• 1 tài khoản nạp được nhiều code, hết credit mua thêm nạp tiếp vào tài khoản cũ\n• Đăng nhập đúng tài khoản trước khi nhập code\n• Đã kích hoạt thì không hoàn tiền, không chuyển tài khoản\n\n🌐 Dùng tại: https://vibi.pro",
         "category": "eleven_suno",
         "category_name": "",
-        "price_vnd": 22.115384,
-        "price_credit": 22.115384,
+        "price_vnd": 5.94,
+        "price_credit": 5.94,
         "in_stock": true
       },
       {
-        "id": "a5d51ba107528f68",
-        "name": "Figma Pro Edu 1 năm (Bảo hành 30 Ngày)",
-        "description": "🎨 **FIGMA PRO EDUCATION**\n✨ Gói Figma dành cho học tập, thiết kế UI/UX và làm việc nhóm.\n🛡Bảo hành: 30 ngày\n✨ Xác minh edu thật, hàng tốt sống bền bỉ\n✅ Không giới hạn file\n✅ Prototype nâng cao\n✅ Team Library & Design System\n✅ Dev Mode / Handoff\n✅ Hỗ trợ các tính năng AI. 500-3000 AI credit\n✅ Phù hợp học tập, làm đồ án và thiết kế chuyên nghiệp\n📦 **Định dạng:**\nMAIL | PASS | PASSMAIL\nhttps://outlook.office.com/mail/\n✨ Bảo hành tài khoản figma, không bảo hành mail. Mọi người nên cài bảo mật 2fa hoặc recovery code vào tài khoản figma. Bảo hành theo chính sách của figma\nKhông được thay đổi email sau khi đã nâng cấp*\n✅ Mua số lượng nhiều inbox admin giá tốt hơn",
+        "id": "07b730c808f45491",
+        "name": "Figma Education Plan 2 Năm Bảo hành Full",
+        "description": "✅ Tài khoản Figma Education cấp sẵn, thời hạn 2 năm.\n✅ Các tính năng của gói Education đã được kích hoạt, có thể sử dụng ngay khi nhận.\n🔑 Định dạng: Email | Mật khẩu | Khóa 2FA\n\n🔐 Khi Figma yêu cầu mã xác thực, dùng khóa 2FA được cấp để tạo mã tại https://2fa.live/",
         "category": "figma",
-        "category_name": "",
-        "price_vnd": 9.23077,
-        "price_credit": 9.23077,
+        "category_name": "🎨 Figma",
+        "price_vnd": 16.846154,
+        "price_credit": 16.846154,
         "in_stock": true
       },
       {
-        "id": "01172219e04e4032",
-        "name": "Gmail US New có Bảo mật 2FA - Siêu Trâu",
-        "description": "- Mail US\n- Ưu tiên dùng PROXY US LOG",
+        "id": "009f3983dbb8acaf",
+        "name": "Facebook Account | Ngẫu nhiên Country | UID Starts with 1000X | Ads Active | Hotmail Verified | Email Code for Password Change | Bảo mật 2FA Enabled",
+        "description": "⭐Password can be changed. Cloned FB account, random country, 1000x, ads active, 2FA. Password change code can be received by email. Hotmail with high trust, random name. UID|Password|2FA|Email|Email password|Email verification code receiving. High-quality account,",
         "category": "gmail_hotmail",
-        "category_name": "😀 Gmail / Hotmail",
-        "price_vnd": 2.307692,
-        "price_credit": 2.307692,
+        "category_name": "📧 Gmail / Hotmail",
+        "price_vnd": 19.536,
+        "price_credit": 19.536,
         "in_stock": true
       },
       {
@@ -1702,13 +1703,13 @@
         "in_stock": true
       },
       {
-        "id": "07297ce8995b2282",
-        "name": "GROK PREMIUM + GROK BOT 4X- 14 Ngày Bảo hành 3 Ngày",
-        "description": "• Grok Premium 14 ngày\n• Định dạng: Mail|Pass\n• Tài khoản đã check 100% không sai mật khẩu ,\n-Lưu ý: Sau khi mua hàng vui lòng Chage + đổi mật khẩu, shop chỉ hỗ trợ bảo hành nếu rớt gói, còn các vấn đề khác shop không hỗ trợ ạ.",
+        "id": "13e1317e17fd40d1",
+        "name": "GROK SUPER CŨ 3 THÁNG Bảo hành Full",
+        "description": "KBH Grok Bot nếu dính mail ( đọc kỹ trước khi mua )\nHàng Ổn định, khỏe Định dạng: TK | MK  | UID ⚠ QUY ĐỊNH: • Tuyệt đối không hủy/cancel gói. • Không đổi mật khẩu/email → Vi phạm Mất bảo hành. • Không sử dụng Grok cho nội dung 18+, sex, bạo lực, máu me hoặc vi phạm chính sách. • Vi phạm có thể khiến tài khoản bị khóa/thu hồi gói. ❌ VI PHẠM QUY ĐỊNH = KHÔNG BẢO HÀNH.\nLưu ý đọc kỹ trước khi mua, sản phẩm đã mua sẽ không được đổi trả",
         "category": "grok",
-        "category_name": "😐 Grok",
-        "price_vnd": 6,
-        "price_credit": 6,
+        "category_name": "🧠 Grok",
+        "price_vnd": 43.076923,
+        "price_credit": 43.076923,
         "in_stock": true
       },
       {
@@ -1728,71 +1729,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4373,
-      "total_tokens": 1669775318
+      "share": 0.4397,
+      "total_tokens": 1645237587
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.2966,
-      "total_tokens": 1132291650
+      "share": 0.3204,
+      "total_tokens": 1198781096
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0908,
-      "total_tokens": 346774261
+      "share": 0.0611,
+      "total_tokens": 228779992
     },
     {
       "rank": 4,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0514,
-      "total_tokens": 196114547
+      "share": 0.0545,
+      "total_tokens": 204056579
     },
     {
       "rank": 5,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0331,
+      "share": 0.0338,
       "total_tokens": 126492305
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0272,
-      "total_tokens": 103948321
+      "share": 0.0268,
+      "total_tokens": 100378276
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0252,
-      "total_tokens": 96253339
+      "share": 0.024,
+      "total_tokens": 89982854
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.013,
-      "total_tokens": 49569479
+      "share": 0.0132,
+      "total_tokens": 49455481
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0103,
-      "total_tokens": 39150305
+      "share": 0.0105,
+      "total_tokens": 39260389
     },
     {
       "rank": 10,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0079,
-      "total_tokens": 29999852
+      "share": 0.008,
+      "total_tokens": 30071834
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

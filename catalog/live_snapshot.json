@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T03:25:25Z",
+  "synced_at": "2026-12-30T06:35:18Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -95,6 +95,28 @@
     },
     {
       "id": "deepseek-v4.1-flash-1214",
+      "category": "chat",
+      "vendor": "DeepSeek",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 780,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 16,
+      "input_usd_per_million": 0.03,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.0006
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-jb",
       "category": "chat",
       "vendor": "DeepSeek",
       "supported_endpoint_types": [
@@ -382,6 +404,28 @@
       "cache_read_usd_per_million": 0.006
     },
     {
+      "id": "gpt-6.1-sol-jb",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 3120,
+      "output_vnd_per_million": 15600,
+      "cache_read_vnd_per_million": 156,
+      "input_usd_per_million": 0.12,
+      "output_usd_per_million": 0.6,
+      "cache_read_usd_per_million": 0.006
+    },
+    {
       "id": "gpt-6.1-terra",
       "category": "chat",
       "vendor": "OpenAI",
@@ -461,6 +505,28 @@
         "openai",
         "anthropic",
         "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 8320,
+      "output_vnd_per_million": 41600,
+      "cache_read_vnd_per_million": 416,
+      "input_usd_per_million": 0.32,
+      "output_usd_per_million": 1.6,
+      "cache_read_usd_per_million": 0.016
+    },
+    {
+      "id": "gpt-6.3-astra-jb",
+      "category": "chat",
+      "vendor": "OpenAI",
+      "supported_endpoint_types": [
+        "openai"
       ],
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -1298,12 +1364,13 @@
     }
   ],
   "summary": {
-    "total_models": 61,
+    "total_models": 64,
     "chat_models": [
       "deepseek-v4-pro",
       "deepseek-v4-pro-0813",
       "deepseek-v4.1-flash-1017",
       "deepseek-v4.1-flash-1214",
+      "deepseek-v4.1-flash-1214-jb",
       "deepseek-v4.1-flash-1214-uncensored",
       "deepseek-v4.1-flash-uncensored",
       "glm-5.3-flash",
@@ -1311,10 +1378,12 @@
       "gpt-6-astra",
       "gpt-6-luna",
       "gpt-6.1-sol",
+      "gpt-6.1-sol-jb",
       "gpt-6.1-terra",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "gpt-6.3-astra",
+      "gpt-6.3-astra-jb",
       "grok-video-3-720p",
       "jev-1.16",
       "kimi-k3.1-pro",
@@ -1399,43 +1468,42 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 835,
+    "total_skus": 841,
     "categories": {
-      "gmail_hotmail": 313,
+      "gmail_hotmail": 310,
       "other": 119,
-      "vpn": 39,
-      "tiktok": 31,
+      "vpn": 42,
+      "tiktok": 30,
+      "capcut": 29,
       "chatgpt_openai": 28,
-      "veo_gemini": 27,
-      "capcut": 26,
+      "veo_gemini": 25,
       "eleven_suno": 18,
-      "kling": 18,
-      "office_cloud": 16,
+      "kling": 17,
+      "office_cloud": 17,
       "social": 16,
-      "zoom": 13,
+      "zoom": 15,
       "ai_video_image": 11,
       "discord": 11,
       "learning": 11,
       "adobe": 10,
       "grok": 10,
+      "meitu": 10,
       "minimax": 10,
       "design_tools": 9,
       "netflix": 9,
       "streaming": 9,
       "telegram": 9,
       "ai_chat": 8,
+      "openart_dreamina": 7,
       "autodesk": 6,
       "figma": 6,
       "gpm": 6,
-      "openart_dreamina": 6,
       "workflow_comfyui": 6,
-      "meitu": 5,
       "notion": 5,
       "runway": 5,
       "kahoot": 4,
-      "higgsfield": 3,
+      "duolingo": 3,
       "wink": 3,
-      "duolingo": 2,
       "picsart": 2,
       "vieon": 2,
       "youtube": 2,
@@ -1523,13 +1591,13 @@
         "in_stock": true
       },
       {
-        "id": "40dd95c84952ef9c",
-        "name": "Duolingo - Fam super 5 slot 12M (FW)",
-        "description": "Duolingo Plus (now called Super Duolingo) is the paid version of the Duolingo language learning app. This package is designed to enhance the learning experience, helping users learn more effectively without interruptions like the free version.\n\nWith Duolingo Plus, you'll learn without ads, helping you maintain focus throughout your studies. Furthermore, one of the biggest benefits is unlimited hearts (hearts), meaning you can make as many mistakes as you want without the lesson stopping like in the free version.\n\nUsers can also learn offline by downloading lessons, which is very convenient when there's no internet connection. In addition, the intelligent practice system (Practice Hub) helps you review areas where you're weak, thus improving faster. You can also take unlimited quizzes to quickly upgrade your level.\n\nRegarding pricing, Duolingo Plus has different packages depending on the region. Typically, prices range from tens of thousands to over one hundred thousand Vietnamese dong per month if you subscribe annually. There's also a Family package that allows you to share your account with multiple people to save costs. New users usually get a free 14-day [paid-offer] before deciding to subscribe.",
+        "id": "301e423dbb6e56e0",
+        "name": "Link Get Offer Duolingo Super 1 Tháng - Bảo hành Full",
+        "description": "✨ DUOLINGO SUPER – 1 THÁNG | BHF\n\n🚀 Nâng trực tiếp Duolingo Super trên tài khoản chính chủ.\n\n📌 THÔNG TIN\n• Thời hạn: 1 tháng\n• Nâng chính chủ – giữ nguyên tài khoản cá nhân\n• Kích hoạt qua Link Get Offer\n• Không cần giao tài khoản/mật khẩu\n\n🛡 BẢO HÀNH\n• Bảo hành 1 tháng\n• Nếu gói gặp lỗi trong thời gian BH → liên hệ shop để được kiểm tra và hỗ trợ\n\n⚠ LƯU Ý\n• Kiểm tra gói sau khi kích hoạt thành công\n• Đọc kỹ mô tả trước khi mua",
         "category": "duolingo",
-        "category_name": "",
-        "price_vnd": 39.813,
-        "price_credit": 39.813,
+        "category_name": "🦉 Duolingo",
+        "price_vnd": 1.615385,
+        "price_credit": 1.615385,
         "in_stock": true
       },
       {
@@ -1583,13 +1651,13 @@
         "in_stock": true
       },
       {
-        "id": "1d3cff197473e860",
-        "name": "Higgsfield Isekai hạn 30 ngày Bảo hành 24H",
-        "description": "Nếu tài khoản nào bị sai mật khẩu các bạn quên mật khẩu rồi đặt lại mật khẩu nhé\nĐịnh dạng : Mail | Link lấy code\n💎 Mô tả: 🎬 HIGGSFIELD – Isekai ✅ Gói Free Tạo 2-3 video bằng Motion,Swap Genjutsu 🎥 Chất lượng:480- 720p | 30 giây/video ⏳ Thời gian kết xuất: Khoảng 20 phút/video hoặc lâu hơn tùy chọn khung giờ và trạng thái máy chủ Higg. Mua về nên Gen video luôn ko để lâu, không tắt đi bật lại nhiều lần khi đang Gen dễ bị mất slot 🔐 Tài khoản dạng định dạng: TK Higgsfield | MK Higgsfield | Liên kết OTP ✅ Video tạo web: https://higgsfield.ai/ai/video?model=isekai ✅ HD login : điền tài khoản mật khẩu, nếu yêu cầu OTP thì click vào link OTP ở cuối cùng định dạng.⚠ Lưu ý : Vui lòng chờ đợi trong quá trình render video. Nếu lâu chưa Gen có thể load lại trang",
-        "category": "higgsfield",
-        "category_name": "🚀 Higgsfield",
-        "price_vnd": 0.923077,
-        "price_credit": 0.923077,
+        "id": "4b7212d239486836",
+        "name": "Kahoot Gold 200 người chính chủ 1 tháng Bảo hành Full",
+        "description": "• Kahoot Gold chính chủ 1 tháng Bảo hành Full-time\n• Quý Khách gửi tài khoản + mật khẩu Kahoot để được nâng cấp\n\n✨ Tính năng nổi bật:\n• 👥 Host game tối đa 200 người tham gia\n• 🤖 Tạo bài kiểm tra và nội dung học tập bằng AI\n• 📝 Hỗ trợ dạng câu hỏi phục vụ thi thử / mock exam\n• 📚 Tạo nội dung từ tài liệu, nguồn tham khảo và file dài\n• 🤝 Có các dạng câu hỏi hỗ trợ tương tác & cộng tác\n• 🎮 Mở khóa các chế độ tự học và game ôn thi nâng cao\n• 🌍 Hỗ trợ học 55+ ngôn ngữ\n• ⭐ Truy cập Kahoot!+ AccessPass Premium Content\n• 🎨 Nhiều phần thưởng, giao diện và nội dung Premium",
+        "category": "kahoot",
+        "category_name": "",
+        "price_vnd": 10.153846,
+        "price_credit": 10.153846,
         "in_stock": true
       }
     ]
@@ -1599,225 +1667,81 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4524,
-      "total_tokens": 1594357357
+      "share": 0.4493,
+      "total_tokens": 1579272428
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.3356,
-      "total_tokens": 1182796372
+      "share": 0.3403,
+      "total_tokens": 1196159447
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0579,
+      "share": 0.0581,
       "total_tokens": 204056579
     },
     {
       "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.031,
-      "total_tokens": 109301095
+      "share": 0.0309,
+      "total_tokens": 108754438
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.03,
+      "share": 0.0301,
       "total_tokens": 105715361
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0272,
-      "total_tokens": 95938790
+      "share": 0.0273,
+      "total_tokens": 95879449
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0239,
-      "total_tokens": 84217691
+      "share": 0.0219,
+      "total_tokens": 76927651
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
       "share": 0.0138,
-      "total_tokens": 48655600
+      "total_tokens": 48644657
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0108,
-      "total_tokens": 38175883
+      "share": 0.0109,
+      "total_tokens": 38173442
     },
     {
       "rank": 10,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0087,
-      "total_tokens": 30679334
+      "share": 0.0088,
+      "total_tokens": 30793982
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
     "added_models": [
-      "jev-1.16",
-      "kimi-k3.1-pro",
-      "kimi-k3.2-flash"
+      "deepseek-v4.1-flash-1214-jb",
+      "gpt-6.1-sol-jb",
+      "gpt-6.3-astra-jb"
     ],
-    "removed_models": [
-      "gemini-3.1-flash-image",
-      "hy4",
-      "hy4-flash",
-      "mimo-v2.6-pro",
-      "nano-banana-2",
-      "nano-banana-2-4k",
-      "nano-banana-2.1",
-      "nano-banana-2.1-4k",
-      "nano-banana-pro",
-      "nano-banana-pro-4k"
-    ],
-    "price_changes": [
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "field": "input_vnd_per_million",
-        "old": 1560,
-        "new": 780
-      },
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "field": "output_vnd_per_million",
-        "old": 6240,
-        "new": 3120
-      },
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "field": "cache_read_vnd_per_million",
-        "old": 31,
-        "new": 16
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "field": "input_vnd_per_million",
-        "old": 1560,
-        "new": 780
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "field": "output_vnd_per_million",
-        "old": 6240,
-        "new": 3120
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "field": "cache_read_vnd_per_million",
-        "old": 31,
-        "new": 16
-      },
-      {
-        "id": "glm-5.3-flash",
-        "field": "input_vnd_per_million",
-        "old": 936,
-        "new": 1170
-      },
-      {
-        "id": "glm-5.3-flash",
-        "field": "output_vnd_per_million",
-        "old": 3120,
-        "new": 4680
-      },
-      {
-        "id": "glm-5.3-flash",
-        "field": "cache_read_vnd_per_million",
-        "old": 187,
-        "new": 234
-      },
-      {
-        "id": "glm-5.4",
-        "field": "input_vnd_per_million",
-        "old": 3640,
-        "new": 10920
-      },
-      {
-        "id": "glm-5.4",
-        "field": "output_vnd_per_million",
-        "old": 11440,
-        "new": 34320
-      },
-      {
-        "id": "glm-5.4",
-        "field": "cache_read_vnd_per_million",
-        "old": 676,
-        "new": 2028
-      },
-      {
-        "id": "gpt-2.6-flare",
-        "field": "per_request_vnd",
-        "old": 83,
-        "new": 99
-      },
-      {
-        "id": "gpt-2.6-flare-4k",
-        "field": "per_request_vnd",
-        "old": 83,
-        "new": 99
-      },
-      {
-        "id": "gpt-2.6-sunburst",
-        "field": "per_request_vnd",
-        "old": 83,
-        "new": 125
-      },
-      {
-        "id": "gpt-2.6-sunburst-4k",
-        "field": "per_request_vnd",
-        "old": 83,
-        "new": 125
-      },
-      {
-        "id": "minimax-m4",
-        "field": "input_vnd_per_million",
-        "old": 7488,
-        "new": 8320
-      },
-      {
-        "id": "minimax-m4",
-        "field": "output_vnd_per_million",
-        "old": 29016,
-        "new": 32240
-      },
-      {
-        "id": "minimax-m4",
-        "field": "cache_read_vnd_per_million",
-        "old": 4680,
-        "new": 520
-      },
-      {
-        "id": "qwen4-max",
-        "field": "input_vnd_per_million",
-        "old": 3900,
-        "new": 11700
-      },
-      {
-        "id": "qwen4-max",
-        "field": "output_vnd_per_million",
-        "old": 11700,
-        "new": 35100
-      },
-      {
-        "id": "qwen4-max",
-        "field": "cache_read_vnd_per_million",
-        "old": 195,
-        "new": 585
-      }
-    ]
+    "removed_models": [],
+    "price_changes": []
   }
 }

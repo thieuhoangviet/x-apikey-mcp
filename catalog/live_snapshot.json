@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-29T21:25:23Z",
+  "synced_at": "2026-12-30T03:25:25Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -86,12 +86,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1560,
-      "output_vnd_per_million": 6240,
-      "cache_read_vnd_per_million": 31,
-      "input_usd_per_million": 0.06,
-      "output_usd_per_million": 0.24,
-      "cache_read_usd_per_million": 0.0012
+      "input_vnd_per_million": 780,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 16,
+      "input_usd_per_million": 0.03,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.0006
     },
     {
       "id": "deepseek-v4.1-flash-1214",
@@ -108,12 +108,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 1560,
-      "output_vnd_per_million": 6240,
-      "cache_read_vnd_per_million": 31,
-      "input_usd_per_million": 0.06,
-      "output_usd_per_million": 0.24,
-      "cache_read_usd_per_million": 0.0012
+      "input_vnd_per_million": 780,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 16,
+      "input_usd_per_million": 0.03,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.0006
     },
     {
       "id": "deepseek-v4.1-flash-1214-uncensored",
@@ -196,23 +196,6 @@
       "per_request_usd": 0.04
     },
     {
-      "id": "gemini-3.1-flash-image",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": false,
-      "per_request_vnd": 3484,
-      "per_request_usd": 0.134
-    },
-    {
       "id": "glm-5.3-flash",
       "category": "chat",
       "vendor": "Zhipu",
@@ -229,12 +212,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 936,
-      "output_vnd_per_million": 3120,
-      "cache_read_vnd_per_million": 187,
-      "input_usd_per_million": 0.036,
-      "output_usd_per_million": 0.12,
-      "cache_read_usd_per_million": 0.0072
+      "input_vnd_per_million": 1170,
+      "output_vnd_per_million": 4680,
+      "cache_read_vnd_per_million": 234,
+      "input_usd_per_million": 0.045,
+      "output_usd_per_million": 0.18,
+      "cache_read_usd_per_million": 0.009
     },
     {
       "id": "glm-5.4",
@@ -251,12 +234,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 3640,
-      "output_vnd_per_million": 11440,
-      "cache_read_vnd_per_million": 676,
-      "input_usd_per_million": 0.14,
-      "output_usd_per_million": 0.44,
-      "cache_read_usd_per_million": 0.026
+      "input_vnd_per_million": 10920,
+      "output_vnd_per_million": 34320,
+      "cache_read_vnd_per_million": 2028,
+      "input_usd_per_million": 0.42,
+      "output_usd_per_million": 1.32,
+      "cache_read_usd_per_million": 0.078
     },
     {
       "id": "gpt-2.6-flare",
@@ -272,8 +255,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 83,
-      "per_request_usd": 0.0032
+      "per_request_vnd": 99,
+      "per_request_usd": 0.0038
     },
     {
       "id": "gpt-2.6-flare-4k",
@@ -289,8 +272,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 83,
-      "per_request_usd": 0.0032
+      "per_request_vnd": 99,
+      "per_request_usd": 0.0038
     },
     {
       "id": "gpt-2.6-sunburst",
@@ -306,8 +289,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": false,
-      "per_request_vnd": 83,
-      "per_request_usd": 0.0032
+      "per_request_vnd": 125,
+      "per_request_usd": 0.0048
     },
     {
       "id": "gpt-2.6-sunburst-4k",
@@ -323,8 +306,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 83,
-      "per_request_usd": 0.0032
+      "per_request_vnd": 125,
+      "per_request_usd": 0.0048
     },
     {
       "id": "gpt-6-astra",
@@ -516,52 +499,6 @@
       "cache_read_usd_per_million": 0.1
     },
     {
-      "id": "hy4",
-      "category": "chat",
-      "vendor": "Tencent",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 8674,
-      "output_vnd_per_million": 26010,
-      "cache_read_vnd_per_million": 437,
-      "input_usd_per_million": 0.3336,
-      "output_usd_per_million": 1.0004,
-      "cache_read_usd_per_million": 0.0168
-    },
-    {
-      "id": "hy4-flash",
-      "category": "chat",
-      "vendor": "Tencent",
-      "supported_endpoint_types": [
-        "openai",
-        "anthropic",
-        "openai-response"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 364,
-      "output_vnd_per_million": 1461,
-      "cache_read_vnd_per_million": 16,
-      "input_usd_per_million": 0.014,
-      "output_usd_per_million": 0.0562,
-      "cache_read_usd_per_million": 0.0006
-    },
-    {
       "id": "jev-1.13",
       "category": "decision",
       "vendor": "Jev",
@@ -602,6 +539,26 @@
       "cache_read_usd_per_million": 0.0
     },
     {
+      "id": "jev-1.16",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/systemone"
+      ],
+      "context_length": null,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 1092,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "input_usd_per_million": 0.042,
+      "output_usd_per_million": 0.0,
+      "cache_read_usd_per_million": 0.0
+    },
+    {
       "id": "jimeng-4.6-4k",
       "category": "image",
       "vendor": "Anthropic",
@@ -617,6 +574,50 @@
       "is_4k": true,
       "per_request_vnd": 1300,
       "per_request_usd": 0.05
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "category": "chat",
+      "vendor": "Moonshot",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 15600,
+      "output_vnd_per_million": 78000,
+      "cache_read_vnd_per_million": 1560,
+      "input_usd_per_million": 0.6,
+      "output_usd_per_million": 3.0,
+      "cache_read_usd_per_million": 0.06
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 2340,
+      "output_vnd_per_million": 9360,
+      "cache_read_vnd_per_million": 47,
+      "input_usd_per_million": 0.09,
+      "output_usd_per_million": 0.36,
+      "cache_read_usd_per_million": 0.0018
     },
     {
       "id": "kling-o1-1080p",
@@ -745,28 +746,6 @@
       "cache_read_usd_per_million": 0.26
     },
     {
-      "id": "mimo-v2.6-pro",
-      "category": "chat",
-      "vendor": "Xiaomi",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ],
-      "context_length": 1048576,
-      "quota_type": 0,
-      "is_4k": false,
-      "input_vnd_per_million": 3393,
-      "output_vnd_per_million": 6786,
-      "cache_read_vnd_per_million": 28,
-      "input_usd_per_million": 0.1305,
-      "output_usd_per_million": 0.261,
-      "cache_read_usd_per_million": 0.0011
-    },
-    {
       "id": "minimax-h3-1080p",
       "category": "chat",
       "vendor": "Anthropic",
@@ -868,114 +847,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 7488,
-      "output_vnd_per_million": 29016,
-      "cache_read_vnd_per_million": 4680,
-      "input_usd_per_million": 0.288,
-      "output_usd_per_million": 1.116,
-      "cache_read_usd_per_million": 0.18
-    },
-    {
-      "id": "nano-banana-2",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": false,
-      "per_request_vnd": 3484,
-      "per_request_usd": 0.134
-    },
-    {
-      "id": "nano-banana-2-4k",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "image-generation"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": true,
-      "per_request_vnd": 7800,
-      "per_request_usd": 0.3
-    },
-    {
-      "id": "nano-banana-2.1",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": false,
-      "per_request_vnd": 1768,
-      "per_request_usd": 0.068
-    },
-    {
-      "id": "nano-banana-2.1-4k",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": true,
-      "per_request_vnd": 5876,
-      "per_request_usd": 0.226
-    },
-    {
-      "id": "nano-banana-pro",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "openai"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": false,
-      "per_request_vnd": 6968,
-      "per_request_usd": 0.268
-    },
-    {
-      "id": "nano-banana-pro-4k",
-      "category": "image",
-      "vendor": "Google",
-      "supported_endpoint_types": [
-        "image-generation"
-      ],
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ],
-      "context_length": 8000,
-      "quota_type": 1,
-      "is_4k": true,
-      "per_request_vnd": 12480,
-      "per_request_usd": 0.48
+      "input_vnd_per_million": 8320,
+      "output_vnd_per_million": 32240,
+      "cache_read_vnd_per_million": 520,
+      "input_usd_per_million": 0.32,
+      "output_usd_per_million": 1.24,
+      "cache_read_usd_per_million": 0.02
     },
     {
       "id": "pixverse-v6-1080p",
@@ -1075,12 +952,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 3900,
-      "output_vnd_per_million": 11700,
-      "cache_read_vnd_per_million": 195,
-      "input_usd_per_million": 0.15,
-      "output_usd_per_million": 0.45,
-      "cache_read_usd_per_million": 0.0075
+      "input_vnd_per_million": 11700,
+      "output_vnd_per_million": 35100,
+      "cache_read_vnd_per_million": 585,
+      "input_usd_per_million": 0.45,
+      "output_usd_per_million": 1.35,
+      "cache_read_usd_per_million": 0.0225
     },
     {
       "id": "rh-image-g2-4k",
@@ -1421,7 +1298,7 @@
     }
   ],
   "summary": {
-    "total_models": 68,
+    "total_models": 61,
     "chat_models": [
       "deepseek-v4-pro",
       "deepseek-v4-pro-0813",
@@ -1439,15 +1316,15 @@
       "gpt-6.2-sol",
       "gpt-6.3-astra",
       "grok-video-3-720p",
-      "hy4",
-      "hy4-flash",
+      "jev-1.16",
+      "kimi-k3.1-pro",
+      "kimi-k3.2-flash",
       "kling-o1-1080p",
       "kling-v3.0-pro-1080p",
       "lipsync-studio-1080p",
       "lipsync-studio-960p",
       "ltx-2.3-1080p",
       "magi-2-1080p",
-      "mimo-v2.6-pro",
       "minimax-h3-1080p",
       "minimax-h3-2k",
       "minimax-h3-768p",
@@ -1473,18 +1350,11 @@
     "image_models": [
       "f-2-dev-1080p",
       "flux.1-kontext-1080p",
-      "gemini-3.1-flash-image",
       "gpt-2.6-flare",
       "gpt-2.6-flare-4k",
       "gpt-2.6-sunburst",
       "gpt-2.6-sunburst-4k",
       "jimeng-4.6-4k",
-      "nano-banana-2",
-      "nano-banana-2-4k",
-      "nano-banana-2.1",
-      "nano-banana-2.1-4k",
-      "nano-banana-pro",
-      "nano-banana-pro-4k",
       "qwen-image-3.0-pro-2k",
       "rh-image-g2-4k",
       "seedream-v5-pro-2k",
@@ -1529,31 +1399,31 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 840,
+    "total_skus": 835,
     "categories": {
       "gmail_hotmail": 313,
-      "other": 118,
-      "vpn": 41,
+      "other": 119,
+      "vpn": 39,
       "tiktok": 31,
-      "veo_gemini": 29,
       "chatgpt_openai": 28,
+      "veo_gemini": 27,
       "capcut": 26,
       "eleven_suno": 18,
-      "office_cloud": 18,
-      "kling": 17,
+      "kling": 18,
+      "office_cloud": 16,
       "social": 16,
       "zoom": 13,
-      "adobe": 12,
       "ai_video_image": 11,
       "discord": 11,
       "learning": 11,
+      "adobe": 10,
       "grok": 10,
       "minimax": 10,
       "design_tools": 9,
+      "netflix": 9,
       "streaming": 9,
       "telegram": 9,
-      "netflix": 8,
-      "ai_chat": 7,
+      "ai_chat": 8,
       "autodesk": 6,
       "figma": 6,
       "gpm": 6,
@@ -1563,9 +1433,9 @@
       "notion": 5,
       "runway": 5,
       "kahoot": 4,
-      "duolingo": 3,
       "higgsfield": 3,
       "wink": 3,
+      "duolingo": 2,
       "picsart": 2,
       "vieon": 2,
       "youtube": 2,
@@ -1653,13 +1523,13 @@
         "in_stock": true
       },
       {
-        "id": "301e423dbb6e56e0",
-        "name": "Link Get Offer Duolingo Super 1 Tháng - Bảo hành Full",
-        "description": "✨ DUOLINGO SUPER – 1 THÁNG | BHF\n\n🚀 Nâng trực tiếp Duolingo Super trên tài khoản chính chủ.\n\n📌 THÔNG TIN\n• Thời hạn: 1 tháng\n• Nâng chính chủ – giữ nguyên tài khoản cá nhân\n• Kích hoạt qua Link Get Offer\n• Không cần giao tài khoản/mật khẩu\n\n🛡 BẢO HÀNH\n• Bảo hành 1 tháng\n• Nếu gói gặp lỗi trong thời gian BH → liên hệ shop để được kiểm tra và hỗ trợ\n\n⚠ LƯU Ý\n• Kiểm tra gói sau khi kích hoạt thành công\n• Đọc kỹ mô tả trước khi mua",
+        "id": "40dd95c84952ef9c",
+        "name": "Duolingo - Fam super 5 slot 12M (FW)",
+        "description": "Duolingo Plus (now called Super Duolingo) is the paid version of the Duolingo language learning app. This package is designed to enhance the learning experience, helping users learn more effectively without interruptions like the free version.\n\nWith Duolingo Plus, you'll learn without ads, helping you maintain focus throughout your studies. Furthermore, one of the biggest benefits is unlimited hearts (hearts), meaning you can make as many mistakes as you want without the lesson stopping like in the free version.\n\nUsers can also learn offline by downloading lessons, which is very convenient when there's no internet connection. In addition, the intelligent practice system (Practice Hub) helps you review areas where you're weak, thus improving faster. You can also take unlimited quizzes to quickly upgrade your level.\n\nRegarding pricing, Duolingo Plus has different packages depending on the region. Typically, prices range from tens of thousands to over one hundred thousand Vietnamese dong per month if you subscribe annually. There's also a Family package that allows you to share your account with multiple people to save costs. New users usually get a free 14-day [paid-offer] before deciding to subscribe.",
         "category": "duolingo",
-        "category_name": "🦉 Duolingo",
-        "price_vnd": 1.615385,
-        "price_credit": 1.615385,
+        "category_name": "",
+        "price_vnd": 39.813,
+        "price_credit": 39.813,
         "in_stock": true
       },
       {
@@ -1729,77 +1599,225 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4397,
-      "total_tokens": 1645274515
+      "share": 0.4524,
+      "total_tokens": 1594357357
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.3204,
-      "total_tokens": 1198781096
+      "share": 0.3356,
+      "total_tokens": 1182796372
     },
     {
       "rank": 3,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.0611,
-      "total_tokens": 228779992
-    },
-    {
-      "rank": 4,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0545,
+      "share": 0.0579,
       "total_tokens": 204056579
     },
     {
-      "rank": 5,
+      "rank": 4,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0338,
-      "total_tokens": 126492305
+      "share": 0.031,
+      "total_tokens": 109301095
+    },
+    {
+      "rank": 5,
+      "model_name": "deepseek-v4.1-flash-uncensored",
+      "vendor": "DeepSeek",
+      "share": 0.03,
+      "total_tokens": 105715361
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0268,
-      "total_tokens": 100133180
+      "share": 0.0272,
+      "total_tokens": 95938790
     },
     {
       "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0241,
-      "total_tokens": 89982854
+      "share": 0.0239,
+      "total_tokens": 84217691
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0132,
-      "total_tokens": 49455481
+      "share": 0.0138,
+      "total_tokens": 48655600
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0105,
-      "total_tokens": 39260389
+      "share": 0.0108,
+      "total_tokens": 38175883
     },
     {
       "rank": 10,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.008,
-      "total_tokens": 30071834
+      "share": 0.0087,
+      "total_tokens": 30679334
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [],
-    "removed_models": [],
-    "price_changes": []
+    "added_models": [
+      "jev-1.16",
+      "kimi-k3.1-pro",
+      "kimi-k3.2-flash"
+    ],
+    "removed_models": [
+      "gemini-3.1-flash-image",
+      "hy4",
+      "hy4-flash",
+      "mimo-v2.6-pro",
+      "nano-banana-2",
+      "nano-banana-2-4k",
+      "nano-banana-2.1",
+      "nano-banana-2.1-4k",
+      "nano-banana-pro",
+      "nano-banana-pro-4k"
+    ],
+    "price_changes": [
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "field": "input_vnd_per_million",
+        "old": 1560,
+        "new": 780
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "field": "output_vnd_per_million",
+        "old": 6240,
+        "new": 3120
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "field": "cache_read_vnd_per_million",
+        "old": 31,
+        "new": 16
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214",
+        "field": "input_vnd_per_million",
+        "old": 1560,
+        "new": 780
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214",
+        "field": "output_vnd_per_million",
+        "old": 6240,
+        "new": 3120
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214",
+        "field": "cache_read_vnd_per_million",
+        "old": 31,
+        "new": 16
+      },
+      {
+        "id": "glm-5.3-flash",
+        "field": "input_vnd_per_million",
+        "old": 936,
+        "new": 1170
+      },
+      {
+        "id": "glm-5.3-flash",
+        "field": "output_vnd_per_million",
+        "old": 3120,
+        "new": 4680
+      },
+      {
+        "id": "glm-5.3-flash",
+        "field": "cache_read_vnd_per_million",
+        "old": 187,
+        "new": 234
+      },
+      {
+        "id": "glm-5.4",
+        "field": "input_vnd_per_million",
+        "old": 3640,
+        "new": 10920
+      },
+      {
+        "id": "glm-5.4",
+        "field": "output_vnd_per_million",
+        "old": 11440,
+        "new": 34320
+      },
+      {
+        "id": "glm-5.4",
+        "field": "cache_read_vnd_per_million",
+        "old": 676,
+        "new": 2028
+      },
+      {
+        "id": "gpt-2.6-flare",
+        "field": "per_request_vnd",
+        "old": 83,
+        "new": 99
+      },
+      {
+        "id": "gpt-2.6-flare-4k",
+        "field": "per_request_vnd",
+        "old": 83,
+        "new": 99
+      },
+      {
+        "id": "gpt-2.6-sunburst",
+        "field": "per_request_vnd",
+        "old": 83,
+        "new": 125
+      },
+      {
+        "id": "gpt-2.6-sunburst-4k",
+        "field": "per_request_vnd",
+        "old": 83,
+        "new": 125
+      },
+      {
+        "id": "minimax-m4",
+        "field": "input_vnd_per_million",
+        "old": 7488,
+        "new": 8320
+      },
+      {
+        "id": "minimax-m4",
+        "field": "output_vnd_per_million",
+        "old": 29016,
+        "new": 32240
+      },
+      {
+        "id": "minimax-m4",
+        "field": "cache_read_vnd_per_million",
+        "old": 4680,
+        "new": 520
+      },
+      {
+        "id": "qwen4-max",
+        "field": "input_vnd_per_million",
+        "old": 3900,
+        "new": 11700
+      },
+      {
+        "id": "qwen4-max",
+        "field": "output_vnd_per_million",
+        "old": 11700,
+        "new": 35100
+      },
+      {
+        "id": "qwen4-max",
+        "field": "cache_read_vnd_per_million",
+        "old": 195,
+        "new": 585
+      }
+    ]
   }
 }

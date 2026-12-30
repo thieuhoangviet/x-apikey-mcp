@@ -158,7 +158,7 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 ## Live X-APIKEY Model & Pricing Catalog (Auto-Synced Every 6 Hours)
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-30T06:35:18Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-30T09:25:25Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
 **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
 **Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
@@ -171,20 +171,23 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 | `deepseek-v4-pro-0813` | chat | DeepSeek | 1,048,576 | $0.3300 | $0.9900 | $0.0110 | 8,580 | 25,740 |
 | `deepseek-v4.1-flash-1017` | chat | DeepSeek | 1,048,576 | $0.0300 | $0.1200 | $0.0006 | 780 | 3,120 |
 | `deepseek-v4.1-flash-1214` | chat | DeepSeek | 1,048,576 | $0.0300 | $0.1200 | $0.0006 | 780 | 3,120 |
-| `deepseek-v4.1-flash-1214-jb` | chat | DeepSeek | 1,048,576 | $0.0300 | $0.1200 | $0.0006 | 780 | 3,120 |
+| `deepseek-v4.1-flash-1214-jb` | chat | DeepSeek | 1,048,576 | $0.0360 | $0.1440 | $0.0007 | 936 | 3,744 |
 | `deepseek-v4.1-flash-1214-uncensored` | chat | DeepSeek | 1,048,576 | $0.3000 | $1.2000 | $0.0060 | 7,800 | 31,200 |
 | `deepseek-v4.1-flash-uncensored` | chat | DeepSeek | 1,048,576 | $0.4400 | $1.3200 | $0.0140 | 11,440 | 34,320 |
+| `glm-5.3` | chat | Zhipu | 1,048,576 | $0.2800 | $0.8800 | $0.0520 | 7,280 | 22,880 |
 | `glm-5.3-flash` | chat | Zhipu | 1,048,576 | $0.0450 | $0.1800 | $0.0090 | 1,170 | 4,680 |
-| `glm-5.4` | chat | Zhipu | 1,048,576 | $0.4200 | $1.3200 | $0.0780 | 10,920 | 34,320 |
+| `glm-5.3-flash-jb` | chat | Unknown | 1,048,576 | $0.0450 | $0.1800 | $0.0090 | 1,170 | 4,680 |
+| `glm-5.4` | chat | Zhipu | 1,048,576 | $0.3500 | $1.1000 | $0.0650 | 9,100 | 28,600 |
+| `glm-5.4-jb` | chat | Unknown | 1,048,576 | $0.3500 | $1.1000 | $0.0650 | 9,100 | 28,600 |
 | `gpt-6-astra` | chat | OpenAI | 1,048,576 | $0.4000 | $2.0000 | $0.0400 | 10,400 | 52,000 |
 | `gpt-6-luna` | chat | OpenAI | 1,048,576 | $0.0200 | $0.1000 | $0.0020 | 520 | 2,600 |
 | `gpt-6.1-sol` | chat | OpenAI | 1,048,576 | $0.1200 | $0.6000 | $0.0060 | 3,120 | 15,600 |
-| `gpt-6.1-sol-jb` | chat | OpenAI | 1,048,576 | $0.1200 | $0.6000 | $0.0060 | 3,120 | 15,600 |
+| `gpt-6.1-sol-jb` | chat | OpenAI | 1,048,576 | $0.1300 | $0.6500 | $0.0065 | 3,380 | 16,900 |
 | `gpt-6.1-terra` | chat | OpenAI | 1,048,576 | $0.0600 | $0.3000 | $0.0030 | 1,560 | 7,800 |
 | `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.3200 | $1.6000 | $0.0160 | 8,320 | 41,600 |
 | `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.1200 | $0.6000 | $0.0060 | 3,120 | 15,600 |
 | `gpt-6.3-astra` | chat | OpenAI | 1,048,576 | $0.3200 | $1.6000 | $0.0160 | 8,320 | 41,600 |
-| `gpt-6.3-astra-jb` | chat | OpenAI | 1,048,576 | $0.3200 | $1.6000 | $0.0160 | 8,320 | 41,600 |
+| `gpt-6.3-astra-jb` | chat | OpenAI | 1,048,576 | $0.3500 | $1.7600 | $0.0176 | 9,100 | 45,760 |
 | `grok-video-3-720p` | chat | Anthropic | 8,000 | $0.1000 | $0.1000 | $0.1000 | 2,600 | 2,600 |
 | `jev-1.13` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
 | `jev-1.14` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
@@ -228,9 +231,9 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 | `f-2-dev-1080p` | Anthropic | Standard | $0.0400 | 1,040 |
 | `flux.1-kontext-1080p` | Anthropic | Standard | $0.0400 | 1,040 |
 | `gpt-2.6-flare` | OpenAI | Standard | $0.0038 | 99 |
-| `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0038 | 99 |
+| `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0112 | 290 |
 | `gpt-2.6-sunburst` | OpenAI | Standard | $0.0048 | 125 |
-| `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0048 | 125 |
+| `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0123 | 320 |
 | `jimeng-4.6-4k` | Anthropic | Yes | $0.0500 | 1,300 |
 | `qwen-image-3.0-pro-2k` | Anthropic | Standard | $0.0300 | 780 |
 | `rh-image-g2-4k` | Anthropic | Yes | $0.0400 | 1,040 |
@@ -239,10 +242,10 @@ claude mcp add x-apikey -e XAPIKEY_API_KEY=YOUR_XAPIKEY_API_KEY -- uvx --from gi
 
 ### Unified Multimodal Capabilities
 
-- **Total Active Models:** `64` (Recommended low-cost chat: `xmusic-plus`, 4K image: `gpt-2.6-flare-4k`)
+- **Total Active Models:** `67` (Recommended low-cost chat: `xmusic-plus`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `841` active SKUs across `38` categories
+- **Digital Storefront:** `834` active SKUs across `38` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 ---

@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T06:35:18Z",
+  "synced_at": "2026-12-30T09:25:25Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -130,12 +130,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 780,
-      "output_vnd_per_million": 3120,
-      "cache_read_vnd_per_million": 16,
-      "input_usd_per_million": 0.03,
-      "output_usd_per_million": 0.12,
-      "cache_read_usd_per_million": 0.0006
+      "input_vnd_per_million": 936,
+      "output_vnd_per_million": 3744,
+      "cache_read_vnd_per_million": 19,
+      "input_usd_per_million": 0.036,
+      "output_usd_per_million": 0.144,
+      "cache_read_usd_per_million": 0.0007
     },
     {
       "id": "deepseek-v4.1-flash-1214-uncensored",
@@ -218,6 +218,28 @@
       "per_request_usd": 0.04
     },
     {
+      "id": "glm-5.3",
+      "category": "chat",
+      "vendor": "Zhipu",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 7280,
+      "output_vnd_per_million": 22880,
+      "cache_read_vnd_per_million": 1352,
+      "input_usd_per_million": 0.28,
+      "output_usd_per_million": 0.88,
+      "cache_read_usd_per_million": 0.052
+    },
+    {
       "id": "glm-5.3-flash",
       "category": "chat",
       "vendor": "Zhipu",
@@ -225,6 +247,28 @@
         "openai",
         "anthropic",
         "openai-response"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 1170,
+      "output_vnd_per_million": 4680,
+      "cache_read_vnd_per_million": 234,
+      "input_usd_per_million": 0.045,
+      "output_usd_per_million": 0.18,
+      "cache_read_usd_per_million": 0.009
+    },
+    {
+      "id": "glm-5.3-flash-jb",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "openai"
       ],
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -256,12 +300,34 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 10920,
-      "output_vnd_per_million": 34320,
-      "cache_read_vnd_per_million": 2028,
-      "input_usd_per_million": 0.42,
-      "output_usd_per_million": 1.32,
-      "cache_read_usd_per_million": 0.078
+      "input_vnd_per_million": 9100,
+      "output_vnd_per_million": 28600,
+      "cache_read_vnd_per_million": 1690,
+      "input_usd_per_million": 0.35,
+      "output_usd_per_million": 1.1,
+      "cache_read_usd_per_million": 0.065
+    },
+    {
+      "id": "glm-5.4-jb",
+      "category": "chat",
+      "vendor": "Unknown",
+      "supported_endpoint_types": [
+        "openai"
+      ],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ],
+      "context_length": 1048576,
+      "quota_type": 0,
+      "is_4k": false,
+      "input_vnd_per_million": 9100,
+      "output_vnd_per_million": 28600,
+      "cache_read_vnd_per_million": 1690,
+      "input_usd_per_million": 0.35,
+      "output_usd_per_million": 1.1,
+      "cache_read_usd_per_million": 0.065
     },
     {
       "id": "gpt-2.6-flare",
@@ -294,8 +360,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 99,
-      "per_request_usd": 0.0038
+      "per_request_vnd": 290,
+      "per_request_usd": 0.0112
     },
     {
       "id": "gpt-2.6-sunburst",
@@ -328,8 +394,8 @@
       "context_length": 8000,
       "quota_type": 1,
       "is_4k": true,
-      "per_request_vnd": 125,
-      "per_request_usd": 0.0048
+      "per_request_vnd": 320,
+      "per_request_usd": 0.0123
     },
     {
       "id": "gpt-6-astra",
@@ -418,12 +484,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 3120,
-      "output_vnd_per_million": 15600,
-      "cache_read_vnd_per_million": 156,
-      "input_usd_per_million": 0.12,
-      "output_usd_per_million": 0.6,
-      "cache_read_usd_per_million": 0.006
+      "input_vnd_per_million": 3380,
+      "output_vnd_per_million": 16900,
+      "cache_read_vnd_per_million": 169,
+      "input_usd_per_million": 0.13,
+      "output_usd_per_million": 0.65,
+      "cache_read_usd_per_million": 0.0065
     },
     {
       "id": "gpt-6.1-terra",
@@ -536,12 +602,12 @@
       "context_length": 1048576,
       "quota_type": 0,
       "is_4k": false,
-      "input_vnd_per_million": 8320,
-      "output_vnd_per_million": 41600,
-      "cache_read_vnd_per_million": 416,
-      "input_usd_per_million": 0.32,
-      "output_usd_per_million": 1.6,
-      "cache_read_usd_per_million": 0.016
+      "input_vnd_per_million": 9100,
+      "output_vnd_per_million": 45760,
+      "cache_read_vnd_per_million": 458,
+      "input_usd_per_million": 0.35,
+      "output_usd_per_million": 1.76,
+      "cache_read_usd_per_million": 0.0176
     },
     {
       "id": "grok-video-3-720p",
@@ -1364,7 +1430,7 @@
     }
   ],
   "summary": {
-    "total_models": 64,
+    "total_models": 67,
     "chat_models": [
       "deepseek-v4-pro",
       "deepseek-v4-pro-0813",
@@ -1373,8 +1439,11 @@
       "deepseek-v4.1-flash-1214-jb",
       "deepseek-v4.1-flash-1214-uncensored",
       "deepseek-v4.1-flash-uncensored",
+      "glm-5.3",
       "glm-5.3-flash",
+      "glm-5.3-flash-jb",
       "glm-5.4",
+      "glm-5.4-jb",
       "gpt-6-astra",
       "gpt-6-luna",
       "gpt-6.1-sol",
@@ -1468,20 +1537,20 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 841,
+    "total_skus": 834,
     "categories": {
-      "gmail_hotmail": 310,
-      "other": 119,
+      "gmail_hotmail": 308,
+      "other": 117,
       "vpn": 42,
+      "capcut": 30,
       "tiktok": 30,
-      "capcut": 29,
-      "chatgpt_openai": 28,
-      "veo_gemini": 25,
+      "veo_gemini": 28,
+      "chatgpt_openai": 26,
       "eleven_suno": 18,
       "kling": 17,
-      "office_cloud": 17,
       "social": 16,
-      "zoom": 15,
+      "office_cloud": 15,
+      "zoom": 13,
       "ai_video_image": 11,
       "discord": 11,
       "learning": 11,
@@ -1491,23 +1560,23 @@
       "minimax": 10,
       "design_tools": 9,
       "netflix": 9,
-      "streaming": 9,
       "telegram": 9,
       "ai_chat": 8,
+      "streaming": 8,
       "openart_dreamina": 7,
       "autodesk": 6,
       "figma": 6,
       "gpm": 6,
       "workflow_comfyui": 6,
+      "kahoot": 5,
       "notion": 5,
       "runway": 5,
-      "kahoot": 4,
       "duolingo": 3,
       "wink": 3,
       "picsart": 2,
       "vieon": 2,
-      "youtube": 2,
-      "kiro": 1
+      "kiro": 1,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -1667,81 +1736,166 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4493,
-      "total_tokens": 1579272428
+      "share": 0.4618,
+      "total_tokens": 1587653676
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.3403,
-      "total_tokens": 1196159447
+      "share": 0.338,
+      "total_tokens": 1162207856
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0581,
+      "share": 0.0594,
       "total_tokens": 204056579
     },
     {
       "rank": 4,
-      "model_name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "share": 0.0309,
-      "total_tokens": 108754438
+      "model_name": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "share": 0.0279,
+      "total_tokens": 95844735
     },
     {
       "rank": 5,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.0301,
-      "total_tokens": 105715361
+      "model_name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "share": 0.0276,
+      "total_tokens": 94826128
     },
     {
       "rank": 6,
-      "model_name": "deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "share": 0.0273,
-      "total_tokens": 95879449
-    },
-    {
-      "rank": 7,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
       "share": 0.0219,
-      "total_tokens": 76927651
+      "total_tokens": 75300006
+    },
+    {
+      "rank": 7,
+      "model_name": "deepseek-v4.1-flash-uncensored",
+      "vendor": "DeepSeek",
+      "share": 0.0218,
+      "total_tokens": 75047335
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0138,
-      "total_tokens": 48644657
+      "share": 0.0164,
+      "total_tokens": 56510087
     },
     {
       "rank": 9,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0109,
-      "total_tokens": 38173442
+      "share": 0.0093,
+      "total_tokens": 32120195
     },
     {
       "rank": 10,
       "model_name": "gpt-6.1-terra",
       "vendor": "OpenAI",
-      "share": 0.0088,
-      "total_tokens": 30793982
+      "share": 0.007,
+      "total_tokens": 24159713
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
     "added_models": [
-      "deepseek-v4.1-flash-1214-jb",
-      "gpt-6.1-sol-jb",
-      "gpt-6.3-astra-jb"
+      "glm-5.3",
+      "glm-5.3-flash-jb",
+      "glm-5.4-jb"
     ],
     "removed_models": [],
-    "price_changes": []
+    "price_changes": [
+      {
+        "id": "deepseek-v4.1-flash-1214-jb",
+        "field": "input_vnd_per_million",
+        "old": 780,
+        "new": 936
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214-jb",
+        "field": "output_vnd_per_million",
+        "old": 3120,
+        "new": 3744
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214-jb",
+        "field": "cache_read_vnd_per_million",
+        "old": 16,
+        "new": 19
+      },
+      {
+        "id": "glm-5.4",
+        "field": "input_vnd_per_million",
+        "old": 10920,
+        "new": 9100
+      },
+      {
+        "id": "glm-5.4",
+        "field": "output_vnd_per_million",
+        "old": 34320,
+        "new": 28600
+      },
+      {
+        "id": "glm-5.4",
+        "field": "cache_read_vnd_per_million",
+        "old": 2028,
+        "new": 1690
+      },
+      {
+        "id": "gpt-2.6-flare-4k",
+        "field": "per_request_vnd",
+        "old": 99,
+        "new": 290
+      },
+      {
+        "id": "gpt-2.6-sunburst-4k",
+        "field": "per_request_vnd",
+        "old": 125,
+        "new": 320
+      },
+      {
+        "id": "gpt-6.1-sol-jb",
+        "field": "input_vnd_per_million",
+        "old": 3120,
+        "new": 3380
+      },
+      {
+        "id": "gpt-6.1-sol-jb",
+        "field": "output_vnd_per_million",
+        "old": 15600,
+        "new": 16900
+      },
+      {
+        "id": "gpt-6.1-sol-jb",
+        "field": "cache_read_vnd_per_million",
+        "old": 156,
+        "new": 169
+      },
+      {
+        "id": "gpt-6.3-astra-jb",
+        "field": "input_vnd_per_million",
+        "old": 8320,
+        "new": 9100
+      },
+      {
+        "id": "gpt-6.3-astra-jb",
+        "field": "output_vnd_per_million",
+        "old": 41600,
+        "new": 45760
+      },
+      {
+        "id": "gpt-6.3-astra-jb",
+        "field": "cache_read_vnd_per_million",
+        "old": 416,
+        "new": 458
+      }
+    ]
   }
 }

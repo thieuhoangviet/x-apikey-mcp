@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-31T03:25:24Z",
+  "synced_at": "2026-12-31T09:25:21Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1537,47 +1537,47 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 896,
+    "total_skus": 901,
     "categories": {
-      "gmail_hotmail": 349,
-      "other": 150,
-      "vpn": 41,
+      "gmail_hotmail": 347,
+      "other": 157,
+      "vpn": 35,
       "tiktok": 30,
       "chatgpt_openai": 28,
-      "capcut": 27,
-      "veo_gemini": 26,
+      "capcut": 25,
+      "veo_gemini": 24,
+      "office_cloud": 19,
       "kling": 16,
-      "office_cloud": 16,
       "social": 16,
+      "zoom": 15,
       "eleven_suno": 14,
-      "zoom": 14,
       "adobe": 11,
       "ai_video_image": 11,
       "discord": 11,
       "learning": 10,
+      "meitu": 10,
       "minimax": 10,
       "netflix": 10,
       "design_tools": 9,
+      "streaming": 9,
       "telegram": 9,
       "grok": 8,
-      "streaming": 8,
       "figma": 7,
-      "meitu": 7,
       "openart_dreamina": 7,
       "autodesk": 6,
       "gpm": 6,
       "workflow_comfyui": 6,
       "ai_chat": 5,
       "kahoot": 5,
+      "runway": 5,
       "notion": 4,
-      "runway": 4,
+      "vieon": 4,
       "duolingo": 3,
       "wink": 3,
       "higgsfield": 2,
       "picsart": 2,
-      "vieon": 2,
-      "youtube": 2,
-      "kiro": 1
+      "kiro": 1,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -1631,13 +1631,13 @@
         "in_stock": true
       },
       {
-        "id": "077f0acae2dfd553",
-        "name": "Chatgpt Pro 100(x5 cũ) inapp 1 tháng Bảo hành 7 ngày",
-        "description": "⚠ ĐỌC KỸ TRƯỚC KHI MUA!\n\n📦 Hàng ORDER – Giao trong vòng 24h.\n💰 Hoàn 100% nếu Shop không có hàng.\n🚫 Không hủy/hoàn tiền khi đơn đã được xử lý.\n\n🛡 CHÍNH SÁCH BẢO HÀNH\n✅ Chỉ bảo hành tụt gói.\n❌ Không bảo hành tài khoản DIE/khóa.\n❌ NGHIÊM CẤM TUYỆT ĐỔI VIỆC THAY ĐỔI THÔNG TIN - TRƯỜNG HỢP THAY ĐỔI EMAIL HOẶC 2FA - SHOP KHÔNG BẢO HÀNH\n\n🚨 Nếu gặp lỗi “Đã đạt giới hạn thiết bị”, vui lòng đổi trình duyệt.\n\n⛔ TUYỆT ĐỐI KHÔNG bấm “Hủy gói đăng ký và yêu cầu hoàn tiền”. Mất gói do thao tác này sẽ KHÔNG BẢO HÀNH.\n\n📌 Đặt hàng đồng nghĩa với việc đồng ý chính sách trên.",
+        "id": "07d56e77bffa7553",
+        "name": "CHATGPT PRO 500$ 1 THÁNG (Không bảo hành)",
+        "description": "⚠ ĐỌC KỸ TRƯỚC KHI MUA!\n\n📦 Hàng ORDER – Giao trong vòng 24h.\n💰 Hoàn 100% nếu Shop không có hàng.\n🚫 Không hủy/hoàn tiền khi đơn đã được xử lý.\n\n🛡 CHÍNH SÁCH BẢO HÀNH\n✅ Chỉ bảo hành tụt gói.\n❌ Không bảo hành tài khoản DIE/khóa.\n❌ Shop giao FULL Hotmail, khách tự bảo quản tài khoản. Không bảo hành lỗi đăng nhập sau khi bàn giao thành công.\n\n🚨 Nếu gặp lỗi “Đã đạt giới hạn thiết bị”, vui lòng đổi trình duyệt.\n\n⛔ TUYỆT ĐỐI KHÔNG bấm “Hủy gói đăng ký và yêu cầu hoàn tiền”. Mất gói do thao tác này sẽ KHÔNG BẢO HÀNH.\n\n📌 Đặt hàng đồng nghĩa với việc đồng ý chính sách trên.",
         "category": "chatgpt_openai",
         "category_name": "🤖 ChatGPT / OpenAI",
-        "price_vnd": 77.538461,
-        "price_credit": 77.538461,
+        "price_vnd": 159.384615,
+        "price_credit": 159.384615,
         "in_stock": true
       },
       {
@@ -1737,71 +1737,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4312,
-      "total_tokens": 1398697620
+      "share": 0.333,
+      "total_tokens": 1385151800
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.3459,
-      "total_tokens": 1122105685
+      "share": 0.3312,
+      "total_tokens": 1377709868
     },
     {
       "rank": 3,
-      "model_name": "deepseek-v4.1-flash-1214-uncensored",
-      "vendor": "Unknown",
-      "share": 0.0629,
-      "total_tokens": 204056579
+      "model_name": "deepseek-v4.1-flash-1214-jb",
+      "vendor": "DeepSeek",
+      "share": 0.2061,
+      "total_tokens": 857372911
     },
     {
       "rank": 4,
-      "model_name": "deepseek-v4.1-flash-1214-jb",
-      "vendor": "DeepSeek",
-      "share": 0.0481,
-      "total_tokens": 156127545
+      "model_name": "deepseek-v4.1-flash-1214-uncensored",
+      "vendor": "Unknown",
+      "share": 0.0491,
+      "total_tokens": 204056579
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0295,
-      "total_tokens": 95704031
+      "share": 0.023,
+      "total_tokens": 95678641
     },
     {
       "rank": 6,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.025,
-      "total_tokens": 81242135
+      "share": 0.0161,
+      "total_tokens": 67012352
     },
     {
       "rank": 7,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0148,
-      "total_tokens": 47923821
+      "share": 0.0099,
+      "total_tokens": 41259394
     },
     {
       "rank": 8,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0125,
-      "total_tokens": 40501758
+      "share": 0.0096,
+      "total_tokens": 39809425
     },
     {
       "rank": 9,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0123,
-      "total_tokens": 39924663
+      "share": 0.009,
+      "total_tokens": 37305267
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0091,
-      "total_tokens": 29465637
+      "share": 0.0063,
+      "total_tokens": 26280627
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

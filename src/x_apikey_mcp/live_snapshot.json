@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T09:25:25Z",
+  "synced_at": "2026-12-31T03:25:24Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1537,46 +1537,47 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 834,
+    "total_skus": 896,
     "categories": {
-      "gmail_hotmail": 308,
-      "other": 117,
-      "vpn": 42,
-      "capcut": 30,
+      "gmail_hotmail": 349,
+      "other": 150,
+      "vpn": 41,
       "tiktok": 30,
-      "veo_gemini": 28,
-      "chatgpt_openai": 26,
-      "eleven_suno": 18,
-      "kling": 17,
+      "chatgpt_openai": 28,
+      "capcut": 27,
+      "veo_gemini": 26,
+      "kling": 16,
+      "office_cloud": 16,
       "social": 16,
-      "office_cloud": 15,
-      "zoom": 13,
+      "eleven_suno": 14,
+      "zoom": 14,
+      "adobe": 11,
       "ai_video_image": 11,
       "discord": 11,
-      "learning": 11,
-      "adobe": 10,
-      "grok": 10,
-      "meitu": 10,
+      "learning": 10,
       "minimax": 10,
+      "netflix": 10,
       "design_tools": 9,
-      "netflix": 9,
       "telegram": 9,
-      "ai_chat": 8,
+      "grok": 8,
       "streaming": 8,
+      "figma": 7,
+      "meitu": 7,
       "openart_dreamina": 7,
       "autodesk": 6,
-      "figma": 6,
       "gpm": 6,
       "workflow_comfyui": 6,
+      "ai_chat": 5,
       "kahoot": 5,
-      "notion": 5,
-      "runway": 5,
+      "notion": 4,
+      "runway": 4,
       "duolingo": 3,
       "wink": 3,
+      "higgsfield": 2,
       "picsart": 2,
       "vieon": 2,
-      "kiro": 1,
-      "youtube": 1
+      "youtube": 2,
+      "kiro": 1
     },
     "sample_skus": [
       {
@@ -1620,13 +1621,13 @@
         "in_stock": true
       },
       {
-        "id": "05dea3b73d6439a3",
-        "name": "CapCut Pro hạn 14 ngày Bảo hành 10 Ngày",
-        "description": "Trước khi login vui lòng cập nhật capcut bản mới nhất. Login 1-2 thiết bị hạn chế login nhiều thiết bị. • Bảo hành gói pro, không bảo hành các lỗi liên quan đến đăng nhập hoặc chức năng.",
+        "id": "2303523626ded33c",
+        "name": "CAPCUT PRO 2 THÁNG BẢO HÀNH 1 THÁNG",
+        "description": "🎬 CAPCUT PRO 2 THÁNG – TÀI KHOẢN CÁ NHÂN\n━━━━━━━━━━━━━━━━━━\n📌 THÔNG TIN SẢN PHẨM\n\n• Tài khoản đã kích hoạt CapCut Pro. Sau khi đặt hàng, bạn nhận email và mật khẩu, đăng nhập là dùng ngay.\n- AE đăng nhập bằng EMAIL + PASS vào điện thoại có thể sử dụng trên cả thoại và Pc - Chỉ bảo hành mất gói Pro - Để sử dụng ổn định ae nên đăng nhập chỉ 1 thiết bị (ĐT - PC ) . Nếu ae cố tình đăng nhập từ 3 bị dẫn đến tài khoản không đăng nhập được hay bị lỗi truy cập thường xuyên thì sẽ hỏng tài khoản. ( KO BẢO HÀNH )  Nền tảng đã thay đổi , quý khách hàng chú ý ĐỌC KỸ\n• Thỏa sức dựng TikTok, Reels và video bán hàng với kho mẫu, hiệu ứng và công cụ chỉnh sửa Pro.\n• Shop hỗ trợ kiểm tra nếu bạn gặp lỗi đăng nhập hoặc chưa thấy quyền Pro.\n❌TRONG TRƯỜNG HỢP KHÁCH K LÀM THEO MÔ TẢ VÀ VẪN LOG 2 THIẾT BỊ THÌ SẼ KHÔNG BẢO HÀNH (vì log 2 tbi sẽ bị vô hiệu hoá tài khoản)\n❌ ĐỊNH DẠNG TK MK KHÔNG CHANGE MAIL + ĐỔI TT ( Mua TK = Sử Dụng )\nKHÔNG ĐỔI IP THƯỜNG XUYÊN ĐỂ SỬ DỤNG",
         "category": "capcut",
         "category_name": "✂ CapCut",
-        "price_vnd": 1.107692,
-        "price_credit": 1.107692,
+        "price_vnd": 3.461538,
+        "price_credit": 3.461538,
         "in_stock": true
       },
       {
@@ -1710,23 +1711,23 @@
         "in_stock": true
       },
       {
-        "id": "13e1317e17fd40d1",
-        "name": "GROK SUPER CŨ 3 THÁNG Bảo hành Full",
-        "description": "KBH Grok Bot nếu dính mail ( đọc kỹ trước khi mua )\nHàng Ổn định, khỏe Định dạng: TK | MK  | UID ⚠ QUY ĐỊNH: • Tuyệt đối không hủy/cancel gói. • Không đổi mật khẩu/email → Vi phạm Mất bảo hành. • Không sử dụng Grok cho nội dung 18+, sex, bạo lực, máu me hoặc vi phạm chính sách. • Vi phạm có thể khiến tài khoản bị khóa/thu hồi gói. ❌ VI PHẠM QUY ĐỊNH = KHÔNG BẢO HÀNH.\nLưu ý đọc kỹ trước khi mua, sản phẩm đã mua sẽ không được đổi trả",
+        "id": "4517cc2273bcbc6e",
+        "name": "Grok - Grok super 1M (W2D)",
+        "description": "Pre-provided account\nPackage warranty only, no warranty for other issues\nIn-app iOS instructions, orders need to be placed in advance (within 1 hour - 24 hours, cannot be canceled during the process)",
         "category": "grok",
         "category_name": "🧠 Grok",
-        "price_vnd": 43.076923,
-        "price_credit": 43.076923,
+        "price_vnd": 43.9488,
+        "price_credit": 43.9488,
         "in_stock": true
       },
       {
-        "id": "4b7212d239486836",
-        "name": "Kahoot Gold 200 người chính chủ 1 tháng Bảo hành Full",
-        "description": "• Kahoot Gold chính chủ 1 tháng Bảo hành Full-time\n• Quý Khách gửi tài khoản + mật khẩu Kahoot để được nâng cấp\n\n✨ Tính năng nổi bật:\n• 👥 Host game tối đa 200 người tham gia\n• 🤖 Tạo bài kiểm tra và nội dung học tập bằng AI\n• 📝 Hỗ trợ dạng câu hỏi phục vụ thi thử / mock exam\n• 📚 Tạo nội dung từ tài liệu, nguồn tham khảo và file dài\n• 🤝 Có các dạng câu hỏi hỗ trợ tương tác & cộng tác\n• 🎮 Mở khóa các chế độ tự học và game ôn thi nâng cao\n• 🌍 Hỗ trợ học 55+ ngôn ngữ\n• ⭐ Truy cập Kahoot!+ AccessPass Premium Content\n• 🎨 Nhiều phần thưởng, giao diện và nội dung Premium",
-        "category": "kahoot",
-        "category_name": "",
-        "price_vnd": 10.153846,
-        "price_credit": 10.153846,
+        "id": "0eb44aa98c747bfa",
+        "name": "Higgsfield SEEDANCE 2.6 - 2 VIDEO 30s - 2 Ngày Bảo hành 1H",
+        "description": "🎁 Quyền lợi:\n- 02 lượt tạo video miễn phí ( chọn 1 trong 2 model )\n- ✅ Seedance 2.6 hỗ trợ tối đa 4K.\n- ✅ Seedance 2.6 Flash hỗ trợ 720p–1080p.\n- Hỗ trợ thời lượng từ 4–30 giây/video.\n- Hỗ trợ tạo video có âm thanh.\n- Định dạng : full hotmail",
+        "category": "higgsfield",
+        "category_name": "🚀 Higgsfield",
+        "price_vnd": 0.461538,
+        "price_credit": 0.461538,
         "in_stock": true
       }
     ]
@@ -1736,166 +1737,77 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.4618,
-      "total_tokens": 1587653676
+      "share": 0.4312,
+      "total_tokens": 1398697620
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.338,
-      "total_tokens": 1162207856
+      "share": 0.3459,
+      "total_tokens": 1122105685
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0594,
+      "share": 0.0629,
       "total_tokens": 204056579
     },
     {
       "rank": 4,
-      "model_name": "deepseek-v4-pro",
+      "model_name": "deepseek-v4.1-flash-1214-jb",
       "vendor": "DeepSeek",
-      "share": 0.0279,
-      "total_tokens": 95844735
+      "share": 0.0481,
+      "total_tokens": 156127545
     },
     {
       "rank": 5,
-      "model_name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
-      "share": 0.0276,
-      "total_tokens": 94826128
+      "model_name": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "share": 0.0295,
+      "total_tokens": 95704031
     },
     {
       "rank": 6,
-      "model_name": "gpt-6.3-astra",
+      "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0219,
-      "total_tokens": 75300006
+      "share": 0.025,
+      "total_tokens": 81242135
     },
     {
       "rank": 7,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.0218,
-      "total_tokens": 75047335
+      "model_name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "share": 0.0148,
+      "total_tokens": 47923821
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "share": 0.0164,
-      "total_tokens": 56510087
+      "model_name": "deepseek-v4.1-flash-uncensored",
+      "vendor": "DeepSeek",
+      "share": 0.0125,
+      "total_tokens": 40501758
     },
     {
       "rank": 9,
-      "model_name": "gpt-6-luna",
+      "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0093,
-      "total_tokens": 32120195
+      "share": 0.0123,
+      "total_tokens": 39924663
     },
     {
       "rank": 10,
-      "model_name": "gpt-6.1-terra",
+      "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.007,
-      "total_tokens": 24159713
+      "share": 0.0091,
+      "total_tokens": 29465637
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
   "diff": {
-    "added_models": [
-      "glm-5.3",
-      "glm-5.3-flash-jb",
-      "glm-5.4-jb"
-    ],
+    "added_models": [],
     "removed_models": [],
-    "price_changes": [
-      {
-        "id": "deepseek-v4.1-flash-1214-jb",
-        "field": "input_vnd_per_million",
-        "old": 780,
-        "new": 936
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214-jb",
-        "field": "output_vnd_per_million",
-        "old": 3120,
-        "new": 3744
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214-jb",
-        "field": "cache_read_vnd_per_million",
-        "old": 16,
-        "new": 19
-      },
-      {
-        "id": "glm-5.4",
-        "field": "input_vnd_per_million",
-        "old": 10920,
-        "new": 9100
-      },
-      {
-        "id": "glm-5.4",
-        "field": "output_vnd_per_million",
-        "old": 34320,
-        "new": 28600
-      },
-      {
-        "id": "glm-5.4",
-        "field": "cache_read_vnd_per_million",
-        "old": 2028,
-        "new": 1690
-      },
-      {
-        "id": "gpt-2.6-flare-4k",
-        "field": "per_request_vnd",
-        "old": 99,
-        "new": 290
-      },
-      {
-        "id": "gpt-2.6-sunburst-4k",
-        "field": "per_request_vnd",
-        "old": 125,
-        "new": 320
-      },
-      {
-        "id": "gpt-6.1-sol-jb",
-        "field": "input_vnd_per_million",
-        "old": 3120,
-        "new": 3380
-      },
-      {
-        "id": "gpt-6.1-sol-jb",
-        "field": "output_vnd_per_million",
-        "old": 15600,
-        "new": 16900
-      },
-      {
-        "id": "gpt-6.1-sol-jb",
-        "field": "cache_read_vnd_per_million",
-        "old": 156,
-        "new": 169
-      },
-      {
-        "id": "gpt-6.3-astra-jb",
-        "field": "input_vnd_per_million",
-        "old": 8320,
-        "new": 9100
-      },
-      {
-        "id": "gpt-6.3-astra-jb",
-        "field": "output_vnd_per_million",
-        "old": 41600,
-        "new": 45760
-      },
-      {
-        "id": "gpt-6.3-astra-jb",
-        "field": "cache_read_vnd_per_million",
-        "old": 416,
-        "new": 458
-      }
-    ]
+    "price_changes": []
   }
 }

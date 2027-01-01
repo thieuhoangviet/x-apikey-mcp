@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-01T03:25:30Z",
+  "synced_at": "2027-01-01T09:25:26Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1537,19 +1537,19 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 906,
+    "total_skus": 899,
     "categories": {
-      "gmail_hotmail": 350,
-      "other": 151,
+      "gmail_hotmail": 348,
+      "other": 153,
       "vpn": 39,
-      "capcut": 31,
+      "capcut": 32,
       "tiktok": 30,
       "chatgpt_openai": 28,
-      "veo_gemini": 21,
-      "office_cloud": 19,
+      "veo_gemini": 20,
+      "eleven_suno": 17,
+      "office_cloud": 17,
       "kling": 16,
       "social": 16,
-      "eleven_suno": 15,
       "zoom": 15,
       "discord": 11,
       "adobe": 10,
@@ -1565,7 +1565,6 @@
       "figma": 7,
       "autodesk": 6,
       "gpm": 6,
-      "openart_dreamina": 6,
       "workflow_comfyui": 6,
       "ai_chat": 5,
       "kahoot": 5,
@@ -1574,8 +1573,8 @@
       "vieon": 4,
       "wink": 4,
       "duolingo": 3,
-      "higgsfield": 3,
-      "picsart": 3,
+      "openart_dreamina": 3,
+      "picsart": 2,
       "youtube": 2,
       "kiro": 1
     },
@@ -1692,8 +1691,8 @@
       },
       {
         "id": "009f3983dbb8acaf",
-        "name": "Facebook Account | Ngẫu nhiên Country | UID Starts with 1000X | Ads Active | Hotmail Verified | Email Code for Password Change | Bảo mật 2FA Enabled",
-        "description": "⭐Password can be changed. Cloned FB account, random country, 1000x, ads active, 2FA. Password change code can be received by email. Hotmail with high trust, random name. UID|Password|2FA|Email|Email password|Email verification code receiving. High-quality account,",
+        "name": "Facebook Account | Ngẫu nhiên Country | UID Starts with 1000X | Ads Active | Hotmail Verified | Can Receive Email Verification Codes to Change Password | Bảo mật 2FA Enabled",
+        "description": "⭐ Password can be changed. FB clone account, random country, 1000x, ads active, 2FA. Password-change verification code can be received by email. Hotmail, high trust level, random name. UID|密码|2FA|邮箱|邮箱密码|邮箱验证码接收。High-quality account,",
         "category": "gmail_hotmail",
         "category_name": "📧 Gmail / Hotmail",
         "price_vnd": 19.536,
@@ -1721,13 +1720,13 @@
         "in_stock": true
       },
       {
-        "id": "0eb44aa98c747bfa",
-        "name": "Higgsfield SEEDANCE 2.6 - 2 VIDEO 30s - 2 Ngày Bảo hành 1H",
-        "description": "🎁 Quyền lợi:\n- 02 lượt tạo video miễn phí ( chọn 1 trong 2 model )\n- ✅ Seedance 2.6 hỗ trợ tối đa 4K.\n- ✅ Seedance 2.6 Flash hỗ trợ 720p–1080p.\n- Hỗ trợ thời lượng từ 4–30 giây/video.\n- Hỗ trợ tạo video có âm thanh.\n- Định dạng : full hotmail",
-        "category": "higgsfield",
-        "category_name": "🚀 Higgsfield",
-        "price_vnd": 0.461538,
-        "price_credit": 0.461538,
+        "id": "4b7212d239486836",
+        "name": "Kahoot Gold 200 người chính chủ 1 tháng Bảo hành Full",
+        "description": "• Kahoot Gold chính chủ 1 tháng Bảo hành Full-time\n• Quý Khách gửi tài khoản + mật khẩu Kahoot để được nâng cấp\n\n✨ Tính năng nổi bật:\n• 👥 Host game tối đa 200 người tham gia\n• 🤖 Tạo bài kiểm tra và nội dung học tập bằng AI\n• 📝 Hỗ trợ dạng câu hỏi phục vụ thi thử / mock exam\n• 📚 Tạo nội dung từ tài liệu, nguồn tham khảo và file dài\n• 🤝 Có các dạng câu hỏi hỗ trợ tương tác & cộng tác\n• 🎮 Mở khóa các chế độ tự học và game ôn thi nâng cao\n• 🌍 Hỗ trợ học 55+ ngôn ngữ\n• ⭐ Truy cập Kahoot!+ AccessPass Premium Content\n• 🎨 Nhiều phần thưởng, giao diện và nội dung Premium",
+        "category": "kahoot",
+        "category_name": "",
+        "price_vnd": 10.153846,
+        "price_credit": 10.153846,
         "in_stock": true
       }
     ]
@@ -1735,73 +1734,73 @@
   "rankings": [
     {
       "rank": 1,
-      "model_name": "deepseek-v4.1-flash-1214-jb",
+      "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.3436,
-      "total_tokens": 2115223241
+      "share": 0.3618,
+      "total_tokens": 2529959441
     },
     {
       "rank": 2,
-      "model_name": "deepseek-v4.1-flash-1214",
+      "model_name": "deepseek-v4.1-flash-1214-jb",
       "vendor": "DeepSeek",
-      "share": 0.3364,
-      "total_tokens": 2070982065
+      "share": 0.3441,
+      "total_tokens": 2406251791
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.2251,
-      "total_tokens": 1385826804
+      "share": 0.1922,
+      "total_tokens": 1344091632
     },
     {
       "rank": 4,
-      "model_name": "deepseek-v4.1-flash-1214-uncensored",
-      "vendor": "Unknown",
-      "share": 0.0348,
-      "total_tokens": 214232636
+      "model_name": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "share": 0.0328,
+      "total_tokens": 229067754
     },
     {
       "rank": 5,
-      "model_name": "deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "share": 0.0155,
-      "total_tokens": 95671367
+      "model_name": "deepseek-v4.1-flash-1214-uncensored",
+      "vendor": "Unknown",
+      "share": 0.0307,
+      "total_tokens": 214363879
     },
     {
       "rank": 6,
-      "model_name": "gpt-6.3-astra",
-      "vendor": "OpenAI",
-      "share": 0.0147,
-      "total_tokens": 90358422
+      "model_name": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "share": 0.0137,
+      "total_tokens": 95676201
     },
     {
       "rank": 7,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.008,
+      "share": 0.0071,
       "total_tokens": 49342200
     },
     {
       "rank": 8,
-      "model_name": "gpt-6.2-sol",
+      "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0068,
-      "total_tokens": 42097500
+      "share": 0.0056,
+      "total_tokens": 39219736
     },
     {
       "rank": 9,
-      "model_name": "gpt-6.1-sol",
+      "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0063,
-      "total_tokens": 38827434
+      "share": 0.0045,
+      "total_tokens": 31222936
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0039,
-      "total_tokens": 24168819
+      "share": 0.0036,
+      "total_tokens": 25214555
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

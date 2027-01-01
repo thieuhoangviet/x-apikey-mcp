@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-01T09:25:26Z",
+  "synced_at": "2027-01-01T15:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1537,46 +1537,46 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 899,
+    "total_skus": 928,
     "categories": {
-      "gmail_hotmail": 348,
-      "other": 153,
-      "vpn": 39,
+      "gmail_hotmail": 340,
+      "other": 173,
+      "vpn": 41,
       "capcut": 32,
       "tiktok": 30,
-      "chatgpt_openai": 28,
-      "veo_gemini": 20,
-      "eleven_suno": 17,
-      "office_cloud": 17,
+      "chatgpt_openai": 29,
+      "office_cloud": 23,
+      "social": 21,
+      "veo_gemini": 17,
+      "eleven_suno": 16,
       "kling": 16,
-      "social": 16,
-      "zoom": 15,
+      "zoom": 14,
+      "ai_video_image": 13,
       "discord": 11,
       "adobe": 10,
-      "ai_video_image": 10,
       "learning": 10,
-      "meitu": 10,
       "minimax": 10,
       "design_tools": 9,
-      "netflix": 9,
+      "meitu": 9,
       "streaming": 9,
       "telegram": 9,
-      "grok": 8,
+      "vieon": 9,
+      "netflix": 8,
+      "runway": 8,
       "figma": 7,
+      "ai_chat": 6,
       "autodesk": 6,
       "gpm": 6,
       "workflow_comfyui": 6,
-      "ai_chat": 5,
+      "grok": 5,
       "kahoot": 5,
       "notion": 5,
-      "runway": 4,
-      "vieon": 4,
+      "openart_dreamina": 4,
       "wink": 4,
       "duolingo": 3,
-      "openart_dreamina": 3,
       "picsart": 2,
-      "youtube": 2,
-      "kiro": 1
+      "kiro": 1,
+      "youtube": 1
     },
     "sample_skus": [
       {
@@ -1600,13 +1600,13 @@
         "in_stock": true
       },
       {
-        "id": "163cf7881fe6acbb",
-        "name": "Xingtu SVIP 7 Ngày Bảo hành Full",
-        "description": "Mở khóa full tính năng SVIP Xingtu (醒图): kho bộ lọc (filter) độc quyền, chỉnh dáng AI, xóa vật thể nâng cao, kho template hot trend, xuất ảnh chất lượng cao không logo.\n\n⚠ CHỈ DÙNG 1 THIẾT BỊ. Đăng nhập máy thứ 2 sẽ bị văng hoặc mất VIP và KHÔNG được bảo hành.\n\n📲 HƯỚNG DẪN ĐĂNG NHẬP:\n1. Tải app Xingtu (醒图) trên App Store / CH Play.\n2. Mở app → màn hình đăng nhập → bấm mã vùng +86 → đổi thành +1 (Mỹ).\n3. Mở link được giao → bấm \"bản sao\" để copy số điện thoại → dán vào app.\n4. Tích ô đồng ý điều khoản → bấm gửi mã xác minh.\n5. Quay lại link, làm mới (F5) vài lần đến khi mã hiện ra → nhập mã vào app.\n6. Chưa nhận được mã: bấm gửi lại mã trong app rồi làm mới link tiếp.\n\n✅ LƯU Ý SỬ DỤNG:\n- Chỉ đăng nhập trên 1 điện thoại, không chia sẻ tài khoản.\n- Không đăng xuất, không đổi số điện thoại hoặc thông tin tài khoản.\n- Không xóa app khi đang dùng (tránh phải lấy lại mã).\n- Lưu lại link để đăng nhập lại khi cần.\n\n🛡 BẢO HÀNH: Full thời hạn gói nếu mất VIP do lỗi hệ thống. Không bảo hành khi dùng nhiều thiết bị, tự đổi thông tin hoặc chia sẻ tài khoản.\ncách tải xingtu cho IOS:https://www.youtube.com/watch?si=O0OpCYG6RWENQXrU&v=jMT6q2KL09U&feature=youtu.be",
+        "id": "0e95aaeba972f94d",
+        "name": "GET LINK | Freepik - Magnific Premium 30 Ngày Bảo hành Full",
+        "description": "Web Panel giao diện đơn giản, thao tác nhanh: chỉ cần dán link tài nguyên/ảnh vào panel để xử lý và tải file.\n\nChức năng chính:\n- Tải file 1-click: Dán link Freepik hoặc Magnific là tải được ngay, không tốn thời gian đăng nhập tài khoản.\n- Tối ưu tốc độ: Giao diện siêu gọn, xử lý nhanh, cực kỳ tiện cho người cần tải nguyên liệu thiết kế liên tục.\n- Đúng nhu cầu: Chuyên dùng để get link và lấy file gốc nhanh nhất\n• Không bao gồm tính năng AI.\n•Tải 20 file / 1 ngày | Tải 600 file / 30 ngày",
         "category": "ai_video_image",
-        "category_name": "",
-        "price_vnd": 1.938462,
-        "price_credit": 1.938462,
+        "category_name": "🖼 AI Ảnh / Video",
+        "price_vnd": 3.692308,
+        "price_credit": 3.692308,
         "in_stock": true
       },
       {
@@ -1620,13 +1620,13 @@
         "in_stock": true
       },
       {
-        "id": "05dea3b73d6439a3",
-        "name": "CapCut Pro hạn 14 ngày Bảo hành 10 Ngày",
-        "description": "Trước khi login vui lòng cập nhật capcut bản mới nhất. Login 1-2 thiết bị hạn chế login nhiều thiết bị. • Bảo hành gói pro, không bảo hành các lỗi liên quan đến đăng nhập hoặc chức năng.",
+        "id": "15c4015e77fe1ed9",
+        "name": "(💕LoveH) Capcut Pro cá nhân 4 tháng Bảo hành Full",
+        "description": "📸 CAPCUT PRO Cá Nhân 4 THÁNG  – TÀI KHOẢN CẤP SẴN\n━━━━━━━━━━━━━━━━━━\n📌 THÔNG TIN SẢN PHẨM\n\n• Tài khoản đã kích hoạt CapCut Pro. Sau khi đặt hàng, bạn nhận email và mật khẩu, đăng nhập là dùng ngay.\n- AE đăng nhập bằng EMAIL + PASS vào điện thoại có thể sử dụng trên cả thoại và Pc - Chỉ bảo hành mất gói Pro - Để sử dụng ổn định ae nên đăng nhập chỉ 2 thiết bị (1 ĐT - 1 PC) . Nếu ae cố tình đăng nhập từ 3 bị dẫn đến tài khoản không đăng nhập được hay bị lỗi truy cập thường xuyên thì sẽ hỏng tài khoản. ( KO BẢO HÀNH )  Nền tảng đã thay đổi , quý khách hàng chú ý ĐỌC KỸ\n• Thỏa sức dựng TikTok, Reels và video bán hàng với kho mẫu, hiệu ứng và công cụ chỉnh sửa Pro.\n• Shop hỗ trợ kiểm tra nếu bạn gặp lỗi đăng nhập hoặc chưa thấy quyền Pro.\nTRONG TRƯỜNG HỢP KHÁCH K LÀM THEO MÔ TẢ VÀ VẪN LOG 3 THIẾT BỊ THÌ SẼ KHÔNG BẢO HÀNH (vì log 3 tbi sẽ bị vô hiệu hoá tài khoản)",
         "category": "capcut",
         "category_name": "✂ CapCut",
-        "price_vnd": 1.107692,
-        "price_credit": 1.107692,
+        "price_vnd": 8.723077,
+        "price_credit": 8.723077,
         "in_stock": true
       },
       {
@@ -1734,73 +1734,73 @@
   "rankings": [
     {
       "rank": 1,
-      "model_name": "deepseek-v4.1-flash-1214",
+      "model_name": "deepseek-v4.1-flash-1214-jb",
       "vendor": "DeepSeek",
-      "share": 0.3618,
-      "total_tokens": 2529959441
+      "share": 0.3698,
+      "total_tokens": 3069533952
     },
     {
       "rank": 2,
-      "model_name": "deepseek-v4.1-flash-1214-jb",
+      "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.3441,
-      "total_tokens": 2406251791
+      "share": 0.3233,
+      "total_tokens": 2683587586
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.1922,
-      "total_tokens": 1344091632
+      "share": 0.1618,
+      "total_tokens": 1343362210
     },
     {
       "rank": 4,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.0328,
-      "total_tokens": 229067754
+      "share": 0.0841,
+      "total_tokens": 697933848
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0307,
+      "share": 0.0258,
       "total_tokens": 214363879
     },
     {
       "rank": 6,
       "model_name": "deepseek-v4-pro",
       "vendor": "DeepSeek",
-      "share": 0.0137,
-      "total_tokens": 95676201
+      "share": 0.0116,
+      "total_tokens": 96010160
     },
     {
       "rank": 7,
       "model_name": "deepseek-v4.1-flash-uncensored",
       "vendor": "DeepSeek",
-      "share": 0.0071,
+      "share": 0.0059,
       "total_tokens": 49342200
     },
     {
       "rank": 8,
       "model_name": "gpt-6.1-sol",
       "vendor": "OpenAI",
-      "share": 0.0056,
-      "total_tokens": 39219736
+      "share": 0.0059,
+      "total_tokens": 48948114
     },
     {
       "rank": 9,
       "model_name": "gpt-6.2-sol",
       "vendor": "OpenAI",
-      "share": 0.0045,
-      "total_tokens": 31222936
+      "share": 0.0048,
+      "total_tokens": 39623545
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0036,
-      "total_tokens": 25214555
+      "share": 0.003,
+      "total_tokens": 25250826
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",

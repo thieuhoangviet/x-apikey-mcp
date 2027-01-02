@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-02T03:25:22Z",
+  "synced_at": "2027-01-02T09:25:23Z",
   "origin": "https://x-apikey.com",
   "api_base": "https://api.x-apikey.com/v1",
   "endpoints_queried": [
@@ -1537,21 +1537,21 @@
     "workflow_sku_count": 6
   },
   "storefront": {
-    "total_skus": 944,
+    "total_skus": 947,
     "categories": {
-      "gmail_hotmail": 350,
-      "other": 174,
-      "vpn": 44,
-      "capcut": 37,
-      "chatgpt_openai": 30,
-      "tiktok": 30,
-      "social": 21,
-      "office_cloud": 19,
-      "kling": 17,
+      "gmail_hotmail": 348,
+      "other": 178,
+      "vpn": 46,
+      "chatgpt_openai": 33,
+      "capcut": 30,
+      "tiktok": 29,
+      "office_cloud": 23,
+      "social": 20,
+      "kling": 19,
+      "eleven_suno": 17,
       "veo_gemini": 17,
-      "eleven_suno": 16,
-      "zoom": 15,
       "ai_video_image": 13,
+      "zoom": 13,
       "discord": 11,
       "adobe": 10,
       "learning": 10,
@@ -1620,13 +1620,13 @@
         "in_stock": true
       },
       {
-        "id": "14a759c767b9c7fb",
-        "name": "CAPCUT PRO 12 THÁNG Bảo hành Full",
-        "description": "Trước khi login vui lòng cập nhật capcut bản mới nhất. Login 1-2 thiết bị hạn chế login nhiều thiết bị. • Bảo hành gói pro, không bảo hành các lỗi liên quan đến đăng nhập hoặc chức năng. không đổi thông tin gì cả đổi không chịu trách nhiệm\nDạng tài khoản emai|mk|UID",
+        "id": "2303523626ded33c",
+        "name": "CAPCUT PRO 2 THÁNG BẢO HÀNH 1 THÁNG",
+        "description": "🎬 CAPCUT PRO 2 THÁNG – TÀI KHOẢN CÁ NHÂN\n━━━━━━━━━━━━━━━━━━\n📌 THÔNG TIN SẢN PHẨM\n\n• Tài khoản đã kích hoạt CapCut Pro. Sau khi đặt hàng, bạn nhận email và mật khẩu, đăng nhập là dùng ngay.\n- AE đăng nhập bằng EMAIL + PASS vào điện thoại có thể sử dụng trên cả thoại và Pc - Chỉ bảo hành mất gói Pro - Để sử dụng ổn định ae nên đăng nhập chỉ 1 thiết bị (ĐT - PC ) . Nếu ae cố tình đăng nhập từ 3 bị dẫn đến tài khoản không đăng nhập được hay bị lỗi truy cập thường xuyên thì sẽ hỏng tài khoản. ( KO BẢO HÀNH )  Nền tảng đã thay đổi , quý khách hàng chú ý ĐỌC KỸ\n• Thỏa sức dựng TikTok, Reels và video bán hàng với kho mẫu, hiệu ứng và công cụ chỉnh sửa Pro.\n• Shop hỗ trợ kiểm tra nếu bạn gặp lỗi đăng nhập hoặc chưa thấy quyền Pro.\n❌TRONG TRƯỜNG HỢP KHÁCH K LÀM THEO MÔ TẢ VÀ VẪN LOG 2 THIẾT BỊ THÌ SẼ KHÔNG BẢO HÀNH (vì log 2 tbi sẽ bị vô hiệu hoá tài khoản)\n❌ ĐỊNH DẠNG TK MK KHÔNG CHANGE MAIL + ĐỔI TT ( Mua TK = Sử Dụng )\nKHÔNG ĐỔI IP THƯỜNG XUYÊN ĐỂ SỬ DỤNG",
         "category": "capcut",
         "category_name": "✂ CapCut",
-        "price_vnd": 20.76923,
-        "price_credit": 20.76923,
+        "price_vnd": 3.461538,
+        "price_credit": 3.461538,
         "in_stock": true
       },
       {
@@ -1736,71 +1736,71 @@
       "rank": 1,
       "model_name": "deepseek-v4.1-flash-1214-jb",
       "vendor": "DeepSeek",
-      "share": 0.3557,
-      "total_tokens": 3072386039
+      "share": 0.3392,
+      "total_tokens": 3072655899
     },
     {
       "rank": 2,
       "model_name": "deepseek-v4.1-flash-1214",
       "vendor": "DeepSeek",
-      "share": 0.318,
-      "total_tokens": 2746505187
+      "share": 0.3035,
+      "total_tokens": 2749333583
     },
     {
       "rank": 3,
       "model_name": "deepseek-v4.1-flash-1017",
       "vendor": "DeepSeek",
-      "share": 0.1552,
-      "total_tokens": 1340235550
+      "share": 0.147,
+      "total_tokens": 1331853932
     },
     {
       "rank": 4,
       "model_name": "gpt-6.3-astra",
       "vendor": "OpenAI",
-      "share": 0.1079,
-      "total_tokens": 931736077
+      "share": 0.1456,
+      "total_tokens": 1318967408
     },
     {
       "rank": 5,
       "model_name": "deepseek-v4.1-flash-1214-uncensored",
       "vendor": "Unknown",
-      "share": 0.0249,
-      "total_tokens": 214977297
+      "share": 0.0237,
+      "total_tokens": 214960402
     },
     {
       "rank": 6,
-      "model_name": "deepseek-v4-pro",
-      "vendor": "DeepSeek",
-      "share": 0.0111,
-      "total_tokens": 96004641
+      "model_name": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "share": 0.0143,
+      "total_tokens": 129282380
     },
     {
       "rank": 7,
-      "model_name": "gpt-6.1-sol",
-      "vendor": "OpenAI",
-      "share": 0.0093,
-      "total_tokens": 80452882
+      "model_name": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "share": 0.0106,
+      "total_tokens": 96004641
     },
     {
       "rank": 8,
-      "model_name": "deepseek-v4.1-flash-uncensored",
-      "vendor": "DeepSeek",
-      "share": 0.0057,
-      "total_tokens": 49342200
+      "model_name": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "share": 0.0046,
+      "total_tokens": 41483628
     },
     {
       "rank": 9,
-      "model_name": "gpt-6.2-sol",
-      "vendor": "OpenAI",
+      "model_name": "deepseek-v4.1-flash-uncensored",
+      "vendor": "DeepSeek",
       "share": 0.0041,
-      "total_tokens": 35819205
+      "total_tokens": 37415635
     },
     {
       "rank": 10,
       "model_name": "gpt-6-luna",
       "vendor": "OpenAI",
-      "share": 0.0026,
-      "total_tokens": 22506528
+      "share": 0.0022,
+      "total_tokens": 20339485
     }
   ],
   "system_notice": "🔔 **Thông báo hoàn tiền (03/12/2026):** Xin lỗi quý khách hàng, hoàn tiền hệ thống chập chờn. Hệ thống đã cộng hoàn lại **100% chi phí sử dụng (₵)** phát sinh từ **16:50 ngày 03/12/2026** vào ví của tất cả tài khoản sử dụng trong khung giờ trên. Quý khách có thể kiểm tra chi tiết số credit được cộng tại mục **Ví / Nhật ký giao dịch**.\n\n---\n\n🔔 Nhằm mục đích ổn định server và cho các bác trải nghiệm dùng ổn định nhất thì em xin phép cắt giảm model chỉ còn 17 model gồm 13 model của GPT, 3 model Deepseek và 1 model của Google. Dự kiến sắp tới bên em sẽ mở thêm các model của Google để tăng hiệu suất ổn định không còn bị lỗi khi sử dụng gây khó chịu cho người dùng nữa.",
